@@ -94,6 +94,63 @@
   {
     "source": "linkedin",
     "title": "HSE Engineer",
+    "company": "Parsons Corporation",
+    "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+    "url": "https://ae.linkedin.com/jobs/view/hse-engineer-at-parsons-corporation-4489123238",
+    "description": "",
+    "published": "2026-11-09",
+    "remote": false,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 6,
+    "title_hits": [
+      "hse",
+      "hse engineer"
+    ],
+    "desc_hits": [],
+    "gulf_onsite": true,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [
+      "cybersecurity@parsons.com"
+    ],
+    "phones": [
+      "+17039888500"
+    ],
+    "emails_source": "parsons.com",
+    "about": "We deliver integrated program management solutions that turn complex initiatives into measurable results."
+  },
+  {
+    "source": "linkedin",
+    "title": "HSE Engineer (Chinese Speaker )",
+    "company": "Wood",
+    "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+    "url": "https://ae.linkedin.com/jobs/view/hse-engineer-chinese-speaker-at-wood-4489439916",
+    "description": "",
+    "published": "2026-11-10",
+    "remote": false,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 6,
+    "title_hits": [
+      "hse",
+      "hse engineer"
+    ],
+    "desc_hits": [],
+    "gulf_onsite": true,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [
+      "info@wood.com"
+    ],
+    "phones": [],
+    "emails_source": "wood.com"
+  },
+  {
+    "source": "linkedin",
+    "title": "HSE Engineer",
     "company": "AtkinsRéalis",
     "location": "Riyadh, Riyadh, Saudi Arabia",
     "url": "https://sa.linkedin.com/jobs/view/hse-engineer-at-atkinsr%C3%A9alis-4491720742",
@@ -141,36 +198,57 @@
   },
   {
     "source": "linkedin",
-    "title": "Environment, Health and Safety Manager",
-    "company": "Nesma Infrastructure & Technology",
-    "location": "Jeddah, Makkah, Saudi Arabia",
-    "url": "https://sa.linkedin.com/jobs/view/environment-health-and-safety-manager-at-nesma-infrastructure-technology-4493625843",
+    "title": "HSE Engineer",
+    "company": "Parsons Corporation",
+    "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+    "url": "https://ae.linkedin.com/jobs/view/hse-engineer-at-parsons-corporation-4492419804",
     "description": "",
-    "published": "2026-11-23",
+    "published": "2026-11-19",
     "remote": false,
     "currency": null,
     "salary_min": null,
     "salary_max": null,
     "score": 6,
     "title_hits": [
-      "safety manager",
-      "health and safety"
+      "hse",
+      "hse engineer"
+    ],
+    "desc_hits": [],
+    "gulf_onsite": true,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [
+      "cybersecurity@parsons.com"
+    ],
+    "phones": [
+      "+17039888500"
+    ],
+    "emails_source": "parsons.com",
+    "about": "We deliver integrated program management solutions that turn complex initiatives into measurable results."
+  },
+  {
+    "source": "linkedin",
+    "title": "Junior HSE Engineer - Offshore SIte",
+    "company": "Worley",
+    "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+    "url": "https://ae.linkedin.com/jobs/view/junior-hse-engineer-offshore-site-at-worley-4466796170",
+    "description": "",
+    "published": "2026-11-18",
+    "remote": false,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 6,
+    "title_hits": [
+      "hse",
+      "hse engineer"
     ],
     "desc_hits": [],
     "gulf_onsite": true,
     "salary_ok": false,
     "salary_str": "",
     "emails": [],
-    "phones": [
-      "+16039265087",
-      "+16039269761",
-      "+966114622332",
-      "+966114628838",
-      "+966126693322",
-      "+966126696499",
-      "+966138519000"
-    ],
-    "about": " ### Nesma In numbers ## 65K+ ##### Employees ## 10+ ##### Market Sectors Nesma is a privately owned company with a portfolio of market-leading businesses, operating across a diverse range of industries and market sector"
+    "phones": []
   },
   {
     "source": "linkedin",
@@ -198,32 +276,149 @@
   },
   {
     "source": "linkedin",
-    "title": "Project EHS Manager",
+    "title": "HSE Officer – Heat Stress & Occupational Safety",
+    "company": "Jaheziya",
+    "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+    "url": "https://ae.linkedin.com/jobs/view/hse-officer-%E2%80%93-heat-stress-occupational-safety-at-jaheziya-4486755827",
+    "description": "",
+    "published": "2026-11-05",
+    "remote": false,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 6,
+    "title_hits": [
+      "hse",
+      "occupational safety"
+    ],
+    "desc_hits": [],
+    "gulf_onsite": true,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [],
+    "phones": []
+  },
+  {
+    "source": "linkedin",
+    "title": "Senior HSE Engineer - Offshore",
+    "company": "Penspen",
+    "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+    "url": "https://ae.linkedin.com/jobs/view/senior-hse-engineer-offshore-at-penspen-4493408666",
+    "description": "",
+    "published": "2026-11-25",
+    "remote": false,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 6,
+    "title_hits": [
+      "hse",
+      "hse engineer"
+    ],
+    "desc_hits": [],
+    "gulf_onsite": true,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [],
+    "phones": []
+  },
+  {
+    "source": "linkedin",
+    "title": "Health and Safety Engineer",
+    "company": "WSP in the Middle East",
+    "location": "Riyadh, Riyadh, Saudi Arabia",
+    "url": "https://sa.linkedin.com/jobs/view/health-and-safety-engineer-at-wsp-in-the-middle-east-4453457692",
+    "description": "",
+    "published": "2026-11-13",
+    "remote": false,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 6,
+    "title_hits": [
+      "safety engineer",
+      "health and safety"
+    ],
+    "desc_hits": [],
+    "gulf_onsite": true,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [],
+    "phones": []
+  },
+  {
+    "source": "linkedin",
+    "title": "EHS Engineer",
     "company": "Larsen & Toubro",
     "location": "Riyadh, Riyadh, Saudi Arabia",
-    "url": "https://sa.linkedin.com/jobs/view/project-ehs-manager-at-larsen-toubro-4476343987",
-    "description": "Should be an ARAMCO-approved EHS Manager with an Oil and Gas experience background Prepare all EHS-related documents (EHS plan, emergency response plan, RA, etc.) Lead all EHS meetings with client and project team Report all EHS-related issues to HO Provide EHS induction training to new workers Conduct daily EHS inspections for assigned zone Ensure appropriate safe work permits are taken by Engineers/Supervisors from Clients/ MainContractors Conduct risk assessments throughout the site and inform Site Engineers and/or Clients/MainContractor of high-risk areas Ensure toolbox talk is properly delivered by Engineers every week for workers to create EHSAwareness Ensure all personnel are wearing personal protective equipment including helmet, EHS shoes,and coveralls Ensure equipment such as ladders and scaffoldings are in good working condition prior to beingused by workers Ensure satisfactory health and hygiene conditions for workers including the availability ofwater, rest area, and adequate lighting & ventilation Ensure proper housekeeping on project site to prevent incidents/accidents Conduct Job EHS Analysis on high-risk activities to minimize hazardous conditions. Encourage workers and engineers to implement EHS practices Conduct investigations along with engineers in case of minor or major incidents/accidents Communicate investigation results to workers and engineers for future precautions Administer first-aid and/or seek medical assistance in case of worker injury Maintain all documentation related to EHS activitiesEstablishing, monitoring, appraising & coordinating upgraded version of integrated health, safety & environment management system (Confirming to ISO-45001:2018, ISO14001:2015 and ISO 9001 standards) for construction projects, improvising procedure manual and internal audits based on above standards.Conducting training programs on EHS topics for engineers & workers in site as well as in HR organized EHS training programs.Doing Hazard identification and risk assessment for the critical activities and ensuring method statements incorporate the findings.Preparing EHS Plan and Environment Management PlanCoordinating External EHS Audits & Third Party Inspections of EquipmentPreparing Emergency Preparedness Plan and Conducting Emergency DrillsFacilitating Implementation of Work Permit SystemCoordinating Occupational Health & Welfare measures.Preparing the conditions of contract on EHS for Sub-contractors.Stop work if any unsafe practices are witnessed and promote a don’t walk by and commitment to Action attitude all the time.Carry out project risk management audit on a monthly basis and system audit quarterly.Provide EHS report to project head and IC Head to inform them of the current status of EHS performance.",
+    "url": "https://sa.linkedin.com/jobs/view/ehs-engineer-at-larsen-toubro-4476354669",
+    "description": "",
     "published": "2026-11-19",
+    "remote": false,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 6,
+    "title_hits": [
+      "ehs",
+      "ehs engineer"
+    ],
+    "desc_hits": [],
+    "gulf_onsite": true,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [],
+    "phones": []
+  },
+  {
+    "source": "linkedin",
+    "title": "HSE Engineer",
+    "company": "WSP in the Middle East",
+    "location": "Jeddah, Makkah, Saudi Arabia",
+    "url": "https://sa.linkedin.com/jobs/view/hse-engineer-at-wsp-in-the-middle-east-4463967396",
+    "description": "",
+    "published": "2026-11-15",
+    "remote": false,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 6,
+    "title_hits": [
+      "hse",
+      "hse engineer"
+    ],
+    "desc_hits": [],
+    "gulf_onsite": true,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [],
+    "phones": []
+  },
+  {
+    "source": "linkedin",
+    "title": "HSE Supervisor",
+    "company": "Anton Drilling Group",
+    "location": "Al-Basra Governorate, Iraq",
+    "url": "https://iq.linkedin.com/jobs/view/hse-supervisor-4490821845",
+    "description": "1.Responsible for daily HSE supervision, site inspections, hazard identification, risk control, emergency response, safety training, and implementation of HSE requirements at the drilling site. 2.Minimum 10 years of HSE management experience or at least 5 years of safety supervision experience, preferably in Iraq drilling projects. 3.Good English communication skills and strong on-site safety management capabilities are required. NEBOSH certification is preferred.",
+    "published": "2026-11-18",
     "remote": false,
     "currency": null,
     "salary_min": null,
     "salary_max": null,
     "score": 5,
     "title_hits": [
-      "ehs"
+      "hse"
     ],
     "desc_hits": [
-      "occupational health",
-      "risk assessment"
+      "site safety",
+      "safety training"
     ],
     "gulf_onsite": true,
     "salary_ok": false,
     "salary_str": "",
-    "emails": [
-      "infodesk@larsentoubro.com"
-    ],
-    "phones": [],
-    "emails_source": "larsentoubro.com"
+    "emails": [],
+    "phones": []
   },
   {
     "source": "jobicy",
@@ -244,56 +439,6 @@
       "loss prevention"
     ],
     "gulf_onsite": false,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [],
-    "phones": []
-  },
-  {
-    "source": "linkedin",
-    "title": "HSE Manager",
-    "company": "Halliburton",
-    "location": "Iraq",
-    "url": "https://iq.linkedin.com/jobs/view/hse-manager-at-halliburton-4492149738",
-    "description": "We are looking for the right people — people who want to innovate, achieve, grow and lead. We attract and retain the best talent by investing in our employees and empowering them to develop themselves and their careers. Experience the challenges, rewards and opportunity of working for one of the world’s largest providers of products and services to the global energy industry. Job Duties Under broad direction: Leads, directs and manages the Health, Safety and Environment programs. May supervise staff of HSE professionals in the implementation of HSE programs, processes and strategies over a defined geographic area, worksite, business unit or specialized function. Directs the implementation and oversight of the integrated management system that meets the needs of the company and the requirements of industry standards. Engages in training and implementation of training programs, report writing, plan development and implementation, proposal/tender reviews and input, researching and interpreting standards and codes, reviewing incident investigation reports, giving presentations. Provides direct supervision, mentoring and coaching to develop HSE personnel in their area of support. Works with Sr. HSE Manager, Global HSE, customers, and regulatory bodies to ensure consistent application and understanding of standards, rules and requirements. Represents the Company by participation in industry associations to develop aligned HSE requirements and share or learn best practices. Develops, implements, and monitors HSE initiatives in alignment with global HSE strategies. Possible budgetary responsibilities. Suggests and analyzes balanced performance measures and creates action plans for improvement. Qualifications Skills are typically acquired through an undergraduate study in HSE related field, Science, Engineering, or Business Management, and 10-15 years of relevant experience with up to 3 years of experience in HSE Management. Professional certification preferred. Halliburton is an Equal Opportunity Employer. Employment decisions are made without regard to race, color, religion, disability, genetic information, pregnancy, citizenship, marital status, sex/gender, sexual preference/ orientation, gender identity, age, veteran status, national origin, or any other status protected by law or regulation . Location Oils Opertion ST,N°29 Burjesia, Basra, Basrah, 61006, Iraq Job Details Requisition Number: 211977 Experience Level: Experienced Hire Job Family: Support Services Product Service Line: Halliburton Project Management Full Time / Part Time: Full Time Additional Locations for this position: Compensation Information Compensation is competitive and commensurate with experience.",
-    "published": "2026-11-19",
-    "remote": false,
-    "currency": null,
-    "salary_min": null,
-    "salary_max": null,
-    "score": 4,
-    "title_hits": [
-      "hse"
-    ],
-    "desc_hits": [
-      "incident investigation"
-    ],
-    "gulf_onsite": true,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [],
-    "phones": []
-  },
-  {
-    "source": "linkedin",
-    "title": "HSE Manager",
-    "company": "Penspen",
-    "location": "Khafji, Eastern, Saudi Arabia",
-    "url": "https://sa.linkedin.com/jobs/view/hse-manager-at-penspen-4474829524",
-    "description": "Senior Environmental Engineer - HSE Manager Location: Alkhafji About Penspen Penspen is a leading global energy services company, delivering asset integrity, engineering, and consultancy services to the oil, gas, hydrogen, and energy infrastructure sectors. With over 70 years of experience, we help our clients design, maintain, and operate safe, reliable, and efficient assets across the world. Penspen www.penspen.com are looking for a dynamic Senior Environmental Engineer - HSE Manager. Main Purpose Of The Role The HSE Manager will be an experienced within the Oil & Gas sector; preferably with PMC experience for a very exciting project. You should have a strong background on HSE management, FEED, Design and in particular Offshore contractor oversight to ensure regulatory compliance and international standards are adhered to. Education Bachelor’s Degree in Engineering / Administration / Business or closely related field. Member of an appropriate professional organization for HSE. Years Of Experience Eighteen (18) years of experience; Ten (10) years of which within the field of Construction Safety for major Oil and Gas/Petrochemical projects. If you have the skills and are interested in working in KSA, please apply via the link below - https://careers.penspen.com/vacancy/-hse-manager--621061.html#hs_show_apply_popup=true",
-    "published": "2026-11-23",
-    "remote": false,
-    "currency": null,
-    "salary_min": null,
-    "salary_max": null,
-    "score": 4,
-    "title_hits": [
-      "hse"
-    ],
-    "desc_hits": [
-      "environmental engineer"
-    ],
-    "gulf_onsite": true,
     "salary_ok": false,
     "salary_str": "",
     "emails": [],
@@ -347,12 +492,12 @@
   },
   {
     "source": "linkedin",
-    "title": "HSE Supervisor",
-    "company": "Anton Drilling Group",
-    "location": "Al-Basra Governorate, Iraq",
-    "url": "https://iq.linkedin.com/jobs/view/hse-supervisor-4490821845",
+    "title": "HSE Manager",
+    "company": "Halliburton",
+    "location": "Iraq",
+    "url": "https://iq.linkedin.com/jobs/view/hse-manager-at-halliburton-4492149738",
     "description": "",
-    "published": "2026-11-18",
+    "published": "2026-11-19",
     "remote": false,
     "currency": null,
     "salary_min": null,
@@ -374,54 +519,8 @@
     "company": "Progetti Europa & Global S.p.A",
     "location": "Dhi Qar Governorate, Iraq",
     "url": "https://iq.linkedin.com/jobs/view/engineers-inspectors-hse-supervisors-at-progetti-europa-global-s-p-a-4486839075",
-    "description": "We are currently seeking qualified and experienced Iraqi professionals for project opportunities in the Dhi Qar Region, Iraq . Open Positions: Engineers Inspectors HSE Supervisors Location: Thi Qar Region, Iraq Requirements: Iraqi nationality Relevant educational qualifications and certifications Previous experience in construction, oil & gas, infrastructure, or industrial projects Strong technical and communication skills Ability to work effectively in a project environment",
+    "description": "",
     "published": "2026-11-03",
-    "remote": false,
-    "currency": null,
-    "salary_min": null,
-    "salary_max": null,
-    "score": 3,
-    "title_hits": [
-      "hse"
-    ],
-    "desc_hits": [],
-    "gulf_onsite": true,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [],
-    "phones": []
-  },
-  {
-    "source": "linkedin",
-    "title": "HSE Officer (Fresh Graduate) - Saudi National",
-    "company": "Vanderlande",
-    "location": "Riyadh, Riyadh, Saudi Arabia",
-    "url": "https://sa.linkedin.com/jobs/view/hse-officer-fresh-graduate-saudi-national-at-vanderlande-4492163170",
-    "description": "",
-    "published": "2026-11-19",
-    "remote": false,
-    "currency": null,
-    "salary_min": null,
-    "salary_max": null,
-    "score": 3,
-    "title_hits": [
-      "hse"
-    ],
-    "desc_hits": [],
-    "gulf_onsite": true,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [],
-    "phones": []
-  },
-  {
-    "source": "linkedin",
-    "title": "HSE Officer",
-    "company": "Parsons Corporation",
-    "location": "Riyadh, Riyadh, Saudi Arabia",
-    "url": "https://sa.linkedin.com/jobs/view/hse-officer-at-parsons-corporation-4492420886",
-    "description": "",
-    "published": "2026-11-19",
     "remote": false,
     "currency": null,
     "salary_min": null,
@@ -441,10 +540,10 @@
     "source": "linkedin",
     "title": "HSE Manager",
     "company": "Parsons Corporation",
-    "location": "Riyadh, Riyadh, Saudi Arabia",
-    "url": "https://sa.linkedin.com/jobs/view/hse-manager-at-parsons-corporation-4493303604",
+    "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+    "url": "https://ae.linkedin.com/jobs/view/hse-manager-at-parsons-corporation-4489112684",
     "description": "",
-    "published": "2026-11-22",
+    "published": "2026-11-09",
     "remote": false,
     "currency": null,
     "salary_min": null,
@@ -462,58 +561,12 @@
   },
   {
     "source": "linkedin",
-    "title": "HSE Officer",
+    "title": "Manager - EHS",
     "company": "Larsen & Toubro",
-    "location": "Riyadh, Riyadh, Saudi Arabia",
-    "url": "https://sa.linkedin.com/jobs/view/hse-officer-at-larsen-toubro-4494655334",
+    "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+    "url": "https://ae.linkedin.com/jobs/view/manager-ehs-at-larsen-toubro-4477178081",
     "description": "",
-    "published": "2026-11-25",
-    "remote": false,
-    "currency": null,
-    "salary_min": null,
-    "salary_max": null,
-    "score": 3,
-    "title_hits": [
-      "hse"
-    ],
-    "desc_hits": [],
-    "gulf_onsite": true,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [],
-    "phones": []
-  },
-  {
-    "source": "linkedin",
-    "title": "Health Safety Environment Officer",
-    "company": "UCC Holding",
-    "location": "Riyadh, Saudi Arabia",
-    "url": "https://sa.linkedin.com/jobs/view/health-safety-environment-officer-at-ucc-holding-4491245008",
-    "description": "",
-    "published": "2026-11-17",
-    "remote": false,
-    "currency": null,
-    "salary_min": null,
-    "salary_max": null,
-    "score": 3,
-    "title_hits": [
-      "health safety environment"
-    ],
-    "desc_hits": [],
-    "gulf_onsite": true,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [],
-    "phones": []
-  },
-  {
-    "source": "linkedin",
-    "title": "EHS SUPERVISOR",
-    "company": "Larsen & Toubro",
-    "location": "Riyadh, Riyadh, Saudi Arabia",
-    "url": "https://sa.linkedin.com/jobs/view/ehs-supervisor-at-larsen-toubro-4476355463",
-    "description": "",
-    "published": "2026-11-19",
+    "published": "2026-11-20",
     "remote": false,
     "currency": null,
     "salary_min": null,
@@ -531,33 +584,10 @@
   },
   {
     "source": "linkedin",
-    "title": "HSE Officer - Saudi National",
-    "company": "Vanderlande",
-    "location": "Riyadh, Riyadh, Saudi Arabia",
-    "url": "https://sa.linkedin.com/jobs/view/hse-officer-saudi-national-at-vanderlande-4476803068",
-    "description": "",
-    "published": "2026-11-21",
-    "remote": false,
-    "currency": null,
-    "salary_min": null,
-    "salary_max": null,
-    "score": 3,
-    "title_hits": [
-      "hse"
-    ],
-    "desc_hits": [],
-    "gulf_onsite": true,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [],
-    "phones": []
-  },
-  {
-    "source": "linkedin",
-    "title": "Project Health Safety Environment Manager",
-    "company": "Jotun Middle East, India and Africa (MEIA)",
-    "location": "Yanbu, Al Madinah, Saudi Arabia",
-    "url": "https://sa.linkedin.com/jobs/view/project-health-safety-environment-manager-at-jotun-middle-east-india-and-africa-meia-4489094170",
+    "title": "Manager - EHS",
+    "company": "Larsen & Toubro",
+    "location": "Dubai, Dubai, United Arab Emirates",
+    "url": "https://ae.linkedin.com/jobs/view/manager-ehs-at-larsen-toubro-4482442348",
     "description": "",
     "published": "2026-11-12",
     "remote": false,
@@ -566,30 +596,7 @@
     "salary_max": null,
     "score": 3,
     "title_hits": [
-      "health safety environment"
-    ],
-    "desc_hits": [],
-    "gulf_onsite": true,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [],
-    "phones": []
-  },
-  {
-    "source": "linkedin",
-    "title": "Senior Ergonomic Risk Assessment Specialist",
-    "company": "Week-end Juridique",
-    "location": "United Arab Emirates",
-    "url": "https://ae.linkedin.com/jobs/view/senior-ergonomic-risk-assessment-specialist-at-week-end-juridique-4484449946",
-    "description": "",
-    "published": "2026-10-28",
-    "remote": false,
-    "currency": null,
-    "salary_min": null,
-    "salary_max": null,
-    "score": 3,
-    "title_hits": [
-      "risk assessment"
+      "ehs"
     ],
     "desc_hits": [],
     "gulf_onsite": true,
