@@ -16097,6 +16097,36 @@
       "company": "Canonical",
       "source": "linkedin",
       "first_seen": "2026-11-27"
+    },
+    "https://jobicy.com/jobs/164581-lead-data-engineer-3": {
+      "title": "Lead Data Engineer",
+      "company": "UpGuard",
+      "source": "jobicy",
+      "first_seen": "2026-11-28"
+    },
+    "https://jobicy.com/jobs/164595-lead-principal-product-manager-tax-agents-2": {
+      "title": "Lead/Principal Product Manager, Tax Agents",
+      "company": "Fieldguide",
+      "source": "jobicy",
+      "first_seen": "2026-11-28"
+    },
+    "https://jobicy.com/jobs/164589-senior-or-staff-infrastructure-engineer": {
+      "title": "Senior or Staff Infrastructure Engineer",
+      "company": "Fieldguide",
+      "source": "jobicy",
+      "first_seen": "2026-11-28"
+    },
+    "https://jobicy.com/jobs/164588-senior-technical-documentation-specialist-data-center-operations": {
+      "title": "Senior Technical Documentation Specialist – Data Center Operations",
+      "company": "Cologix, Inc.",
+      "source": "jobicy",
+      "first_seen": "2026-11-28"
+    },
+    "https://jobicy.com/jobs/164578-senior-frontend-engineer-3": {
+      "title": "Senior Frontend Engineer",
+      "company": "LastPass",
+      "source": "jobicy",
+      "first_seen": "2026-11-28"
     }
   },
   "applied": {
@@ -17506,6 +17536,13 @@
       "to": "cybersecurity@parsons.com",
       "title": "HSE Engineer",
       "company": "Parsons Corporation"
+    },
+    "https://sa.linkedin.com/jobs/view/hse-officer-at-larsen-toubro-4494655334::email": {
+      "date": "2026-11-28 02:07",
+      "via": "email",
+      "to": "infodesk@larsentoubro.com",
+      "title": "HSE Officer",
+      "company": "Larsen & Toubro"
     }
   },
   "sent": {
@@ -18398,6 +18435,11 @@
       "kind": "email",
       "to": "cybersecurity@parsons.com",
       "date": "2026-11-27 19:20"
+    },
+    "https://sa.linkedin.com/jobs/view/hse-officer-at-larsen-toubro-4494655334": {
+      "kind": "email",
+      "to": "infodesk@larsentoubro.com",
+      "date": "2026-11-28 02:07"
     }
   },
   "replies": []
