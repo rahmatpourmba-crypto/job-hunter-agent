@@ -16235,6 +16235,186 @@
       "company": "Twilio",
       "source": "jobicy",
       "first_seen": "2026-11-28"
+    },
+    "https://ae.linkedin.com/jobs/view/hse-engineer-infrastructure-at-innovo-group-4494344184": {
+      "title": "HSE Engineer - Infrastructure",
+      "company": "Innovo Group",
+      "source": "linkedin",
+      "first_seen": "2026-11-28"
+    },
+    "https://iq.linkedin.com/jobs/view/environment-health-safety-lead-at-oilserv-4493078868": {
+      "title": "Environment Health Safety Lead",
+      "company": "OilSERV",
+      "source": "linkedin",
+      "first_seen": "2026-11-28"
+    },
+    "https://sa.linkedin.com/jobs/view/hse-worker-welfare-manager-at-aecom-4490950477": {
+      "title": "HSE & Worker Welfare Manager",
+      "company": "AECOM",
+      "source": "linkedin",
+      "first_seen": "2026-11-28"
+    },
+    "https://sa.linkedin.com/jobs/view/hse-manager-saudi-national-at-omrania-4494442597": {
+      "title": "HSE Manager (Saudi National)",
+      "company": "Omrania",
+      "source": "linkedin",
+      "first_seen": "2026-11-28"
+    },
+    "https://sa.linkedin.com/jobs/view/qhse-manager-saudi-national-at-action-international-services-llc-4493899201": {
+      "title": "QHSE Manager (Saudi National )",
+      "company": "ACTION International Services LLC",
+      "source": "linkedin",
+      "first_seen": "2026-11-28"
+    },
+    "https://sa.linkedin.com/jobs/view/project-hse-manager-at-parsons-corporation-4493633964": {
+      "title": "Project HSE Manager",
+      "company": "Parsons Corporation",
+      "source": "linkedin",
+      "first_seen": "2026-11-28"
+    },
+    "https://jobicy.com/jobs/164674-operations-associate-2": {
+      "title": "Operations Associate",
+      "company": "CoinGecko",
+      "source": "jobicy",
+      "first_seen": "2026-11-28"
+    },
+    "https://jobicy.com/jobs/164706-staff-agent-engineer-us-remote": {
+      "title": "Staff Agent Engineer - US Remote",
+      "company": "TRM Labs",
+      "source": "jobicy",
+      "first_seen": "2026-11-28"
+    },
+    "https://jobicy.com/jobs/164682-staff-product-manager-core-ux": {
+      "title": "Staff Product Manager, Core UX",
+      "company": "Consensys",
+      "source": "jobicy",
+      "first_seen": "2026-11-28"
+    },
+    "https://weworkremotely.com/remote-jobs/ping-identity-sales-operations-analyst": {
+      "title": "Ping Identity: Sales Operations Analyst",
+      "company": "Ping Identity",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-28"
+    },
+    "https://jobicy.com/jobs/164673-noc-engineer": {
+      "title": "NOC Engineer",
+      "company": "Consensys",
+      "source": "jobicy",
+      "first_seen": "2026-11-28"
+    },
+    "https://jobicy.com/jobs/164649-head-of-customer-success-2": {
+      "title": "Head of Customer Success",
+      "company": "Socket",
+      "source": "jobicy",
+      "first_seen": "2026-11-28"
+    },
+    "https://jobicy.com/jobs/164635-manager-sales-engineering": {
+      "title": "Manager, Sales Engineering",
+      "company": "Socket",
+      "source": "jobicy",
+      "first_seen": "2026-11-28"
+    },
+    "https://weworkremotely.com/remote-jobs/anthropic-data-center-controls-engineer": {
+      "title": "Anthropic: Data Center Controls Engineer",
+      "company": "Anthropic",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-28"
+    },
+    "https://jobicy.com/jobs/164683-partner-solution-architect-data-ai-security": {
+      "title": "Partner Solution Architect - Data & AI Security",
+      "company": "Veeam Software",
+      "source": "jobicy",
+      "first_seen": "2026-11-28"
+    },
+    "https://jobicy.com/jobs/164632-senior-backend-engineer-identity-and-access-management": {
+      "title": "Senior Backend Engineer, Identity and Access Management",
+      "company": "ClickUp",
+      "source": "jobicy",
+      "first_seen": "2026-11-28"
+    },
+    "https://weworkremotely.com/remote-jobs/bybit-fiat-payment-operations-specialist-brazil": {
+      "title": "Bybit: [Fiat] Payment Operations Specialist - Brazil",
+      "company": "Bybit",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-28"
+    },
+    "https://weworkremotely.com/remote-jobs/keeper-security-gtm-systems-manager": {
+      "title": "Keeper Security: GTM Systems Manager",
+      "company": "Keeper Security",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-28"
+    },
+    "https://jobicy.com/jobs/164704-principal-staff-product-manager-platform": {
+      "title": "Principal/Staff Product Manager, Platform",
+      "company": "Fieldguide",
+      "source": "jobicy",
+      "first_seen": "2026-11-28"
+    },
+    "https://jobicy.com/jobs/164653-founding-product-manager-freeflow": {
+      "title": "Founding Product Manager - freeflow",
+      "company": "Pear VC",
+      "source": "jobicy",
+      "first_seen": "2026-11-28"
+    },
+    "https://weworkremotely.com/remote-jobs/stripe-enterprise-risk-management-erm-program-lead-malpb": {
+      "title": "Stripe: Enterprise Risk Management (ERM) Program Lead, MALPB",
+      "company": "Stripe",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-28"
+    },
+    "https://jobicy.com/jobs/164691-senior-back-end-engineer-net-azure-creative-media-social-mexico": {
+      "title": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (Mexico)",
+      "company": "Truelogic",
+      "source": "jobicy",
+      "first_seen": "2026-11-28"
+    },
+    "https://jobicy.com/jobs/164681-senior-back-end-engineer-net-azure-creative-media-social-brazil": {
+      "title": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (Brazil)",
+      "company": "Truelogic",
+      "source": "jobicy",
+      "first_seen": "2026-11-28"
+    },
+    "https://jobicy.com/jobs/164710-ai-support-engineer-toronto-weekend-shift": {
+      "title": "AI Support Engineer - Toronto (Weekend Shift)",
+      "company": "OpenAI",
+      "source": "jobicy",
+      "first_seen": "2026-11-28"
+    },
+    "https://jobicy.com/jobs/164700-director-of-success-architects": {
+      "title": "Director of Success Architects",
+      "company": "GitLab",
+      "source": "jobicy",
+      "first_seen": "2026-11-28"
+    },
+    "https://jobicy.com/jobs/164664-data-engineer-ai-analytics-remote-contractor": {
+      "title": "Data Engineer, AI & Analytics (Remote - Contractor)",
+      "company": "Masabi",
+      "source": "jobicy",
+      "first_seen": "2026-11-28"
+    },
+    "https://jobicy.com/jobs/164663-ai-engineer-remote-contractor": {
+      "title": "AI Engineer (Remote - Contractor)",
+      "company": "Masabi",
+      "source": "jobicy",
+      "first_seen": "2026-11-28"
+    },
+    "https://jobicy.com/jobs/164699-ka-and-business-development-leader": {
+      "title": "KA and Business Development Leader",
+      "company": "Ajax Systems",
+      "source": "jobicy",
+      "first_seen": "2026-11-28"
+    },
+    "https://jobicy.com/jobs/164696-country-manager-france": {
+      "title": "Country Manager - France",
+      "company": "Ajax Systems",
+      "source": "jobicy",
+      "first_seen": "2026-11-28"
+    },
+    "https://jobicy.com/jobs/164626-director-data-ai": {
+      "title": "Director, Data & AI",
+      "company": "Palmetto Clean Technology",
+      "source": "jobicy",
+      "first_seen": "2026-11-28"
     }
   },
   "applied": {
@@ -17658,6 +17838,20 @@
       "to": "privacy@trmlabs.com",
       "title": "Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)",
       "company": "TRM Labs"
+    },
+    "https://iq.linkedin.com/jobs/view/health-safety-environment-officer-at-oilserv-4493096238::email": {
+      "date": "2026-11-28 18:41",
+      "via": "email",
+      "to": "info@oilserv.com",
+      "title": "Health Safety Environment Officer",
+      "company": "OilSERV"
+    },
+    "https://ae.linkedin.com/jobs/view/senior-hse-engineer-offshore-at-penspen-4493408666::email": {
+      "date": "2026-11-28 18:42",
+      "via": "email",
+      "to": "contact@penspen.com",
+      "title": "Senior HSE Engineer - Offshore",
+      "company": "Penspen"
     }
   },
   "sent": {
@@ -18560,6 +18754,16 @@
       "kind": "email",
       "to": "privacy@trmlabs.com",
       "date": "2026-11-28 10:45"
+    },
+    "https://iq.linkedin.com/jobs/view/health-safety-environment-officer-at-oilserv-4493096238": {
+      "kind": "email",
+      "to": "info@oilserv.com",
+      "date": "2026-11-28 18:41"
+    },
+    "https://ae.linkedin.com/jobs/view/senior-hse-engineer-offshore-at-penspen-4493408666": {
+      "kind": "email",
+      "to": "contact@penspen.com",
+      "date": "2026-11-28 18:42"
     }
   },
   "replies": []
