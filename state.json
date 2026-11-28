@@ -16127,6 +16127,114 @@
       "company": "LastPass",
       "source": "jobicy",
       "first_seen": "2026-11-28"
+    },
+    "https://ae.linkedin.com/jobs/view/hseq-director-%E2%80%93-offshore-at-spm-energy-shipping-4493402624": {
+      "title": "HSEQ Director – Offshore",
+      "company": "SPM Energy Shipping",
+      "source": "linkedin",
+      "first_seen": "2026-11-28"
+    },
+    "https://iq.linkedin.com/jobs/view/area-authority-aad-at-kbr-inc-4486228934": {
+      "title": "Area Authority (AAD)",
+      "company": "KBR, Inc.",
+      "source": "linkedin",
+      "first_seen": "2026-11-28"
+    },
+    "https://jobicy.com/jobs/164605-threat-intelligence-analyst-crypto-transnational-crime-organizations": {
+      "title": "Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)",
+      "company": "TRM Labs",
+      "source": "jobicy",
+      "first_seen": "2026-11-28"
+    },
+    "https://jobicy.com/jobs/164601-customer-success-manager-israel": {
+      "title": "Customer Success Manager, Israel",
+      "company": "TRM Labs",
+      "source": "jobicy",
+      "first_seen": "2026-11-28"
+    },
+    "https://weworkremotely.com/remote-jobs/okx-mlro-indonesia": {
+      "title": "OKX: MLRO, Indonesia",
+      "company": "OKX",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-28"
+    },
+    "https://weworkremotely.com/remote-jobs/okx-institutional-relationship-management": {
+      "title": "OKX: Institutional Relationship Management",
+      "company": "OKX",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-28"
+    },
+    "https://weworkremotely.com/remote-jobs/rubrik-job-board-senior-commercial-compliance-analyst": {
+      "title": "Rubrik Job Board: Senior Commercial Compliance Analyst",
+      "company": "Rubrik Job Board",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-28"
+    },
+    "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible": {
+      "title": "Smartsheet: Software Engineer II, AI Experience (Remote Eligible)",
+      "company": "Smartsheet",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-28"
+    },
+    "https://jobicy.com/jobs/164620-compliance-lead-japan": {
+      "title": "Compliance Lead, Japan",
+      "company": "Binance",
+      "source": "jobicy",
+      "first_seen": "2026-11-28"
+    },
+    "https://jobicy.com/jobs/164603-staff-security-engineer-3": {
+      "title": "Staff Security Engineer",
+      "company": "Paddle",
+      "source": "jobicy",
+      "first_seen": "2026-11-28"
+    },
+    "https://weworkremotely.com/remote-jobs/bybit-eu-customer-excellence-lead-eu": {
+      "title": "Bybit: [EU] Customer Excellence Lead, EU",
+      "company": "Bybit",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-28"
+    },
+    "https://weworkremotely.com/remote-jobs/bybit-eu-chief-product-officer-eu": {
+      "title": "Bybit: [EU]Chief Product Officer EU",
+      "company": "Bybit",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-28"
+    },
+    "https://jobicy.com/jobs/164612-binance-accelerator-program-user-communications-specialist-chinese-content": {
+      "title": "Binance Accelerator Program - User Communications Specialist (Chinese Content)",
+      "company": "Binance",
+      "source": "jobicy",
+      "first_seen": "2026-11-28"
+    },
+    "https://jobicy.com/jobs/164615-staff-corporate-network-engineer-corpit": {
+      "title": "Staff Corporate Network Engineer | CorpIT",
+      "company": "Wellhub",
+      "source": "jobicy",
+      "first_seen": "2026-11-28"
+    },
+    "https://jobicy.com/jobs/164617-staff-platform-engineer-5": {
+      "title": "Staff Platform Engineer",
+      "company": "Wellhub",
+      "source": "jobicy",
+      "first_seen": "2026-11-28"
+    },
+    "https://jobicy.com/jobs/164608-enterprise-account-executive-cee": {
+      "title": "Enterprise Account Executive, CEE",
+      "company": "Horizon3.ai",
+      "source": "jobicy",
+      "first_seen": "2026-11-28"
+    },
+    "https://jobicy.com/jobs/164600-presales-engineer-2": {
+      "title": "Presales Engineer",
+      "company": "Twilio",
+      "source": "jobicy",
+      "first_seen": "2026-11-28"
+    },
+    "https://jobicy.com/jobs/164606-strategic-account-executive-3-central-emea": {
+      "title": "Strategic Account Executive 3 (Central EMEA)",
+      "company": "Twilio",
+      "source": "jobicy",
+      "first_seen": "2026-11-28"
     }
   },
   "applied": {
@@ -17543,6 +17651,13 @@
       "to": "infodesk@larsentoubro.com",
       "title": "HSE Officer",
       "company": "Larsen & Toubro"
+    },
+    "https://jobicy.com/jobs/164605-threat-intelligence-analyst-crypto-transnational-crime-organizations::email": {
+      "date": "2026-11-28 10:45",
+      "via": "email",
+      "to": "privacy@trmlabs.com",
+      "title": "Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)",
+      "company": "TRM Labs"
     }
   },
   "sent": {
@@ -18440,6 +18555,11 @@
       "kind": "email",
       "to": "infodesk@larsentoubro.com",
       "date": "2026-11-28 02:07"
+    },
+    "https://jobicy.com/jobs/164605-threat-intelligence-analyst-crypto-transnational-crime-organizations": {
+      "kind": "email",
+      "to": "privacy@trmlabs.com",
+      "date": "2026-11-28 10:45"
     }
   },
   "replies": []
