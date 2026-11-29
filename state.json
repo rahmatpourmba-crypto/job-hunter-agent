@@ -16415,6 +16415,36 @@
       "company": "Palmetto Clean Technology",
       "source": "jobicy",
       "first_seen": "2026-11-28"
+    },
+    "https://sa.linkedin.com/jobs/view/health-safety-and-environment-specialist-at-baker-hughes-4485244732": {
+      "title": "Health, Safety and Environment Specialist",
+      "company": "Baker Hughes",
+      "source": "linkedin",
+      "first_seen": "2026-11-29"
+    },
+    "https://weworkremotely.com/remote-jobs/travoom-principal-blockchain-payments-gambling-exchange-architect-rust": {
+      "title": "Travoom: Principal Blockchain, Payments, Gambling & Exchange Architect Rust",
+      "company": "Travoom",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-29"
+    },
+    "https://jobicy.com/jobs/164717-director-power-procurement": {
+      "title": "Director, Power Procurement",
+      "company": "Nebius",
+      "source": "jobicy",
+      "first_seen": "2026-11-29"
+    },
+    "https://jobicy.com/jobs/164719-partner-solutions-architect-3": {
+      "title": "Partner Solutions Architect",
+      "company": "Nebius",
+      "source": "jobicy",
+      "first_seen": "2026-11-29"
+    },
+    "https://jobicy.com/jobs/164716-staff-software-engineer-20": {
+      "title": "Staff Software Engineer",
+      "company": "Pleo",
+      "source": "jobicy",
+      "first_seen": "2026-11-29"
     }
   },
   "applied": {
@@ -17852,6 +17882,20 @@
       "to": "contact@penspen.com",
       "title": "Senior HSE Engineer - Offshore",
       "company": "Penspen"
+    },
+    "https://sa.linkedin.com/jobs/view/hse-manager-at-parsons-corporation-4493303604::email": {
+      "date": "2026-11-29 00:14",
+      "via": "email",
+      "to": "cybersecurity@parsons.com",
+      "title": "HSE Manager",
+      "company": "Parsons Corporation"
+    },
+    "https://sa.linkedin.com/jobs/view/hse-officer-at-parsons-corporation-4492420886::email": {
+      "date": "2026-11-29 00:15",
+      "via": "email",
+      "to": "cybersecurity@parsons.com",
+      "title": "HSE Officer",
+      "company": "Parsons Corporation"
     }
   },
   "sent": {
@@ -18764,6 +18808,16 @@
       "kind": "email",
       "to": "contact@penspen.com",
       "date": "2026-11-28 18:42"
+    },
+    "https://sa.linkedin.com/jobs/view/hse-manager-at-parsons-corporation-4493303604": {
+      "kind": "email",
+      "to": "cybersecurity@parsons.com",
+      "date": "2026-11-29 00:14"
+    },
+    "https://sa.linkedin.com/jobs/view/hse-officer-at-parsons-corporation-4492420886": {
+      "kind": "email",
+      "to": "cybersecurity@parsons.com",
+      "date": "2026-11-29 00:15"
     }
   },
   "replies": []

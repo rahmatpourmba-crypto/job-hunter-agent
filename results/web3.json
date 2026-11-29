@@ -581,6 +581,34 @@
   },
   {
     "source": "weworkremotely",
+    "title": "Travoom: Principal Blockchain, Payments, Gambling & Exchange Architect Rust",
+    "company": "Travoom",
+    "location": "Remote",
+    "url": "https://weworkremotely.com/remote-jobs/travoom-principal-blockchain-payments-gambling-exchange-architect-rust",
+    "description": "Headquarters: Austin, TX, United States Company Description Company Description OleOle is building a global social network and messaging platform for football fans. Our mission is to create a single global community where supporters can follow their club and country, connect with other fans, message and call each other, follow live matches, discover content, and ultimately access a broader ecosystem of football products and services. The OleOle platform combines social networking, encrypted messaging, live scores, video, multilingual content, payments, digital wallets, AI, and Mini Programs designed around the global football community. OleOle — Where Fans Kick Off. Job Description We are seeking a hands-on Senior Payments Infrastructure Engineer to take ownership of an existing payments backend and complete its integration, testing, and production deployment. The role involves working with Rust-based microservices, financial ledgers, digital wallets, cryptocurrency transactions, Fireblocks custody infrastructure, and fiat payment integrations. Responsibilities include completing payment processing and settlement functionality, implementing transaction reconciliation, managing wallet integrations, ensuring accurate balance accounting, and building reliable transaction recovery and monitoring systems. The engineer will integrate existing financial services using REST and gRPC, troubleshoot distributed systems, complete end-to-end testing, and ensure the infrastructure is secure, scalable, and production-ready. Strong experience with backend engineering, financial transaction systems, distributed architecture, and cryptocurrency payments is essential. Experience with Rust, Fireblocks, TigerBeetle, Solana, AWS, and institutional wallet infrastructure is highly desirable. The ideal candidate can independently understand an existing codebase, resolve integration challenges, and deliver production-ready financial infrastructure without unnecessarily rebuilding completed systems. Qualifications 8+ years of professional backend engineering experience, including significant hands-on responsibility for production financial systems, payment infrastructure, cryptocurrency platforms, or digital asset services. Proven experience building and operating financial transaction systems involving payment processing, settlement, reconciliation, and balance management. Strong understanding of double-entry accounting and financial ledger architecture, including transaction consistency, idempotency, auditability, and failure recovery. Production experience with digital wallets and cryptocurrency payments, including deposits, withdrawals, transfers, transaction signing, and secure key management. Experience integrating Fireblocks or comparable institutional custody platforms, including custody APIs, wallet administration, transaction authorization, and security policies. Advanced proficiency in Rust, Go, or another high-performance backend language, with demonstrated ability to work in Rust-based microservices. Expertise in distributed systems, including REST, gRPC, asynchronous processing, concurrency, fault tolerance, and event-driven architectures. Strong database engineering experience, including PostgreSQL or comparable transactional databases, ACID guarantees, concurrency control, and data integrity. Production experience with AWS, Docker, CI/CD, monitoring, and infrastructure security, including deploying and troubleshooting mission-critical services. Deep understanding of blockchain transaction infrastructure, cryptographic signing, wallet architecture, and secure digital asset transfers. Experience integrating third-party financial services, including payment gateways, banking APIs, fiat on/off ramps, or cryptocurrency exchanges. Strong security engineering knowledge, including encryption, access controls, secrets management, transaction authorization, and financial-system security practices. Demonstrated ability to independently own complex production systems, investigate unfamiliar codebases, resolve integration problems, and deliver reliable infrastructure without unnecessary redesign. Experience with automated integration and end-to-end testing for financial transactions, including duplicate processing, partial failures, reconciliation discrepancies, and recovery scenarios. Strong technical documentation and communication skills, with demonstrated experience collaborating across backend, infrastructure, blockchain, and financial engineering teams. Highly Preferred Direct production experience with Fireblocks and TigerBeetle. Hands-on Rust development in financial or high-throughput distributed systems. Experience with Solana, SPL tokens, and blockchain wallet integrations. Experience building cryptocurrency exchanges, payment orchestration platforms, custody infrastructure, or treasury systems. Familiarity with KYC/AML, PCI DSS, and financial services compliance requirements. Evidence of personally engineering and deploying financial infrastructure handling real customer funds at production scale. Additional Information Solutions not problems . Creative problem solver who can courageously propose and support new ideas to our organization. Not interested in best practices, lets build something better! Ability to adapt. An ideal candidate will welcome the opportunity to solve a broad range of problems using a wide array of technologies. Comfortable with ambiguity, shifting priorities and general growing pains of an early-stage technology company An exceptional entrepreneurial judgment that fosters independence over micro-management Understanding of football and international sports a huge plus Deferred compensation This opportunity is designed for entrepreneurial, startup-minded engineers who want to help build a significant global business. This is not free work. Compensation is agreed upon and deferred until funding is secured, at which point it transitions to a competitive, normalized salary plus equity and OleX token ownership. Our entire team, including the founder, operates under this arrangement. This position is intended for individuals who understand the risks of an early-stage startup, are comfortable with uncertain funding timelines, and are motivated by the opportunity to build something substantial while participating in its long-term ownership and success. Ole Ole is located in beautiful Austin Texas, however, this role requires some travel we are privately held and rapidly growing! To apply: https://weworkremotely.com/remote-jobs/travoom-principal-blockchain-payments-gambling-exchange-architect-rust",
+    "published": "Sat, 28 Nov 2026",
+    "remote": true,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 9,
+    "title_hits": [
+      "blockchain"
+    ],
+    "desc_hits": [
+      "crypto",
+      "token",
+      "audit",
+      "security"
+    ],
+    "gulf_onsite": false,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [],
+    "phones": []
+  },
+  {
+    "source": "weworkremotely",
     "title": "Ritual: Validator Engineer",
     "company": "Ritual",
     "location": "Remote",
@@ -659,34 +687,6 @@
       "crypto",
       "audit",
       "dapp"
-    ],
-    "gulf_onsite": false,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [],
-    "phones": []
-  },
-  {
-    "source": "jobicy",
-    "title": "Staff Security Architect",
-    "company": "Kraken",
-    "location": "EMEA,  LATAM,  Canada,  Europe",
-    "url": "https://jobicy.com/jobs/144336-staff-security-architect",
-    "description": "Building the Future of Crypto Our Krakenites are a world-class team with crypto conviction, united by our desire to discover and unlock the potential of crypto and blockchain technology. What makes us different? Kraken is a mission-focused company rooted in crypto values. As a Krakenite, you’ll join us on our mission to accelerate the global adoption of crypto, so that everyone can achieve financial freedom and inclusion. For over a decade, Kraken’s focus on our mission and crypto ethos has attracted many of the most talented crypto experts in the world. Before you apply, please read the Kraken Culture page to learn more about our internal culture, values, and mission. We also expect candidates to familiarize themselves with the Kraken app. Learn how to create a Kraken account here . As a fully remote company, we have Krakenites in 70+ countries who speak over 50 languages. Krakenites are industry pioneers who develop premium crypto products for experienced traders, institutions, and newcomers to the space. Kraken is committed to industry-leading security , crypto education , and world-class client support through our products like Kraken Pro , Desktop , Wallet , and Kraken Futures . Become a Krakenite and build the future of crypto! Proof of work The team We are seeking a skilled & hands-on Senior Security Architect for Kraken Security Labs. Kraken Security Labs provides boutique-style, deeply technical internal security consulting on current and future products. We don't merely provide high-level guidance but indeed get deeply embedded in the different engineering teams and do not mind hands-on work. Our projects span from classical infrastructure security projects, over cryptography, web3, and complex Rust projects, to securing our next generation of AI products. You will work in a small, highly technical team and collaborate with teams all across the company & world. The opportunity Design, review & verify robust security architecture in a heterogeneous environment Conduct thorough security assessments and audits of existing architectures, recommending practical improvements Stay updated with latest (blockchain) security trends, threats and mitigation techniques Provide expertise to our blockchain teams, ensuring secure operational practices Skills you should HODL Proven experience as an IT security expert, with a strong background in application security Experience in security testing diverse application Experience with infrastructure security Basic familiarity with security frameworks (OWASP, NIST, etc) Excellent problem-solving skills and the ability to work in a dynamic, fast-paced environment Strong communication and collaboration skills to effectively remotely work with stakeholders across the organization Unless a specific application deadline is stated in the job posting, applications are accepted on an ongoing basis. Please note, applicants are permitted to redact or remove information on their resume that identifies age, date of birth, or dates of attendance at or graduation from an educational institution. We consider qualified applicants with criminal histories for employment on our team, assessing candidates in a manner consistent with the requirements of the San Francisco Fair Chance Ordinance. Kraken is powered by people from around the world and we celebrate all Krakenites for their diverse talents, backgrounds, contributions and unique perspectives. We hire strictly based on merit, meaning we seek out the candidates with the right abilities, knowledge, and skills considered the most suitable for the job. We encourage you to apply for roles where you don't fully meet the listed requirements, especially if you're passionate or knowledgable about crypto! We may ask candidates to complete job-related skills or work-style assessments as part of our hiring process. These assessments are designed to evaluate competencies relevant to the role and are applied consistently across candidates for similar positions. Assessment results are considered alongside other relevant information, such as experience and interviews, and are not the sole basis for any employment decision. As an equal opportunity employer, we don’t tolerate discrimination or harassment of any kind. Whether that’s based on race, ethnicity, age, gender identity, citizenship, religion, sexual orientation, disability, pregnancy, veteran status or any other protected characteristic as outlined by federal, state or local laws. Stay in the know Follow us on Twitter Learn on the Kraken Blog Connect on LinkedIn Candidate Privacy Notice Building the Future of Crypto Our Krakenites are a world-class team with crypto conviction, united by our desire to discover and unlock the potential of crypto and blockchain technology.What makes us different? Kraken is a mission-focused company rooted in crypto values. As a Krakenite, you’ll join us on our mission to accelerate the global adoption of…",
-    "published": "2026-11-26",
-    "remote": true,
-    "currency": "usd",
-    "salary_min": null,
-    "salary_max": null,
-    "score": 9,
-    "title_hits": [
-      "security"
-    ],
-    "desc_hits": [
-      "blockchain",
-      "web3",
-      "crypto",
-      "audit"
     ],
     "gulf_onsite": false,
     "salary_ok": false,
