@@ -65,6 +65,36 @@
   },
   {
     "source": "linkedin",
+    "title": "HSE Manager",
+    "company": "Anton Drilling Group",
+    "location": "Al-Basra Governorate, Iraq",
+    "url": "https://iq.linkedin.com/jobs/view/hse-manager-4490821844",
+    "description": "1.Responsible for overall HSE management, establishment and implementation of HSE management systems, risk assessments, safety training, incident investigations, internal audits, and compliance with international standards and local regulations. 2.Minimum 10 years of HSE management experience in oil and gas drilling or related industries. 3.Bachelor's degree or above in Safety Engineering, Environmental Engineering, Petroleum Engineering, or a related field. Strong knowledge of ISO 45001, ISO 14001, and HSE management systems is required. NEBOSH, IOSH, or equivalent international certification is preferred. Excellent Chinese and English communication skills are required.",
+    "published": "2026-11-18",
+    "remote": false,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 9,
+    "title_hits": [
+      "hse"
+    ],
+    "desc_hits": [
+      "safety engineer",
+      "risk assessment",
+      "iso 45001",
+      "incident investigation",
+      "environmental engineer",
+      "safety training"
+    ],
+    "gulf_onsite": true,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [],
+    "phones": []
+  },
+  {
+    "source": "linkedin",
     "title": "Manager II, HSE",
     "company": "Worley",
     "location": "Kirkuk, Kirkuk Governorate, Iraq",
@@ -230,6 +260,30 @@
   {
     "source": "linkedin",
     "title": "Environment, Health and Safety Manager",
+    "company": "Nesma Infrastructure & Technology",
+    "location": "Jeddah, Makkah, Saudi Arabia",
+    "url": "https://sa.linkedin.com/jobs/view/environment-health-and-safety-manager-at-nesma-infrastructure-technology-4493625843",
+    "description": "",
+    "published": "2026-11-23",
+    "remote": false,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 6,
+    "title_hits": [
+      "safety manager",
+      "health and safety"
+    ],
+    "desc_hits": [],
+    "gulf_onsite": true,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [],
+    "phones": []
+  },
+  {
+    "source": "linkedin",
+    "title": "Environment, Health and Safety Manager",
     "company": "Jex Recruitment | Connecting top talent with leading companies",
     "location": "Abu Dhabi Emirate, United Arab Emirates",
     "url": "https://ae.linkedin.com/jobs/view/environment-health-and-safety-manager-at-jex-recruitment-connecting-top-talent-with-leading-companies-4492780410",
@@ -325,6 +379,32 @@
   },
   {
     "source": "linkedin",
+    "title": "HSE Supervisor",
+    "company": "Anton Drilling Group",
+    "location": "Al-Basra Governorate, Iraq",
+    "url": "https://iq.linkedin.com/jobs/view/hse-supervisor-4490821845",
+    "description": "1.Responsible for daily HSE supervision, site inspections, hazard identification, risk control, emergency response, safety training, and implementation of HSE requirements at the drilling site. 2.Minimum 10 years of HSE management experience or at least 5 years of safety supervision experience, preferably in Iraq drilling projects. 3.Good English communication skills and strong on-site safety management capabilities are required. NEBOSH certification is preferred.",
+    "published": "2026-11-18",
+    "remote": false,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 5,
+    "title_hits": [
+      "hse"
+    ],
+    "desc_hits": [
+      "site safety",
+      "safety training"
+    ],
+    "gulf_onsite": true,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [],
+    "phones": []
+  },
+  {
+    "source": "linkedin",
     "title": "Environment Health Safety Lead",
     "company": "OilSERV",
     "location": "Kirkuk, Kirkuk Governorate, Iraq",
@@ -343,52 +423,6 @@
       "incident investigation",
       "site safety"
     ],
-    "gulf_onsite": true,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [],
-    "phones": []
-  },
-  {
-    "source": "linkedin",
-    "title": "HSE Manager",
-    "company": "Anton Drilling Group",
-    "location": "Al-Basra Governorate, Iraq",
-    "url": "https://iq.linkedin.com/jobs/view/hse-manager-4490821844",
-    "description": "",
-    "published": "2026-11-18",
-    "remote": false,
-    "currency": null,
-    "salary_min": null,
-    "salary_max": null,
-    "score": 3,
-    "title_hits": [
-      "hse"
-    ],
-    "desc_hits": [],
-    "gulf_onsite": true,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [],
-    "phones": []
-  },
-  {
-    "source": "linkedin",
-    "title": "HSE Supervisor",
-    "company": "Anton Drilling Group",
-    "location": "Al-Basra Governorate, Iraq",
-    "url": "https://iq.linkedin.com/jobs/view/hse-supervisor-4490821845",
-    "description": "",
-    "published": "2026-11-18",
-    "remote": false,
-    "currency": null,
-    "salary_min": null,
-    "salary_max": null,
-    "score": 3,
-    "title_hits": [
-      "hse"
-    ],
-    "desc_hits": [],
     "gulf_onsite": true,
     "salary_ok": false,
     "salary_str": "",
@@ -571,29 +605,6 @@
     "score": 3,
     "title_hits": [
       "ehs"
-    ],
-    "desc_hits": [],
-    "gulf_onsite": true,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [],
-    "phones": []
-  },
-  {
-    "source": "linkedin",
-    "title": "Health Safety Environment Officer",
-    "company": "UCC Holding",
-    "location": "Riyadh, Saudi Arabia",
-    "url": "https://sa.linkedin.com/jobs/view/health-safety-environment-officer-at-ucc-holding-4491245008",
-    "description": "",
-    "published": "2026-11-17",
-    "remote": false,
-    "currency": null,
-    "salary_min": null,
-    "salary_max": null,
-    "score": 3,
-    "title_hits": [
-      "health safety environment"
     ],
     "desc_hits": [],
     "gulf_onsite": true,
