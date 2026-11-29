@@ -16589,6 +16589,90 @@
       "company": "Nebius",
       "source": "jobicy",
       "first_seen": "2026-11-29"
+    },
+    "https://sa.linkedin.com/jobs/view/occupational-health-and-safety-officer-at-tenas-factory-4494243809": {
+      "title": "occupational health and safety officer",
+      "company": "TENAS Factory",
+      "source": "linkedin",
+      "first_seen": "2026-11-29"
+    },
+    "https://weworkremotely.com/remote-jobs/ping-identity-senior-director-site-reliability-engineering": {
+      "title": "Ping Identity: Senior Director, Site Reliability Engineering",
+      "company": "Ping Identity",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-29"
+    },
+    "https://weworkremotely.com/remote-jobs/okx-senior-compliance-manager-derivatives-trade-reporting": {
+      "title": "OKX: Senior Compliance Manager, Derivatives Trade Reporting",
+      "company": "OKX",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-29"
+    },
+    "https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-payments-aircover-insurance-platform": {
+      "title": "Airbnb: Staff Software Engineer, Payments (AirCover Insurance Platform)",
+      "company": "Airbnb",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-29"
+    },
+    "https://weworkremotely.com/remote-jobs/customer-io-staff-software-engineer-product-ai": {
+      "title": "Customer.io: Staff Software Engineer, Product/AI",
+      "company": "Customer.io",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-29"
+    },
+    "https://weworkremotely.com/remote-jobs/gitlab-corporate-development-director": {
+      "title": "GitLab: Corporate Development Director",
+      "company": "GitLab",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-29"
+    },
+    "https://weworkremotely.com/remote-jobs/bybit-p2p-regional-operations-africa": {
+      "title": "Bybit: P2P Regional Operations - Africa",
+      "company": "Bybit",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-29"
+    },
+    "https://weworkremotely.com/remote-jobs/okx-senior-compliance-analyst": {
+      "title": "OKX: Senior Compliance Analyst",
+      "company": "OKX",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-29"
+    },
+    "https://weworkremotely.com/remote-jobs/keeper-security-it-support-specialist-tier-2": {
+      "title": "Keeper Security: IT Support Specialist, Tier 2",
+      "company": "Keeper Security",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-29"
+    },
+    "https://weworkremotely.com/remote-jobs/bybit-governance-intern-business-manager": {
+      "title": "Bybit: Governance Intern / Business Manager",
+      "company": "Bybit",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-29"
+    },
+    "https://weworkremotely.com/remote-jobs/keeper-security-inside-sales-representative-mm-emea-pam": {
+      "title": "Keeper Security: Inside Sales Representative MM, EMEA (PAM)",
+      "company": "Keeper Security",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-29"
+    },
+    "https://weworkremotely.com/remote-jobs/airbnb-systems-engineer-tech-foundations-jira-cloud": {
+      "title": "Airbnb: Systems Engineer, Tech Foundations (Jira cloud)",
+      "company": "Airbnb",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-29"
+    },
+    "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer": {
+      "title": "BeyondTrust: Sr Software Development Engineer",
+      "company": "BeyondTrust",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-29"
+    },
+    "https://weworkremotely.com/remote-jobs/beyondtrust-sr-site-reliability-engineer": {
+      "title": "BeyondTrust: Sr Site Reliability Engineer",
+      "company": "BeyondTrust",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-29"
     }
   },
   "applied": {
@@ -18040,6 +18124,20 @@
       "to": "cybersecurity@parsons.com",
       "title": "HSE Officer",
       "company": "Parsons Corporation"
+    },
+    "https://sa.linkedin.com/jobs/view/occupational-health-and-safety-officer-at-tenas-factory-4494243809::email": {
+      "date": "2026-11-29 23:01",
+      "via": "email",
+      "to": "%20saad.almutairi@tenasfactory.com",
+      "title": "occupational health and safety officer",
+      "company": "TENAS Factory"
+    },
+    "https://sa.linkedin.com/jobs/view/health-safety-environment-officer-at-ucc-holding-4491245008::email": {
+      "date": "2026-11-29 23:01",
+      "via": "email",
+      "to": "info@ucc.com",
+      "title": "Health Safety Environment Officer",
+      "company": "UCC Holding"
     }
   },
   "sent": {
@@ -18962,6 +19060,16 @@
       "kind": "email",
       "to": "cybersecurity@parsons.com",
       "date": "2026-11-29 00:15"
+    },
+    "https://sa.linkedin.com/jobs/view/occupational-health-and-safety-officer-at-tenas-factory-4494243809": {
+      "kind": "email",
+      "to": "%20saad.almutairi@tenasfactory.com",
+      "date": "2026-11-29 23:01"
+    },
+    "https://sa.linkedin.com/jobs/view/health-safety-environment-officer-at-ucc-holding-4491245008": {
+      "kind": "email",
+      "to": "info@ucc.com",
+      "date": "2026-11-29 23:01"
     }
   },
   "replies": []
