@@ -16673,6 +16673,222 @@
       "company": "BeyondTrust",
       "source": "weworkremotely",
       "first_seen": "2026-11-29"
+    },
+    "https://sa.linkedin.com/jobs/view/sr-hse-engineer-alfanar-electric-at-alfanar-4495910902": {
+      "title": "Sr. HSE Engineer - alfanar Electric",
+      "company": "alfanar",
+      "source": "linkedin",
+      "first_seen": "2026-11-30"
+    },
+    "https://sa.linkedin.com/jobs/view/hse-engineer-at-fnrco-4496319663": {
+      "title": "HSE Engineer",
+      "company": "FNRCO",
+      "source": "linkedin",
+      "first_seen": "2026-11-30"
+    },
+    "https://iq.linkedin.com/jobs/view/qhse-section-head-at-geo-jade-middle-east-sbipro-fz-llc-4494516042": {
+      "title": "QHSE Section Head",
+      "company": "Geo-Jade Middle East SBIPRO FZ-LLC",
+      "source": "linkedin",
+      "first_seen": "2026-11-30"
+    },
+    "https://sa.linkedin.com/jobs/view/ehs-supervisor-at-lenovo-4466506596": {
+      "title": "EHS Supervisor",
+      "company": "Lenovo",
+      "source": "linkedin",
+      "first_seen": "2026-11-30"
+    },
+    "https://sa.linkedin.com/jobs/view/health-safety-environment-officer-at-el-seif-operation-and-maintenance-4493342596": {
+      "title": "Health Safety Environment Officer",
+      "company": "El Seif Operation and Maintenance",
+      "source": "linkedin",
+      "first_seen": "2026-11-30"
+    },
+    "https://ae.linkedin.com/jobs/view/officer-health-and-safety-at-capital-health-screening-center-chsc-4495920828": {
+      "title": "Officer, Health and Safety",
+      "company": "Capital Health Screening Center (CHSC)",
+      "source": "linkedin",
+      "first_seen": "2026-11-30"
+    },
+    "https://ae.linkedin.com/jobs/view/industrial-hygiene-consultant-at-bureau-veritas-4494338451": {
+      "title": "Industrial Hygiene Consultant",
+      "company": "Bureau Veritas",
+      "source": "linkedin",
+      "first_seen": "2026-11-30"
+    },
+    "https://sa.linkedin.com/jobs/view/safety-engineer-at-sasref-4254322174": {
+      "title": "Safety Engineer",
+      "company": "SASREF",
+      "source": "linkedin",
+      "first_seen": "2026-11-30"
+    },
+    "https://www.linkedin.com/jobs/view/blockchain-developer-at-jobgether-4495685913": {
+      "title": "Blockchain Developer",
+      "company": "Jobgether",
+      "source": "linkedin",
+      "first_seen": "2026-11-30"
+    },
+    "https://weworkremotely.com/remote-jobs/databricks-senior-staff-security-assurance-engineer-public-sector": {
+      "title": "Databricks: Senior Staff Security Assurance Engineer - Public Sector",
+      "company": "Databricks",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-30"
+    },
+    "https://weworkremotely.com/remote-jobs/bybit-principal-security-operation-engineer": {
+      "title": "Bybit: Principal Security Operation Engineer",
+      "company": "Bybit",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-30"
+    },
+    "https://jobicy.com/jobs/164982-webapp-offensive-security-software-engineer": {
+      "title": "WebApp Offensive Security Software Engineer",
+      "company": "Horizon3.ai",
+      "source": "jobicy",
+      "first_seen": "2026-11-30"
+    },
+    "https://jobicy.com/jobs/164955-senior-internal-auditor-anz": {
+      "title": "Senior Internal Auditor – ANZ",
+      "company": "Binance",
+      "source": "jobicy",
+      "first_seen": "2026-11-30"
+    },
+    "https://weworkremotely.com/remote-jobs/vercel-security-software-engineer-detection-response": {
+      "title": "Vercel: Security Software Engineer, Detection & Response",
+      "company": "Vercel",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-30"
+    },
+    "https://weworkremotely.com/remote-jobs/maven-clinic-senior-security-engineer-detection-response": {
+      "title": "Maven Clinic: Senior Security Engineer, Detection & Response",
+      "company": "Maven Clinic",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-30"
+    },
+    "https://weworkremotely.com/remote-jobs/dropbox-security-engineer-iam": {
+      "title": "Dropbox: Security Engineer, IAM",
+      "company": "Dropbox",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-30"
+    },
+    "https://weworkremotely.com/remote-jobs/zscaler-insider-risk-security-engineer": {
+      "title": "Zscaler: Insider Risk Security Engineer",
+      "company": "Zscaler",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-30"
+    },
+    "https://weworkremotely.com/remote-jobs/keeper-security-lead-qa-engineer-enterprise-platform": {
+      "title": "Keeper Security: Lead QA Engineer, Enterprise Platform",
+      "company": "Keeper Security",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-30"
+    },
+    "https://jobicy.com/jobs/158127-commercial-counsel": {
+      "title": "Commercial Counsel",
+      "company": "Socket",
+      "source": "jobicy",
+      "first_seen": "2026-11-30"
+    },
+    "https://jobicy.com/jobs/158116-technical-enablement-manager": {
+      "title": "Technical Enablement Manager",
+      "company": "Socket",
+      "source": "jobicy",
+      "first_seen": "2026-11-30"
+    },
+    "https://jobicy.com/jobs/164938-regional-sales-manager-bay-area": {
+      "title": "Regional Sales Manager (Bay Area)",
+      "company": "Okta",
+      "source": "jobicy",
+      "first_seen": "2026-11-30"
+    },
+    "https://jobicy.com/jobs/164929-enterprise-account-executive-west-3": {
+      "title": "Enterprise Account Executive, West",
+      "company": "Okta",
+      "source": "jobicy",
+      "first_seen": "2026-11-30"
+    },
+    "https://jobicy.com/jobs/158106-director-global-alliances-accenture": {
+      "title": "Director, Global Alliances – Accenture",
+      "company": "Ping Identity",
+      "source": "jobicy",
+      "first_seen": "2026-11-30"
+    },
+    "https://jobicy.com/jobs/164975-senior-research-staff-adversarial-intelligence": {
+      "title": "Senior Research Staff, Adversarial Intelligence",
+      "company": "Horizon3.ai",
+      "source": "jobicy",
+      "first_seen": "2026-11-30"
+    },
+    "https://jobicy.com/jobs/164920-account-executive-43": {
+      "title": "Account Executive",
+      "company": "Twilio",
+      "source": "jobicy",
+      "first_seen": "2026-11-30"
+    },
+    "https://jobicy.com/jobs/164964-gtm-solutions-management-director": {
+      "title": "GTM Solutions Management Director",
+      "company": "Ping Identity",
+      "source": "jobicy",
+      "first_seen": "2026-11-30"
+    },
+    "https://weworkremotely.com/remote-jobs/galileo-manager-licensing-and-credentialing": {
+      "title": "Galileo: Manager, Licensing and Credentialing",
+      "company": "Galileo",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-30"
+    },
+    "https://weworkremotely.com/remote-jobs/coinbase-inbound-specialist-ii-premium-wealth": {
+      "title": "Coinbase: Inbound Specialist II, Premium & Wealth",
+      "company": "Coinbase",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-30"
+    },
+    "https://jobicy.com/jobs/164957-social-content-manager": {
+      "title": "Social & Content Manager",
+      "company": "Binance",
+      "source": "jobicy",
+      "first_seen": "2026-11-30"
+    },
+    "https://jobicy.com/jobs/164932-government-security-operations-architect": {
+      "title": "Government Security Operations Architect",
+      "company": "Geotab",
+      "source": "jobicy",
+      "first_seen": "2026-11-30"
+    },
+    "https://weworkremotely.com/remote-jobs/beyondtrust-sr-staff-software-development-engineer": {
+      "title": "BeyondTrust: Sr Staff Software Development Engineer",
+      "company": "BeyondTrust",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-30"
+    },
+    "https://weworkremotely.com/remote-jobs/bybit-payment-bd-lead": {
+      "title": "Bybit: Payment BD Lead",
+      "company": "Bybit",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-30"
+    },
+    "https://jobicy.com/jobs/164930-technical-solution-analyst-tsa": {
+      "title": "Technical Solution Analyst (TSA)",
+      "company": "GridUnity",
+      "source": "jobicy",
+      "first_seen": "2026-11-30"
+    },
+    "https://weworkremotely.com/remote-jobs/beyondtrust-staff-site-reliability-engineer": {
+      "title": "BeyondTrust: Staff Site Reliability Engineer",
+      "company": "BeyondTrust",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-30"
+    },
+    "https://weworkremotely.com/remote-jobs/coupa-vp-software-engineering-quality-and-developer-experience-11981": {
+      "title": "Coupa: VP, Software Engineering, Quality and Developer Experience - 11981",
+      "company": "Coupa",
+      "source": "weworkremotely",
+      "first_seen": "2026-11-30"
+    },
+    "https://jobicy.com/jobs/164939-project-manager-10": {
+      "title": "Project Manager",
+      "company": "GridUnity",
+      "source": "jobicy",
+      "first_seen": "2026-11-30"
     }
   },
   "applied": {
@@ -18138,6 +18354,13 @@
       "to": "info@ucc.com",
       "title": "Health Safety Environment Officer",
       "company": "UCC Holding"
+    },
+    "https://www.linkedin.com/jobs/view/blockchain-developer-at-jobgether-4495685913::email": {
+      "date": "2026-11-30 15:57",
+      "via": "email",
+      "to": "home-women-1@3x.webp",
+      "title": "Blockchain Developer",
+      "company": "Jobgether"
     }
   },
   "sent": {
@@ -19070,6 +19293,11 @@
       "kind": "email",
       "to": "info@ucc.com",
       "date": "2026-11-29 23:01"
+    },
+    "https://www.linkedin.com/jobs/view/blockchain-developer-at-jobgether-4495685913": {
+      "kind": "email",
+      "to": "home-women-1@3x.webp",
+      "date": "2026-11-30 15:57"
     }
   },
   "replies": []
