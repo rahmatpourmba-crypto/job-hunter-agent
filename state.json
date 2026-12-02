@@ -17069,6 +17069,228 @@
       "company": "ClearGrid",
       "source": "linkedin",
       "first_seen": "2026-12-01"
+    },
+    "https://sa.linkedin.com/jobs/view/hse-engineer-hse-manager-at-qureos-4496659729": {
+      "title": "HSE Engineer/HSE Manager",
+      "company": "Qureos",
+      "source": "linkedin",
+      "first_seen": "2026-12-02"
+    },
+    "https://ae.linkedin.com/jobs/view/hsew-engineer-at-atkinsr%C3%A9alis-4495512435": {
+      "title": "HSEW Engineer",
+      "company": "AtkinsRéalis",
+      "source": "linkedin",
+      "first_seen": "2026-12-02"
+    },
+    "https://ae.linkedin.com/jobs/view/occupational-hygiene-team-lead-at-bureau-veritas-4496641492": {
+      "title": "Occupational Hygiene Team Lead",
+      "company": "Bureau Veritas",
+      "source": "linkedin",
+      "first_seen": "2026-12-02"
+    },
+    "https://sa.linkedin.com/jobs/view/health-safety-manager-at-aecom-4496220842": {
+      "title": "Health & Safety Manager",
+      "company": "AECOM",
+      "source": "linkedin",
+      "first_seen": "2026-12-02"
+    },
+    "https://jobicy.com/jobs/165103-senior-platform-security-engineer": {
+      "title": "Senior Platform Security Engineer",
+      "company": "Discord",
+      "source": "jobicy",
+      "first_seen": "2026-12-02"
+    },
+    "https://jobicy.com/jobs/165197-senior-backend-engineer-17": {
+      "title": "Senior Backend Engineer",
+      "company": "Zerion",
+      "source": "jobicy",
+      "first_seen": "2026-12-02"
+    },
+    "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-product-security": {
+      "title": "Maven Clinic: Staff Software Engineer - Product Security",
+      "company": "Maven Clinic",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-02"
+    },
+    "https://weworkremotely.com/remote-jobs/tines-engineering-manager-government-cloud": {
+      "title": "Tines: Engineering Manager - Government Cloud",
+      "company": "Tines",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-02"
+    },
+    "https://jobicy.com/jobs/165258-principal-product-manager-enterprise-admin-experience": {
+      "title": "Principal Product Manager - Enterprise Admin Experience",
+      "company": "AlphaSense",
+      "source": "jobicy",
+      "first_seen": "2026-12-02"
+    },
+    "https://weworkremotely.com/remote-jobs/coinbase-manager-sec-reporting": {
+      "title": "Coinbase: Manager, SEC Reporting",
+      "company": "Coinbase",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-02"
+    },
+    "https://jobicy.com/jobs/165137-senior-software-engineer-data-platform-4": {
+      "title": "Senior Software Engineer, Data Platform",
+      "company": "Doximity",
+      "source": "jobicy",
+      "first_seen": "2026-12-02"
+    },
+    "https://jobicy.com/jobs/165252-principal-life-sciences-solutions-marketing": {
+      "title": "Principal, Life Sciences Solutions Marketing",
+      "company": "AlphaSense",
+      "source": "jobicy",
+      "first_seen": "2026-12-02"
+    },
+    "https://jobicy.com/jobs/165254-strategic-account-executive-fed": {
+      "title": "Strategic Account Executive (FED)",
+      "company": "Datadog",
+      "source": "jobicy",
+      "first_seen": "2026-12-02"
+    },
+    "https://weworkremotely.com/remote-jobs/okx-vip-relationship-manager-emerging-markets": {
+      "title": "OKX: VIP Relationship Manager, Emerging Markets",
+      "company": "OKX",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-02"
+    },
+    "https://jobicy.com/jobs/165218-senior-cloud-security-engineer-f-m-d-2": {
+      "title": "Senior Cloud Security Engineer (f/m/d)",
+      "company": "ecosio",
+      "source": "jobicy",
+      "first_seen": "2026-12-02"
+    },
+    "https://jobicy.com/jobs/165209-senior-software-engineer-java-2": {
+      "title": "Senior Software Engineer (Java)",
+      "company": "Binance",
+      "source": "jobicy",
+      "first_seen": "2026-12-02"
+    },
+    "https://weworkremotely.com/remote-jobs/bounteous-ai-application-architect-engineer-ai-lead-backend-architecture-contract": {
+      "title": "Bounteous: AI Application Architect/Engineer (AI Lead & Backend Architecture) - (Contract)",
+      "company": "Bounteous",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-02"
+    },
+    "https://weworkremotely.com/remote-jobs/eversana-cloud-data-architect": {
+      "title": "EVERSANA: Cloud Data Architect",
+      "company": "EVERSANA",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-02"
+    },
+    "https://jobicy.com/jobs/165157-data-analyst-network-analytics": {
+      "title": "Data Analyst, Network Analytics",
+      "company": "Quest Analytics",
+      "source": "jobicy",
+      "first_seen": "2026-12-02"
+    },
+    "https://jobicy.com/jobs/165291-lead-engineer-south-korea": {
+      "title": "Lead Engineer (South Korea)",
+      "company": "BJAK",
+      "source": "jobicy",
+      "first_seen": "2026-12-02"
+    },
+    "https://jobicy.com/jobs/165290-lead-engineer-vietnam": {
+      "title": "Lead Engineer (Vietnam)",
+      "company": "BJAK",
+      "source": "jobicy",
+      "first_seen": "2026-12-02"
+    },
+    "https://jobicy.com/jobs/165289-lead-engineer-thailand": {
+      "title": "Lead Engineer (Thailand)",
+      "company": "BJAK",
+      "source": "jobicy",
+      "first_seen": "2026-12-02"
+    },
+    "https://jobicy.com/jobs/165288-lead-engineer-china": {
+      "title": "Lead Engineer (China)",
+      "company": "BJAK",
+      "source": "jobicy",
+      "first_seen": "2026-12-02"
+    },
+    "https://jobicy.com/jobs/165287-lead-engineer-singapore": {
+      "title": "Lead Engineer (Singapore)",
+      "company": "BJAK",
+      "source": "jobicy",
+      "first_seen": "2026-12-02"
+    },
+    "https://jobicy.com/jobs/165286-lead-engineer-hong-kong": {
+      "title": "Lead Engineer (Hong Kong)",
+      "company": "BJAK",
+      "source": "jobicy",
+      "first_seen": "2026-12-02"
+    },
+    "https://jobicy.com/jobs/165285-lead-engineer-ai-payments-app": {
+      "title": "Lead Engineer - AI Payments App",
+      "company": "BJAK",
+      "source": "jobicy",
+      "first_seen": "2026-12-02"
+    },
+    "https://jobicy.com/jobs/165284-lead-engineer-travel-fx-app": {
+      "title": "Lead Engineer - Travel FX App",
+      "company": "BJAK",
+      "source": "jobicy",
+      "first_seen": "2026-12-02"
+    },
+    "https://jobicy.com/jobs/165283-lead-engineer-wealth-management-app": {
+      "title": "Lead Engineer - Wealth Management App",
+      "company": "BJAK",
+      "source": "jobicy",
+      "first_seen": "2026-12-02"
+    },
+    "https://jobicy.com/jobs/165282-lead-engineer-stock-trading-app": {
+      "title": "Lead Engineer - Stock Trading App",
+      "company": "BJAK",
+      "source": "jobicy",
+      "first_seen": "2026-12-02"
+    },
+    "https://jobicy.com/jobs/165281-lead-engineer-wealth-management-apps": {
+      "title": "Lead Engineer - Wealth Management Apps",
+      "company": "BJAK",
+      "source": "jobicy",
+      "first_seen": "2026-12-02"
+    },
+    "https://jobicy.com/jobs/165280-engineering-manager-18": {
+      "title": "Engineering Manager",
+      "company": "BJAK",
+      "source": "jobicy",
+      "first_seen": "2026-12-02"
+    },
+    "https://jobicy.com/jobs/165279-engineering-manager-ai-payments-app": {
+      "title": "Engineering Manager - AI Payments App",
+      "company": "BJAK",
+      "source": "jobicy",
+      "first_seen": "2026-12-02"
+    },
+    "https://jobicy.com/jobs/165278-engineering-manager-travel-fx-app": {
+      "title": "Engineering Manager - Travel FX App",
+      "company": "BJAK",
+      "source": "jobicy",
+      "first_seen": "2026-12-02"
+    },
+    "https://jobicy.com/jobs/165277-lead-engineer-ai-native-email-app": {
+      "title": "Lead Engineer - AI-Native Email App",
+      "company": "BJAK",
+      "source": "jobicy",
+      "first_seen": "2026-12-02"
+    },
+    "https://jobicy.com/jobs/165276-engineering-manager-wealth-management-app": {
+      "title": "Engineering Manager - Wealth Management App",
+      "company": "BJAK",
+      "source": "jobicy",
+      "first_seen": "2026-12-02"
+    },
+    "https://jobicy.com/jobs/165275-engineering-manager-stock-trading-app": {
+      "title": "Engineering Manager - Stock Trading App",
+      "company": "BJAK",
+      "source": "jobicy",
+      "first_seen": "2026-12-02"
+    },
+    "https://jobicy.com/jobs/165274-engineering-manager-ai-native-email-app": {
+      "title": "Engineering Manager - AI-Native Email App",
+      "company": "BJAK",
+      "source": "jobicy",
+      "first_seen": "2026-12-02"
     }
   },
   "applied": {
