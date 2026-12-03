@@ -17291,6 +17291,198 @@
       "company": "BJAK",
       "source": "jobicy",
       "first_seen": "2026-12-02"
+    },
+    "https://iq.linkedin.com/jobs/view/spp-o-m-hse-lead-at-totalenergies-4497637291": {
+      "title": "SPP - O&M HSE Lead",
+      "company": "TotalEnergies",
+      "source": "linkedin",
+      "first_seen": "2026-12-03"
+    },
+    "https://www.gulftalent.com/qatar/jobs/site-engineer-road-660557": {
+      "title": "Site Engineer - Road",
+      "company": "Italconsult S.P.A",
+      "source": "gulftalent_qatar",
+      "first_seen": "2026-12-03"
+    },
+    "https://jobicy.com/jobs/165413-senior-api-partnerships-executive-l3": {
+      "title": "Senior API Partnerships Executive (L3)",
+      "company": "CoinGecko",
+      "source": "jobicy",
+      "first_seen": "2026-12-03"
+    },
+    "https://weworkremotely.com/remote-jobs/veracode-ai-security-engineer": {
+      "title": "Veracode: AI Security Engineer",
+      "company": "Veracode",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-03"
+    },
+    "https://jobicy.com/jobs/165512-senior-security-engineering-manager": {
+      "title": "Senior Security Engineering Manager",
+      "company": "Brain Co.",
+      "source": "jobicy",
+      "first_seen": "2026-12-03"
+    },
+    "https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-4": {
+      "title": "Twilio: Machine Learning Engineer 4",
+      "company": "Twilio",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-03"
+    },
+    "https://weworkremotely.com/remote-jobs/coinbase-manager-tax-information-reporting-and-withholding-advisory": {
+      "title": "Coinbase: Manager, Tax Information Reporting and Withholding Advisory",
+      "company": "Coinbase",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-03"
+    },
+    "https://weworkremotely.com/remote-jobs/mercury-senior-detection-and-response-engineer": {
+      "title": "Mercury: Senior Detection and Response Engineer",
+      "company": "Mercury",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-03"
+    },
+    "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-web-designer-ai-native-mid-or-senior": {
+      "title": "ZoomInfo Technologies LLC: Web Designer: AI-Native (Mid or Senior)",
+      "company": "ZoomInfo Technologies LLC",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-03"
+    },
+    "https://weworkremotely.com/remote-jobs/mercury-senior-data-engineer": {
+      "title": "Mercury: Senior Data Engineer",
+      "company": "Mercury",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-03"
+    },
+    "https://jobicy.com/jobs/165485-director-of-risk-recovery-enablement": {
+      "title": "Director of Risk & Recovery Enablement",
+      "company": "Branch",
+      "source": "jobicy",
+      "first_seen": "2026-12-03"
+    },
+    "https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-ii-ai-experience-remote-eligible": {
+      "title": "Smartsheet: Sr. Software Engineer II, AI Experience (Remote Eligible)",
+      "company": "Smartsheet",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-03"
+    },
+    "https://weworkremotely.com/remote-jobs/ping-identity-principal-value-advisor": {
+      "title": "Ping Identity: Principal Value Advisor",
+      "company": "Ping Identity",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-03"
+    },
+    "https://weworkremotely.com/remote-jobs/datadog-enterprise-sales-engineer-sled": {
+      "title": "Datadog: Enterprise Sales Engineer - SLED",
+      "company": "Datadog",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-03"
+    },
+    "https://jobicy.com/jobs/165461-senior-site-reliability-engineer-9": {
+      "title": "Senior Site Reliability Engineer",
+      "company": "Lightspeed Commerce",
+      "source": "jobicy",
+      "first_seen": "2026-12-03"
+    },
+    "https://jobicy.com/jobs/165486-staff-software-engineer-applied-ai-remote-us": {
+      "title": "Staff Software Engineer, Applied AI (Remote, US)",
+      "company": "Sayari",
+      "source": "jobicy",
+      "first_seen": "2026-12-03"
+    },
+    "https://weworkremotely.com/remote-jobs/carrot-software-engineer": {
+      "title": "Carrot: Software Engineer",
+      "company": "Carrot",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-03"
+    },
+    "https://jobicy.com/jobs/165489-risk-controls-manager-2": {
+      "title": "Risk Controls Manager",
+      "company": "Branch",
+      "source": "jobicy",
+      "first_seen": "2026-12-03"
+    },
+    "https://jobicy.com/jobs/165465-account-executive-commercial-north-america": {
+      "title": "Account Executive, Commercial, North America",
+      "company": "Sonatype",
+      "source": "jobicy",
+      "first_seen": "2026-12-03"
+    },
+    "https://weworkremotely.com/remote-jobs/anovia-process-trainer-service-desk": {
+      "title": "Anovia: Process Trainer ( Service Desk)",
+      "company": "Anovia",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-03"
+    },
+    "https://weworkremotely.com/remote-jobs/bybit-vip-relationship-manager-korea": {
+      "title": "Bybit: VIP Relationship Manager, Korea",
+      "company": "Bybit",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-03"
+    },
+    "https://weworkremotely.com/remote-jobs/keeper-security-channel-account-manager-canada": {
+      "title": "Keeper Security: Channel Account Manager, Canada",
+      "company": "Keeper Security",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-03"
+    },
+    "https://jobicy.com/jobs/165415-vip-institutional-sales-2": {
+      "title": "VIP & Institutional Sales",
+      "company": "Binance",
+      "source": "jobicy",
+      "first_seen": "2026-12-03"
+    },
+    "https://jobicy.com/jobs/165514-customer-data-analyst": {
+      "title": "Customer Data Analyst",
+      "company": "Fieldguide",
+      "source": "jobicy",
+      "first_seen": "2026-12-03"
+    },
+    "https://jobicy.com/jobs/165508-senior-engineering-manager-platform": {
+      "title": "Senior Engineering Manager, Platform",
+      "company": "Fieldguide",
+      "source": "jobicy",
+      "first_seen": "2026-12-03"
+    },
+    "https://weworkremotely.com/remote-jobs/bounteous-aem-front-end-architect": {
+      "title": "Bounteous: AEM Front End Architect",
+      "company": "Bounteous",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-03"
+    },
+    "https://jobicy.com/jobs/165355-backend-engineer-trusted-agentic-development": {
+      "title": "Backend Engineer, Trusted Agentic Development",
+      "company": "GitLab",
+      "source": "jobicy",
+      "first_seen": "2026-12-03"
+    },
+    "https://jobicy.com/jobs/165494-senior-vice-president-of-product-management": {
+      "title": "Senior Vice President of Product Management",
+      "company": "Cyware",
+      "source": "jobicy",
+      "first_seen": "2026-12-03"
+    },
+    "https://jobicy.com/jobs/165451-senior-manager-data-engineering": {
+      "title": "Senior Manager, Data Engineering",
+      "company": "Palmetto Clean Technology",
+      "source": "jobicy",
+      "first_seen": "2026-12-03"
+    },
+    "https://jobicy.com/jobs/165513-performance-marketing-manager-3": {
+      "title": "Performance Marketing Manager",
+      "company": "Keyfactor, Inc.",
+      "source": "jobicy",
+      "first_seen": "2026-12-03"
+    },
+    "https://jobicy.com/jobs/165506-channel-account-manager-6": {
+      "title": "Channel Account Manager",
+      "company": "Keyfactor, Inc.",
+      "source": "jobicy",
+      "first_seen": "2026-12-03"
+    },
+    "https://jobicy.com/jobs/165373-net-devs-services-remote-only-mexico": {
+      "title": ".NET Devs Services - Remote (Only Mexico)",
+      "company": "Orion Innovation",
+      "source": "jobicy",
+      "first_seen": "2026-12-03"
     }
   },
   "applied": {
