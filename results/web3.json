@@ -36,36 +36,6 @@
     "about": "One accountable group for digital finance — we build the technology, build the business, and guide the growth."
   },
   {
-    "source": "jobicy",
-    "title": "Solidity Compiler Frontend Engineer",
-    "company": "CertiK",
-    "location": "USA",
-    "url": "https://jobicy.com/jobs/142139-solidity-compiler-frontend-engineer",
-    "description": "About the Company One of the fastest-growing and most trusted companies in blockchain security, CertiK is a true market leader. To date, CertiK has worked with over 4,798 clients, secured over $597 billion worth of digital assets, and has monitored over 17,000 projects. Our clients include leading projects such as Aave, Polygon, Yearn, and Chiliz. Investors = Insight Partners, Sequoia, Tiger Global, Coatue Management, Lightspeed, Advent International, SoftBank, Hillhouse Capital, Goldman Sachs, Shunwei Capital, IDG Capital, Wing, Legend Star, Danhua Capital and other investors. About the Role We are seeking an experienced Solidity Compiler Frontend Engineer to join our team working on cutting-edge blockchain compiler infrastructure and formal verification tools. You will participate in developing and optimizing the frontend components of Solidity compilation pipelines, with a focus on static analysis, type checking, and integration with formal verification systems. Responsibilities Design and implement frontend components for the Solidity compiler, including lexical analysis, parsing, AST generation, and semantic analysis. Optimize compiler performance and improve error reporting and diagnostics. Develop integration layers between the Solidity compiler and formal verification tools. Contribute to the evolution of Solidity language features and specification. Collaborate with security researchers to implement static analysis and security checks. Maintain and improve existing compiler infrastructure and tooling. Requirements 3+ years of professional experience in Solidity compiler development or related compiler projects (e.g., EVM-based languages, smart contract compilers) Strong proficiency in Java with deep understanding of Java based compiler development and optimization Solid foundation in compiler theory, including parsing techniques, type systems, and intermediate representations Experience with formal methods or formal verification tools (e.g., SMT solvers, theorem provers, or verification frameworks) Strong understanding of the Ethereum Virtual Machine (EVM) and smart contract execution models Excellent problem-solving skills and attention to detail Preferred Qualifications Experience with LLVM or similar compiler infrastructure Knowledge of programming language semantics and type theory Contributions to open-source compiler projects Experience with Solidity or other blockchain programming languages What We Offer Opportunity to shape the national conversation on blockchain and security. Collaborate with industry-leading security researchers, technologists, and global institutions. Flexible work environment and mission-driven culture. Compensation: If the role is performed in the US, the target annual compensation is $140,000 - $220,000. The exact compensation at which this job is filled will be determined by the skills and experience of qualified candidates. #blockchain#startups#hiring CertiK accepts applications for this position on an ongoing basis. CertiK is proud to offer medical, vision, and dental insurance, 401(k) plan with company matching, life and accidental death and dismemberment insurance, HSA (with high deductible plan), FSA, and other benefits to all full-time employees, along with flexible paid time off and holidays. CertiK also offers a variable commission program for business development sales roles. In compliance with federal law, all persons hired will be required to verify identity and eligibility to work in the United States and to complete the required employment eligibility verification form upon hire. CertiK is proud to be an equal opportunity employer. We will not discriminate against any applicant or employee on the basis of age, race, color, creed, religion, sex, sexual orientation, gender, gender identity or expression, medical condition, national origin, ancestry, citizenship, marital status or civil partnership/union status, physical or mental disability, pregnancy, childbirth, genetic information, military and veteran status, or any other basis prohibited by applicable federal, state or local law. CertiK will consider for employment qualified applicants with criminal histories in a manner consistent with local and federal requirements. https://www.eeoc.gov/sites/default/files/migrated_files/employers/poster_screen_reader_optimized.pdf All CertiK employees are expected to actively support diversity on their teams, and in the Company. About the CompanyOne of the fastest-growing and most trusted companies in blockchain security, CertiK is a true market leader. To date, CertiK has worked with over 4,798 clients, secured over $597 billion worth of digital assets, and has monitored over 17,000 projects. Our clients include leading projects such as Aave, Polygon, Yearn, and Chiliz.Investors =…",
-    "published": "2026-12-02",
-    "remote": true,
-    "currency": "USD",
-    "salary_min": 140000,
-    "salary_max": 597000,
-    "score": 13,
-    "title_hits": [
-      "solidity"
-    ],
-    "desc_hits": [
-      "smart contract",
-      "blockchain",
-      "ethereum",
-      "polygon",
-      "security",
-      "evm"
-    ],
-    "gulf_onsite": false,
-    "salary_ok": true,
-    "salary_str": "$140,000-$597,000",
-    "emails": [],
-    "phones": []
-  },
-  {
     "source": "weworkremotely",
     "title": "MetaMask: Senior Manager, Application Security",
     "company": "MetaMask",
@@ -220,34 +190,6 @@
     "phones": []
   },
   {
-    "source": "jobicy",
-    "title": "Senior API Partnerships Executive (L3)",
-    "company": "CoinGecko",
-    "location": "Singapore",
-    "url": "https://jobicy.com/jobs/165413-senior-api-partnerships-executive-l3",
-    "description": "Coingecko is a global leader in tracking cryptocurrency data. Operating since 2014, Coingecko has built the world's largest cryptocurrency data platform, tracking over 10,000 tokens across more than 400 exchanges, serving over 300 million page views in more than 100 countries, and handling more than 45 billion API calls every month. We are proud to have played a major part in mainstream awareness, adoption, and education of cryptocurrency globally. We at Coingecko believe that cryptocurrency and blockchain will define the future of finance, bringing greater financial and economic freedom around the world. In anticipation of that future, Coingecko is building the foundation to scale cryptocurrency market data to serve billions. CoinGecko is hiring a Senior API Partnerships Executive to sign, onboard and grow partners for the CoinGecko API managed service. Referral partners are the primary focus. Partnerships is a new function at CoinGecko. You will help build, document and run the process alongside the Head of Sales, RevOps and Product Marketing, including partner enablement and events. This is an individual contributor role reporting to the Head of Sales. API is the focus; Ads opportunities from partners are a welcome byproduct. This role is open to candidates who are based in Singapore only. For more junior candidates, the hiring team may assess you as a Mid-Level candidate (L2). We practice transparent salaries and a level structure at CoinGecko: Annual OTE (70-30 base/commission split): L3 Annual OTE – SGD 184,437 L2 Annual OTE – SGD 132,396 Learn more about our level structure at CoinGecko's Career Progression . What You Will Be Doing? Source, screen, sign and onboard referral partners for the API managed service, across agencies, systems integrators, technology integrators, existing API customers, complementary data providers, crypto media and research firms, digital asset treasury companies, data infrastructure providers, security and compliance intelligence firms, and regional go to market partners. Help document the partnerships process as it is built: onboarding steps, referral handoff and partner reviews. Manage a portfolio of partners day to day, keeping a dated next step on every one. Grow existing live partners, including partners who are also API customers, in coordination with Client Success. Deliver partner enablement with Product Marketing, such as onboarding sessions, referral guides and partner one-pagers. Plan and run partner events and co-marketing, such as dinners, webinars and joint content, within the agreed budget. Qualify referrals and work closely with the Account Executives who close them, staying involved through to the deal so the partner hears the outcome. Existing API clients go to Client Success, and Ads opportunities to the Ads team. Run partner sign-up end to end: negotiate terms, follow the Legal and Finance processes, and manage the contract paperwork through to signature. Track every referral through to cash: chase referrals to close, and confirm customer payment with Finance before the partner fee is paid. Support the Head of Sales on strategic partners and on scoping co-sell, resell and integration opportunities. Meet at least one key customer and one partner every week to seek and share referrals and gather product and market feedback. Keep partner pipeline, forecast and referral tracking up to date in HubSpot with RevOps. What We For In You: 4+ years in partnerships, channel, business development or sales, with partner sourced or new business revenue to show for it. Experience in crypto native companies; exposure to institutional finance or market data is a strong plus. A strong understanding of CoinGecko's API product, the crypto and blockchain landscape, and common customer use cases for crypto market data. A network across data providers, infrastructure providers, exchanges or Web3 platforms. Has run a partner or referral program day to day, from signing through to first referrals. Strong written and verbal communication with partner teams and internal stakeholders. Organised and self directed, with CRM discipline and comfort carrying a revenue target. A keen interest in blockchain, cryptocurrency and Web3. Nice to have: API or data product experience; event and community building. Compensation Additional Information Perks at Coingecko: Flexible Work Arrangement : We offer a flexible work arrangement that supports both remote and in-office collaboration. Our offices at 1Powerhouse (Malaysia) and WeWork (Singapore) are available whenever you want to connect and collaborate with your teammates. Comprehensive Insurance Coverage : We provide life and hospitalization coverage for you, along with hospitalization coverage for your dependents. Bonus : You’ll be entitled to a bonus, with terms and conditions. Parking Allowance : Allocated on a claim basis to ease the cost of travelling. Meal Allowance : You will be given a monthly fixed allowance of RM600 or SGD400 to subsidize the cost of your meals. Learning Allowance : You will be allocated an annual budget of USD500 (claim basis) to help you continuously learn in the pursuit of your professional and personal development. Social Activity Allowance : Want to set a date to watch a movie or play futsal with your colleagues? Get it organized and we subsidize a portion (claim basis) of the cost. Annual Company Offsite : We gather once a year to meet each other in person, reflect on the year, and partake in social activities! Coingecko is an equal employment opportunity employer. Qualified candidates are considered for employment without regard to race, religion, gender, gender identity, sexual orientation, national origin, age, military or veteran status, disability, or any other characteristic protected by applicable law. Interested in being a Gecko? Hit the apply button to get started on your application! Coingecko is a global leader in tracking cryptocurrency data. Operating since 2014, Coingecko has built the world's largest cryptocurrency data platform, tracking over 10,000 tokens across more than 400 exchanges, serving over 300 million page views in more than 100 countries, and handling more than 45 billion API calls every month. We are proud to…",
-    "published": "2026-12-02",
-    "remote": true,
-    "currency": "usd",
-    "salary_min": 500000,
-    "salary_max": 500000,
-    "score": 10,
-    "title_hits": [],
-    "desc_hits": [
-      "blockchain",
-      "web3",
-      "defi",
-      "crypto",
-      "token",
-      "security"
-    ],
-    "gulf_onsite": false,
-    "salary_ok": true,
-    "salary_str": "$500,000-$500,000",
-    "emails": [],
-    "phones": []
-  },
-  {
     "source": "weworkremotely",
     "title": "Paxos: Senior Application Security Engineer",
     "company": "Paxos",
@@ -273,8 +215,12 @@
     "gulf_onsite": false,
     "salary_ok": false,
     "salary_str": "",
-    "emails": [],
-    "phones": []
+    "emails": [
+      "subpoenas@paxos.com"
+    ],
+    "phones": [],
+    "emails_source": "paxos.com",
+    "about": "You own the customer relationship while Paxos powers execution, operations, reporting and more."
   },
   {
     "source": "weworkremotely",
@@ -303,8 +249,12 @@
     "gulf_onsite": false,
     "salary_ok": false,
     "salary_str": "",
-    "emails": [],
-    "phones": []
+    "emails": [
+      "careers@ritual.com"
+    ],
+    "phones": [],
+    "emails_source": "ritual.com",
+    "about": "Offers cannot be combined with other discounts, cannot be applied to prior purchases, and may only be redeemed once per eligible new customer."
   },
   {
     "source": "weworkremotely",
@@ -691,6 +641,56 @@
     "gulf_onsite": false,
     "salary_ok": false,
     "salary_str": "",
+    "emails": [],
+    "phones": []
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Instacart: Director IT, Internal Audit",
+    "company": "Instacart",
+    "location": "Remote",
+    "url": "https://weworkremotely.com/remote-jobs/instacart-director-it-internal-audit",
+    "description": "Headquarters: United States - Remote We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers. Instacart has become a lifeline for millions of people, and we’re building the team to help push our shopping cart forward. If you’re ready to do the best work of your life, come join our table. Instacart is a Flex First team There’s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where they do their best work—whether it’s from home, an office, or your favorite coffee shop—while staying connected and building community through regular in-person events. Learn more about our flexible approach to where we work. Why this role is on the menu Instacart is building a best-in-class Internal Audit function from the ground up, and this role is central to it. This leader would add the structure, rigor, and technical depth required to deliver risk-based IT audit engagements at executive-quality standards. Reporting directly to the Head of Internal Audit, this Director will own end-to-end IT audit delivery while building the function's technology capability and strategic priorities. This role is for a seasoned Internal Audit professional who combines deep technical judgment with strong business acumen, excellent communication skills, a collaborative approach, and the drive to build something meaningful. What you'll cook up in your first year Audit Delivery & Reporting IT audit and advisory engagements are delivered end-to-end with executive-quality standards, clear ownership, and defensible scope. Independent audit judgment is applied consistently across engagements. Scope is calibrated to actual risk exposure, root cause analysis is rigorous, and conclusions are well-evidenced — not driven by checkbox compliance. Risk and control frameworks are applied with sound judgment, and findings are translated into clear, actionable narratives that resonate with both technical and non-technical audiences. Hands-on expertise with cloud and data platforms — including AWS, GCP, Datadog, and Okta — is applied to assess controls and design practical, effective solutions across key environments. Team Leadership & Development A high-performing audit team is developed through structured coaching, clear expectations, and tailored development plans, with a culture of excellence, continuous learning, and proactive problem-solving taking hold. AI, Technology & Innovation AI risk and governance considerations — including GenAI and agentic AI model risk, bias, transparency, and data privacy — are integrated into the audit approach. AI-enabled tools and data analytics are adopted to expand coverage, improve efficiency, and enhance audit impact. Tools & Process Improvement The Workiva platform is fully implemented and administered, anchoring the function's first-time build of a risk-based Internal Audit operating model aligned to IIA Standards. Controls are streamlined, manual effort is reduced, and operational efficiency across the audit function improves. Stakeholder Partnerships Productive relationships are built and maintained with business leaders and cross-functional partners — including Finance, Legal, ERM, Compliance, IT, Engineering, and Security — to implement scalable controls. This role serves as a trusted advisor across technology and data teams, shaping audit approaches for complex, AI-driven environments. The secret ingredients we're looking for Must-have pantry staples (Minimum Qualifications) 12-15 years of progressive professional experience, with at least 5 years in a leadership role overseeing IT risk-based audits at a high-growth, global company. Demonstrated experience building a risk-based Internal Audit function from the ground up, with working knowledge of IIA Standards and the ability to apply them in practice. Track record of delivering risk-based audits in a fast-paced, agile technology environment with competing priorities and evolving risk landscapes. Exceptional written communication skills. Able to produce executive-quality audit reports with minimal revision and translate complex technical findings into clear, actionable narratives. Collaborative, relationship-oriented approach with the ability to influence and partner effectively across all levels of the organization. Translate deep technical expertise into impactful, actionable insights that resonate with both technical and non-technical audiences. Optional garnishes (Preferred Qualifications) CISA, CRISC, or CIA certification. One or more of these designations is strongly preferred for this role. #LI-Remote Instacart provides highly market-competitive compensation and benefits in each location where our employees work. This role is remote and the base pay range for a successful candidate is dependent on their permanent work location. Please review our Flex First remote work policy here . Offers may vary based on many factors, such as candidate experience and skills required for the role. Additionally, this role is eligible for a new hire equity grant as well as annual refresh grants. Please rea d more about our benefits offerings here . For US based candidates, the base pay ranges for a successful candidate are listed below. CA, NY, CT, NJ $245,000 — $258,500 USD WA $235,000 — $248,000 USD OR, DE, ME, MA, MD, NH, RI, VT, DC, PA, VA, CO, TX, IL, HI $224,000 — $236,500 USD All other states $204,000 — $215,500 USD To apply: https://weworkremotely.com/remote-jobs/instacart-director-it-internal-audit",
+    "published": "Fri, 27 Nov 2026",
+    "remote": true,
+    "currency": null,
+    "salary_min": 204000,
+    "salary_max": 258500,
+    "score": 8,
+    "title_hits": [
+      "audit"
+    ],
+    "desc_hits": [
+      "security"
+    ],
+    "gulf_onsite": false,
+    "salary_ok": true,
+    "salary_str": "$204,000-$258,500",
+    "emails": [],
+    "phones": []
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Glean: Platform Security Engineer",
+    "company": "Glean",
+    "location": "Remote",
+    "url": "https://weworkremotely.com/remote-jobs/glean-platform-security-engineer",
+    "description": "Headquarters: Remote - US About Glean: Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industry’s most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable AI agents on one secure, open platform. With over 100 enterprise SaaS connectors, flexible LLM choice, and robust APIs, Glean gives organizations the infrastructure to govern, scale, and customize AI across their entire business - without vendor lock-in or costly implementation cycles. At its core, Glean is redefining how enterprises find, use, and act on knowledge. Its Enterprise Graph and Personal Knowledge Graph map the relationships between people, content, and activity, delivering deeply personalized, context-aware responses for every employee. This foundation powers Glean’s agentic capabilities - AI agents that automate real work across teams by accessing the industry’s broadest range of data: enterprise and world, structured and unstructured, historical and real-time. The result: measurable business impact through faster onboarding, hours of productivity gained each week, and smarter, safer decisions at every level. Recognized by Fast Company as one of the World’s Most Innovative Companies (Top 10, 2025), by CNBC’s Disruptor 50, Bloomberg’s AI Startups to Watch (2026), Forbes AI 50, and Gartner’s Tech Innovators in Agentic AI, Glean continues to accelerate its global impact. With customers across 50+ industries and 1,000+ employees in more than 25 countries, we’re helping the world’s largest organizations make every employee AI-fluent, and turning the superintelligent enterprise from concept into reality. If you’re excited to shape how the world works, you’ll help build systems used daily across Microsoft Teams, Zoom, ServiceNow, Zendesk, GitHub, and many more. You'll be deeply embedded where people get things done. You'll ship agentic capabilities on an open, extensible stack, with the craft and care required for enterprise trust, as we bring Work AI to every employee, in every company. About the Role: Glean is seeking a talented security-focused software engineer to join our growing team. In this role, you will play a critical role in developing and maintaining the security foundation of our platform. You will be responsible for designing, implementing, and testing security features across various software components. You will: Design, develop, and maintain secure software for core platform functionalities, particularly focusing on: Authentication and authorization systems Secure communication channels between services (e.g., API security) Secure data storage and access controls Collaborate with cross-functional teams (engineering, product) to integrate security best practices throughout the development lifecycle. Stay up-to-date on the latest security threats, vulnerabilities, and mitigation strategies. Conduct security code reviews and identify potential security risks in existing codebases. Develop and implement automated security testing procedures. Respond to security incidents and participate in incident response procedures. Continuously improve the platform's security posture by identifying and implementing security enhancements. Document security processes, procedures, and best practices. About you: BA/BS in computer science, or related degree, MS a strong plus Minimum 5+ years of experience in software development with a strong focus on security aspects Proven experience in designing and implementing secure authentication and authorization systems In-depth understanding of secure coding principles and best practices (e.g., OWASP Top 10) Experience with secure communication protocols (e.g., TLS/SSL) Familiarity with security testing tools and methodologies (e.g., static code analysis, penetration testing) Excellent problem-solving and analytical skills Strong communication and collaboration skills Ability to work independently and as part of a cross-functional team Passion for security and a commitment to building secure and reliable systems Key knowledge and skills Thrive in a customer-focused, tight-nit and cross-functional environment - being a team player and willing to take on whatever is most impactful for the company is a must. A proactive and positive attitude to lead, learn, troubleshoot and take ownership of both small tasks and large features. An interest/desire to learn and own various aspects of security. Strong coding skills (for example in Go/Python/Java/C++ etc) with an emphasis on designing for reliability and scale, and writing well-tested components. Experience with cloud security principles and tools (AWS Security, GCP Security) Experience with container security (Docker Security, Kubernetes Security) Location: This role is remote Compensation & Benefits: The standard base salary range for this position is $185,000 - $260,000 annually. Compensation offered will be determined by factors such as location, level, job-related knowledge, skills, and experience. Certain roles may be eligible for variable compensation, equity, and benefits. We offer a comprehensive benefits package including competitive compensation, Medical, Vision, and Dental coverage, generous time-off policy, and the opportunity to contribute to your 401k plan to support your long-term goals. When you join, you'll receive a home office improvement stipend, as well as an annual education and wellness stipends to support your growth and wellbeing. We foster a vibrant company culture through regular events, and provide healthy lunches daily to keep you fueled and focused. We are a diverse bunch of people and we want to continue to attract and retain a diverse range of people into our organization. We're committed to an inclusive and diverse company. We do not discriminate based on gender, ethnicity, sexual orientation, religion, civil or family status, age, disability, or race. #LI-REMOTE AI-First Mindset at Glean: At Glean, AI fluency is core to how we work and we're committed to ensuring every new hire feels confident integrating AI into their everyday work. As part of the interview process, you'll complete a brief AI-focused exercise or discussion so we can understand how you think about, design, and use AI to drive impact in your role. Feel free to reference any tools, platforms, or workflows you use today — prior Glean experience isn't required. Global Data Privacy Notice for Job Candidates and Applicants: Depending on your location, the General Data Protection Regulation (GDPR), California Consumer Privacy Act (CCPA), or other privacy laws may regulate the way we manage the data of job applicants. Our full notice outlining how data will be processed as part of the application procedure for applicable locations is available in our Privacy Policy . By submitting your application, you are agreeing to our use and processing of your data as required. US applicants and their applications are subject to arbitration of disputes as outlined in our Applicant Arbitration Agreement . By clicking “Submit Application,” I confirm that I have read the Global Data Privacy Notice and the Applicant Arbitration Agreement , and I agree to the terms. To apply: https://weworkremotely.com/remote-jobs/glean-platform-security-engineer",
+    "published": "Sun, 29 Nov 2026",
+    "remote": true,
+    "currency": null,
+    "salary_min": 185000,
+    "salary_max": 260000,
+    "score": 8,
+    "title_hits": [
+      "security"
+    ],
+    "desc_hits": [
+      "defi"
+    ],
+    "gulf_onsite": false,
+    "salary_ok": true,
+    "salary_str": "$185,000-$260,000",
     "emails": [],
     "phones": []
   }

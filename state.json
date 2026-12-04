@@ -17939,6 +17939,96 @@
       "company": "A Professional Public Accounting, Audit, Tax, And Advisory Firm",
       "source": "gulftalent_uae",
       "first_seen": "2026-12-04"
+    },
+    "https://ae.linkedin.com/jobs/view/hse-engineer-at-parsons-corporation-4498592059": {
+      "title": "HSE Engineer",
+      "company": "Parsons Corporation",
+      "source": "linkedin",
+      "first_seen": "2026-12-04"
+    },
+    "https://ae.linkedin.com/jobs/view/hse-manager-at-parsons-corporation-4498577488": {
+      "title": "HSE Manager",
+      "company": "Parsons Corporation",
+      "source": "linkedin",
+      "first_seen": "2026-12-04"
+    },
+    "https://ae.linkedin.com/jobs/view/safety-engineer-at-parsons-corporation-4498531175": {
+      "title": "Safety Engineer",
+      "company": "Parsons Corporation",
+      "source": "linkedin",
+      "first_seen": "2026-12-04"
+    },
+    "https://ae.linkedin.com/jobs/view/hsew-engineer-substation-projects-at-atkinsr%C3%A9alis-4498521087": {
+      "title": "HSEW Engineer - Substation projects",
+      "company": "AtkinsRéalis",
+      "source": "linkedin",
+      "first_seen": "2026-12-04"
+    },
+    "https://ae.linkedin.com/jobs/view/senior-engineer-hse-at-kbr-inc-4494881783": {
+      "title": "Senior Engineer, HSE",
+      "company": "KBR, Inc.",
+      "source": "linkedin",
+      "first_seen": "2026-12-04"
+    },
+    "https://jobicy.com/jobs/167476-listing-business-development-manager": {
+      "title": "Listing Business Development Manager",
+      "company": "BTSE",
+      "source": "jobicy",
+      "first_seen": "2026-12-04"
+    },
+    "https://jobicy.com/jobs/167468-web3-junior-operations-support-associate-mandarin-speaking": {
+      "title": "[Web3] Junior Operations Support Associate (Mandarin-speaking)",
+      "company": "BTSE",
+      "source": "jobicy",
+      "first_seen": "2026-12-04"
+    },
+    "https://weworkremotely.com/remote-jobs/anthropic-it-systems-engineer-mobile-client-platform-engineer": {
+      "title": "Anthropic: IT Systems Engineer, Mobile Client Platform Engineer",
+      "company": "Anthropic",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-04"
+    },
+    "https://weworkremotely.com/remote-jobs/ping-identity-senior-staff-site-reliability-engineer": {
+      "title": "Ping Identity: Senior Staff Site Reliability Engineer",
+      "company": "Ping Identity",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-04"
+    },
+    "https://weworkremotely.com/remote-jobs/sitetracker-vp-head-of-devsecops": {
+      "title": "Sitetracker: VP, Head of DevSecOps",
+      "company": "Sitetracker",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-04"
+    },
+    "https://jobicy.com/jobs/167479-marketing-partnership-manager": {
+      "title": "Marketing Partnership Manager",
+      "company": "BTSE",
+      "source": "jobicy",
+      "first_seen": "2026-12-04"
+    },
+    "https://weworkremotely.com/remote-jobs/localize-senior-full-stack-product-engineer": {
+      "title": "Localize: Senior Full Stack Product Engineer",
+      "company": "Localize",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-04"
+    },
+    "https://jobicy.com/jobs/167482-otc-institutional-sales": {
+      "title": "OTC Institutional Sales",
+      "company": "BTSE",
+      "source": "jobicy",
+      "first_seen": "2026-12-04"
+    },
+    "https://jobicy.com/jobs/167471-engineering-manager-20": {
+      "title": "Engineering Manager",
+      "company": "Thrill Labs",
+      "source": "jobicy",
+      "first_seen": "2026-12-04"
+    },
+    "https://jobicy.com/jobs/167457-senior-front-end-engineer": {
+      "title": "Senior Front End Engineer",
+      "company": "Thrill Labs",
+      "source": "jobicy",
+      "first_seen": "2026-12-04"
     }
   },
   "applied": {
@@ -19418,6 +19508,27 @@
       "to": "infodesk@larsentoubro.com",
       "title": "Manager - EHS",
       "company": "Larsen & Toubro"
+    },
+    "https://ae.linkedin.com/jobs/view/hse-engineer-at-parsons-corporation-4498592059::email": {
+      "date": "2026-12-04 21:50",
+      "via": "email",
+      "to": "cybersecurity@parsons.com",
+      "title": "HSE Engineer",
+      "company": "Parsons Corporation"
+    },
+    "https://weworkremotely.com/remote-jobs/paxos-senior-application-security-engineer::email": {
+      "date": "2026-12-04 21:50",
+      "via": "email",
+      "to": "subpoenas@paxos.com",
+      "title": "Paxos: Senior Application Security Engineer",
+      "company": "Paxos"
+    },
+    "https://weworkremotely.com/remote-jobs/ritual-growth-engineer::email": {
+      "date": "2026-12-04 21:50",
+      "via": "email",
+      "to": "careers@ritual.com",
+      "title": "Ritual: Growth Engineer",
+      "company": "Ritual"
     }
   },
   "sent": {
@@ -20360,6 +20471,21 @@
       "kind": "email",
       "to": "infodesk@larsentoubro.com",
       "date": "2026-12-01 06:27"
+    },
+    "https://ae.linkedin.com/jobs/view/hse-engineer-at-parsons-corporation-4498592059": {
+      "kind": "email",
+      "to": "cybersecurity@parsons.com",
+      "date": "2026-12-04 21:50"
+    },
+    "https://weworkremotely.com/remote-jobs/paxos-senior-application-security-engineer": {
+      "kind": "email",
+      "to": "subpoenas@paxos.com",
+      "date": "2026-12-04 21:50"
+    },
+    "https://weworkremotely.com/remote-jobs/ritual-growth-engineer": {
+      "kind": "email",
+      "to": "careers@ritual.com",
+      "date": "2026-12-04 21:50"
     }
   },
   "replies": []
