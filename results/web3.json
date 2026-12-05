@@ -1,41 +1,5 @@
 [
   {
-    "source": "linkedin",
-    "title": "Senior Blockchain Developer",
-    "company": "mTransform",
-    "location": "Abu Dhabi Emirate, United Arab Emirates",
-    "url": "https://ae.linkedin.com/jobs/view/senior-blockchain-developer-at-mtransform-4491379456",
-    "description": "mTransform is a crypto platform company based in Abu Dhabi, building at the center of one of the fastest-growing blockchain ecosystems in the world. We're a team of builders — not talkers. We ship real products, move fast, and give our engineers the ownership and autonomy to do their best work. If you're tired of big-company politics and want to actually build something meaningful in crypto, this is your shot. About the Role We're looking for a Senior Blockchain Engineer to own the blockchain layer of our platform. The technical direction for everything blockchain at mTransform. Smart contracts, on-chain integrations, protocol architecture, DeFi workflows, the whole thing. This role reports directly to engineering leadership and has real influence over the product roadmap. What you'll be doing Designing, developing, and deploying smart contracts for DeFi, DEX, CEX, token, and wallet systems Owning smart contract security — audits, testing, vulnerability assessments, and working with external auditors when needed Designing tokenomics implementation, staking mechanisms, liquidity pool architecture, and other DeFi primitives Leading a team of blockchain engineers — code reviews, mentorship, technical guidance, and hiring Making architecture decisions around on-chain vs off-chain logic, gas optimization, security, and scalability Building and maintaining integrations with blockchain networks like Ethereum, Solana, Polygon, or other L1/L2 chains Setting the technical vision and architecture for all blockchain and smart contract work across the platform Collaborating with backend, frontend, and product teams to ship end-to-end features that involve on-chain components Staying on top of the blockchain ecosystem — new protocols, tools, standards, security exploits — and bringing that knowledge back to the team Building internal tools, SDKs, and libraries that make blockchain development faster and safer for the whole engineering org Contributing to the product roadmap from a technical perspective — what's possible, what's risky, what's worth building What we're looking for 8+ years of professional software engineering experience, with at least 3-4 years focused on blockchain development Deep expertise in Solidity and smart contract development in production environments Strong experience with Ethereum and at least one other chain (Solana, Polygon, Arbitrum, Optimism, Avalanche, or similar) Proven track record of leading or technically mentoring a team of engineers Experience building real crypto products — DEX, CEX, DeFi protocols, wallet systems, token platforms, or trading infrastructure Deep understanding of smart contract security, common vulnerabilities (reentrancy, front-running, flash loan attacks), and how to prevent them Hands-on with development frameworks like Hardhat, Foundry, or Truffle Experience with Web3 libraries (ethers.js, web3.js, web3.py, or similar) Comfortable working with EVM internals, gas optimization, and on-chain data indexing (The Graph, custom indexers) Strong fundamentals in distributed systems, cryptography, and consensus mechanisms You communicate clearly, make decisions confidently, and don't need someone managing your day AI Tools & Automation Expertise (Must-Have): Hands-on experience leveraging AI tools and building automated workflows for day-to-day productivity, with the ability to demonstrate your personal AI setup and efficiency workflows during the interview. Experience with advanced smart contract security practices, including formal verification, invariant testing, and automated security tooling Strong understanding of modular blockchain stacks, restaking primitives, and decentralized cross-chain bridge architecture Experience using AI coding assistants (e.g., Cursor, GitHub Copilot) to accelerate smart contract development and debugging Familiarity with AI-driven security tools for automated vulnerability scanning and code review Interest or experience in integrating LLMs or AI agents with on-chain protocols (e.g., automated trading bots, smart contract interaction agents) Nice to have Experience with Rust (especially for Solana or substrate-based chains) Built or contributed to open-source blockchain tools or protocols Smart contract auditing experience or worked closely with audit firms (Trail of Bits, OpenZeppelin, Certik, etc.) Experience with zero-knowledge proofs, rollups, or cross-chain bridges Familiarity with DeFi primitives — AMMs, lending protocols, yield vaults, staking, governance systems Built or maintained a matching engine or order book for a crypto exchange Published research, blog posts, or talks related to blockchain engineering Good to have working knowledge in a regulated crypto environment.",
-    "published": "2026-11-19",
-    "remote": false,
-    "currency": null,
-    "salary_min": null,
-    "salary_max": null,
-    "score": 17,
-    "title_hits": [
-      "blockchain"
-    ],
-    "desc_hits": [
-      "solidity",
-      "smart contract",
-      "web3",
-      "defi",
-      "ethereum",
-      "polygon",
-      "crypto",
-      "token"
-    ],
-    "gulf_onsite": true,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [
-      "info@mtransform.com"
-    ],
-    "phones": [],
-    "emails_source": "mtransform.com",
-    "about": "One accountable group for digital finance — we build the technology, build the business, and guide the growth."
-  },
-  {
     "source": "weworkremotely",
     "title": "MetaMask: Senior Manager, Application Security",
     "company": "MetaMask",
@@ -693,6 +657,31 @@
     "gulf_onsite": false,
     "salary_ok": true,
     "salary_str": "$192,560-$283,200",
+    "emails": [],
+    "phones": []
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Glean: Platform Security Engineer",
+    "company": "Glean",
+    "location": "Remote",
+    "url": "https://weworkremotely.com/remote-jobs/glean-platform-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters: Remote - US About Glean: Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industry’s most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable AI agents on one secure, open platform. With over 100 enterprise SaaS connectors, flexible LLM choice, and robust APIs, Glean gives organizations the infrastructure to govern, scale, and customize AI across their entire business - without vendor lock-in or costly implementation cycles. At its core, Glean is redefining how enterprises find, use, and act on knowledge. Its Enterprise Graph and Personal Knowledge Graph map the relationships between people, content, and activity, delivering deeply personalized, context-aware responses for every employee. This foundation powers Glean’s agentic capabilities - AI agents that automate real work across teams by accessing the industry’s broadest range of data: enterprise and world, structured and unstructured, historical and real-time. The result: measurable business impact through faster onboarding, hours of productivity gained each week, and smarter, safer decisions at every level. Recognized by Fast Company as one of the World’s Most Innovative Companies (Top 10, 2025), by CNBC’s Disruptor 50, Bloomberg’s AI Startups to Watch (2026), Forbes AI 50, and Gartner’s Tech Innovators in Agentic AI, Glean continues to accelerate its global impact. With customers across 50+ industries and 1,000+ employees in more than 25 countries, we’re helping the world’s largest organizations make every employee AI-fluent, and turning the superintelligent enterprise from concept into reality. If you’re excited to shape how the world works, you’ll help build systems used daily across Microsoft Teams, Zoom, ServiceNow, Zendesk, GitHub, and many more. You'll be deeply embedded where people get things done. You'll ship agentic capabilities on an open, extensible stack, with the craft and care required for enterprise trust, as we bring Work AI to every employee, in every company. About the Role: Glean is seeking a talented security-focused software engineer to join our growing team. In this role, you will play a critical role in developing and maintaining the security foundation of our platform. You will be responsible for designing, implementing, and testing security features across various software components. You will: Design, develop, and maintain secure software for core platform functionalities, particularly focusing on: Authentication and authorization systems Secure communication channels between services (e.g., API security) Secure data storage and access controls Collaborate with cross-functional teams (engineering, product) to integrate security best practices throughout the development lifecycle. Stay up-to-date on the latest security threats, vulnerabilities, and mitigation strategies. Conduct security code reviews and identify potential security risks in existing codebases. Develop and implement automated security testing procedures. Respond to security incidents and participate in incident response procedures. Continuously improve the platform's security posture by identifying and implementing security enhancements. Document security processes, procedures, and best practices. About you: BA/BS in computer science, or related degree, MS a strong plus Minimum 5+ years of experience in software development with a strong focus on security aspects Proven experience in designing and implementing secure authentication and authorization systems In-depth understanding of secure coding principles and best practices (e.g., OWASP Top 10) Experience with secure communication protocols (e.g., TLS/SSL) Familiarity with security testing tools and methodologies (e.g., static code analysis, penetration testing) Excellent problem-solving and analytical skills Strong communication and collaboration skills Ability to work independently and as part of a cross-functional team Passion for security and a commitment to building secure and reliable systems Key knowledge and skills Thrive in a customer-focused, tight-nit and cross-functional environment - being a team player and willing to take on whatever is most impactful for the company is a must. A proactive and positive attitude to lead, learn, troubleshoot and take ownership of both small tasks and large features. An interest/desire to learn and own various aspects of security. Strong coding skills (for example in Go/Python/Java/C++ etc) with an emphasis on designing for reliability and scale, and writing well-tested components. Experience with cloud security principles and tools (AWS Security, GCP Security) Experience with container security (Docker Security, Kubernetes Security) Location: This role is remote Compensation & Benefits: The standard base salary range for this position is $185,000 - $260,000 annually. Compensation offered will be determined by factors such as location, level, job-related knowledge, skills, and experience. Certain roles may be eligible for variable compensation, equity, and benefits. We offer a comprehensive benefits package including competitive compensation, Medical, Vision, and Dental coverage, generous time-off policy, and the opportunity to contribute to your 401k plan to support your long-term goals. When you join, you'll receive a home office improvement stipend, as well as an annual education and wellness stipends to support your growth and wellbeing. We foster a vibrant company culture through regular events, and provide healthy lunches daily to keep you fueled and focused. We are a diverse bunch of people and we want to continue to attract and retain a diverse range of people into our organization. We're committed to an inclusive and diverse company. We do not discriminate based on gender, ethnicity, sexual orientation, religion, civil or family status, age, disability, or race. #LI-REMOTE AI-First Mindset at Glean: At Glean, AI fluency is core to how we work and we're committed to ensuring every new hire feels confident integrating AI into their everyday work. As part of the interview process, you'll complete a brief AI-focused exercise or discussion so we can understand how you think about, design, and use AI to drive impact in your role. Feel free to reference any tools, platforms, or workflows you use today — prior Glean experience isn't required. Global Data Privacy Notice for Job Candidates and Applicants: Depending on your location, the General Data Protection Regulation (GDPR), California Consumer Privacy Act (CCPA), or other privacy laws may regulate the way we manage the data of job applicants. Our full notice outlining how data will be processed as part of the application procedure for applicable locations is available in our Privacy Policy . By submitting your application, you are agreeing to our use and processing of your data as required. US applicants and their applications are subject to arbitration of disputes as outlined in our Applicant Arbitration Agreement . By clicking “Submit Application,” I confirm that I have read the Global Data Privacy Notice and the Applicant Arbitration Agreement , and I agree to the terms. To apply: https://weworkremotely.com/remote-jobs/glean-platform-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "published": "Sun, 29 Nov 2026",
+    "remote": true,
+    "currency": null,
+    "salary_min": 185000,
+    "salary_max": 260000,
+    "score": 8,
+    "title_hits": [
+      "security"
+    ],
+    "desc_hits": [
+      "defi"
+    ],
+    "gulf_onsite": false,
+    "salary_ok": true,
+    "salary_str": "$185,000-$260,000",
     "emails": [],
     "phones": []
   }
