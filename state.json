@@ -18029,6 +18029,1494 @@
       "company": "Thrill Labs",
       "source": "jobicy",
       "first_seen": "2026-12-04"
+    },
+    "https://ae.linkedin.com/jobs/view/manager-hse-at-khazna-data-centers-4496592263": {
+      "title": "Manager - HSE",
+      "company": "Khazna Data Centers",
+      "source": "linkedin",
+      "first_seen": "2026-12-05"
+    },
+    "https://www.linkedin.com/jobs/view/senior-software-engineer-onchain-architect-multimodal-clearing-at-jobgether-4497112801": {
+      "title": "Senior Software Engineer (Onchain Architect) - Multimodal Clearing",
+      "company": "Jobgether",
+      "source": "linkedin",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/metamask-senior-manager-application-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "MetaMask: Senior Manager, Application Security",
+      "company": "MetaMask",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/ritual-smart-contract-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Ritual: Smart Contract Engineer",
+      "company": "Ritual",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/gemini-senior-manager-platform-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Gemini: Senior Manager, Platform Security",
+      "company": "Gemini",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/metamask-senior-software-engineer-assets?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "MetaMask: Senior Software Engineer: Assets",
+      "company": "MetaMask",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/okx-senior-compliance-manager-tokenized-securities-venue-americas?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "OKX: Senior Compliance Manager, Tokenized Securities Venue (Americas)",
+      "company": "OKX",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/paxos-senior-application-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Paxos: Senior Application Security Engineer",
+      "company": "Paxos",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/ritual-growth-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Ritual: Growth Engineer",
+      "company": "Ritual",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/cribl-principal-product-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Cribl: Principal Product Security Engineer",
+      "company": "Cribl",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/launchdarkly-senior-manager-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "LaunchDarkly: Senior Manager, Security",
+      "company": "LaunchDarkly",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/discord-senior-platform-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Discord: Senior Platform Security Engineer",
+      "company": "Discord",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/gemini-staff-platform-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Gemini: Staff Platform Security Engineer",
+      "company": "Gemini",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/databricks-senior-staff-security-assurance-engineer-public-sector?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Databricks: Senior Staff Security Assurance Engineer - Public Sector",
+      "company": "Databricks",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/launchdarkly-security-analyst-governance-risk-and-compliance?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "LaunchDarkly: Security Analyst - Governance, Risk, and Compliance",
+      "company": "LaunchDarkly",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/veracode-ai-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Veracode: AI Security Engineer",
+      "company": "Veracode",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/travoom-principal-blockchain-payments-gambling-exchange-architect-rust?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Travoom: Principal Blockchain, Payments, Gambling & Exchange Architect Rust",
+      "company": "Travoom",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/ritual-validator-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Ritual: Validator Engineer",
+      "company": "Ritual",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/ritual-ecosystem-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Ritual: Ecosystem Engineer",
+      "company": "Ritual",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/bybit-principal-security-operation-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "Bybit: Principal Security Operation Engineer",
+      "company": "Bybit",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/okx-head-of-marketing-compliance?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "OKX: Head of Marketing Compliance",
+      "company": "OKX",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/instacart-director-it-internal-audit?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Instacart: Director IT, Internal Audit",
+      "company": "Instacart",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/glean-platform-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Glean: Platform Security Engineer",
+      "company": "Glean",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/dropbox-security-engineer-offensive-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Dropbox: Security Engineer, Offensive Security",
+      "company": "Dropbox",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/datadog-senior-security-sales-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Datadog: Senior Security Sales Engineer",
+      "company": "Datadog",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/datadog-senior-security-sales-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Datadog: Senior Security Sales Engineer",
+      "company": "Datadog",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/mantech-principal-cyber-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "MANTECH: Principal Cyber Security Engineer",
+      "company": "MANTECH",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/coinbase-associate-manager-sox-and-internal-controls?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Coinbase: Associate Manager, SOX and Internal Controls",
+      "company": "Coinbase",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/prove-site-reliability-engineer-sr-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Prove: Site Reliability Engineer, Sr. Site Reliability Engineer",
+      "company": "Prove",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/docker-senior-security-engineer-detection-and-response?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Docker: Senior Security Engineer, Detection and Response",
+      "company": "Docker",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/squarespace-senior-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Squarespace: Senior Security Engineer",
+      "company": "Squarespace",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/coinbase-internal-audit-senior-associate-operations-compliance?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Coinbase: Internal Audit Senior Associate, Operations & Compliance",
+      "company": "Coinbase",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/ritual-tee-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Ritual: TEE Specialist",
+      "company": "Ritual",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/ritual-frontend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Ritual: Frontend Engineer",
+      "company": "Ritual",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/okx-mlro-indonesia?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "OKX: MLRO, Indonesia",
+      "company": "OKX",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/okx-head-of-compliance-mlro-nigeria?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "OKX: Head of Compliance & MLRO - Nigeria",
+      "company": "OKX",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/clickhouse-sr-software-engineer-control-plane-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "ClickHouse: Sr. Software Engineer - Control Plane Platform",
+      "company": "ClickHouse",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/perdoceo-education-corporation-adjunct-instructor-cybersecurity-ctu-online?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Perdoceo Education Corporation: Adjunct Instructor- Cybersecurity- CTU Online",
+      "company": "Perdoceo Education Corporation",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/reddit-principal-engineer-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Reddit: Principal Engineer, Security",
+      "company": "Reddit",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/6sense-staff-security-engineer-secops-threats?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "6sense: Staff Security Engineer - SecOps & Threats",
+      "company": "6sense",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-product-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Maven Clinic: Staff Software Engineer - Product Security",
+      "company": "Maven Clinic",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/maven-clinic-staff-security-engineer-detection-response?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Maven Clinic: Staff Security Engineer, Detection & Response",
+      "company": "Maven Clinic",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/trm-labs-account-director-public-sector-dach?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "TRM Labs: Account Director, Public Sector (DACH)",
+      "company": "TRM Labs",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-4?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Twilio: Machine Learning Engineer 4",
+      "company": "Twilio",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/twilio-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Twilio: Architect",
+      "company": "Twilio",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/vercel-security-software-engineer-detection-response?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Vercel: Security Software Engineer, Detection & Response",
+      "company": "Vercel",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/6sense-staff-security-engineer-appsec?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "6sense: Staff Security Engineer - AppSec",
+      "company": "6sense",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/descript-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Descript: Software Engineer, Product",
+      "company": "Descript",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/knack-cloud-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Knack: Cloud Engineer",
+      "company": "Knack",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/maven-clinic-senior-security-engineer-detection-response?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Maven Clinic: Senior Security Engineer, Detection & Response",
+      "company": "Maven Clinic",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/ping-identity-senior-director-site-reliability-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Ping Identity: Senior Director, Site Reliability Engineering",
+      "company": "Ping Identity",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/dropbox-security-engineer-iam?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Dropbox: Security Engineer, IAM",
+      "company": "Dropbox",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/dropbox-application-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Dropbox: Application Security Engineer",
+      "company": "Dropbox",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/coinbase-manager-tax-information-reporting-and-withholding-advisory?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Coinbase: Manager, Tax Information Reporting and Withholding Advisory",
+      "company": "Coinbase",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/rubrik-job-board-manager-cybersecurity-risk-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Rubrik Job Board: Manager, CyberSecurity Risk Management",
+      "company": "Rubrik Job Board",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/mercury-senior-detection-and-response-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Mercury: Senior Detection and Response Engineer",
+      "company": "Mercury",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/clover-health-associate-counsel-vendor-and-provider-contracting?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Clover Health: Associate Counsel, Vendor and Provider Contracting",
+      "company": "Clover Health",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/gitlab-director-analytics-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "GitLab: Director, Analytics Engineering",
+      "company": "GitLab",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/metamask-senior-systems-administrator?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "MetaMask: Senior Systems Administrator",
+      "company": "MetaMask",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/zscaler-insider-risk-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Zscaler: Insider Risk Security Engineer",
+      "company": "Zscaler",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/sezzle-privacy-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Sezzle: Privacy Manager",
+      "company": "Sezzle",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/abnormal-compliance-trust-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Abnormal: Compliance Trust Analyst",
+      "company": "Abnormal",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/planetscale-compliance-program-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "PlanetScale: Compliance Program Manager",
+      "company": "PlanetScale",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-web-designer-ai-native-mid-or-senior?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "ZoomInfo Technologies LLC: Web Designer: AI-Native (Mid or Senior)",
+      "company": "ZoomInfo Technologies LLC",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/ping-identity-sales-operations-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Ping Identity: Sales Operations Analyst",
+      "company": "Ping Identity",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/oneimaging-cloud-systems-administrator?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "OneImaging: Cloud Systems Administrator",
+      "company": "OneImaging",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Sezzle: Senior Database Reliability Engineer",
+      "company": "Sezzle",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/toptal-cryptography-specialist-for-ai-lab?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Toptal: Cryptography Specialist for AI lab",
+      "company": "Toptal",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/bybit-senior-learning-development-director?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "Bybit: Senior Learning & Development Director",
+      "company": "Bybit",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/okx-senior-compliance-manager-derivatives-trade-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "OKX: Senior Compliance Manager, Derivatives Trade Reporting",
+      "company": "OKX",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/okx-institutional-relationship-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "OKX: Institutional Relationship Management",
+      "company": "OKX",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/okx-head-of-tax-information-reporting-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "OKX: Head of Tax Information Reporting",
+      "company": "OKX",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/bybit-compliance-officer-mlro?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "Bybit: Compliance Officer/MLRO",
+      "company": "Bybit",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/keeper-security-manager-gtm-governance?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Keeper Security: Manager, GTM Governance",
+      "company": "Keeper Security",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/keeper-security-lead-qa-engineer-enterprise-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Keeper Security: Lead QA Engineer, Enterprise Platform",
+      "company": "Keeper Security",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/beyondtrust-senior-security-technical-program-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "BeyondTrust: Senior Security Technical Program Manager",
+      "company": "BeyondTrust",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/jumio-product-and-project-marketing-specialist-temp-to-hire?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Jumio: Product and Project Marketing Specialist (Temp to Hire)",
+      "company": "Jumio",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/anthropic-it-systems-engineer-client-platform-engineer-chromeos?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Anthropic: IT Systems Engineer, Client Platform Engineer, ChromeOS",
+      "company": "Anthropic",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/anthropic-data-center-controls-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Anthropic: Data Center Controls Engineer",
+      "company": "Anthropic",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/armada-field-cto-ai-factory?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Armada: Field CTO, AI Factory",
+      "company": "Armada",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/juniper-square-principal-engineer-india?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Juniper Square: Principal Engineer - India",
+      "company": "Juniper Square",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/anthropic-incident-response-manager-product-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Anthropic: Incident Response Manager - Product & Engineering",
+      "company": "Anthropic",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/anthropic-it-systems-engineer-mobile-client-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Anthropic: IT Systems Engineer, Mobile Client Platform Engineer",
+      "company": "Anthropic",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/anthropic-it-systems-engineer-client-platform-engineer-macos?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Anthropic: IT Systems Engineer, Client Platform Engineer, macOS",
+      "company": "Anthropic",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/discord-staff-software-engineer-safety-processing?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs": {
+      "title": "Discord: Staff Software Engineer, Safety Processing",
+      "company": "Discord",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-software-engineer-marketing-technology?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Airbnb: Senior Staff Software Engineer, Marketing Technology",
+      "company": "Airbnb",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/airbnb-senior-engineering-manager-partner-ecosystem?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Airbnb: Senior Engineering Manager - Partner Ecosystem",
+      "company": "Airbnb",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-machine-learning-engineer-trust?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Airbnb: Senior Staff Machine Learning Engineer, Trust",
+      "company": "Airbnb",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/coinbase-corporate-development-senior-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Coinbase: Corporate Development Senior Manager",
+      "company": "Coinbase",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-identity-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Maven Clinic: Staff Software Engineer, Identity Platform",
+      "company": "Maven Clinic",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/trm-labs-threat-intelligence-analyst-money-laundering-networks?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "TRM Labs: Threat Intelligence Analyst, Money Laundering Networks",
+      "company": "TRM Labs",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/docker-senior-principal-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Docker: Senior Principal Forward Deployed Engineer",
+      "company": "Docker",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/coinbase-engineering-manager-finhub-financial-intelligence-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Coinbase: Engineering Manager, FinHub - Financial Intelligence (Platform)",
+      "company": "Coinbase",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/tebra-staff-software-engineer-ai-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs": {
+      "title": "Tebra: Staff Software Engineer, AI Engineering",
+      "company": "Tebra",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/tines-engineering-manager-government-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Tines: Engineering Manager - Government Cloud",
+      "company": "Tines",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/sumo-logic-principal-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Sumo Logic: Principal Software Engineer",
+      "company": "Sumo Logic",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/armada-ai-factory-customer-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Armada: AI Factory Customer Engineer",
+      "company": "Armada",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-payments-aircover-insurance-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Airbnb: Staff Software Engineer, Payments (AirCover Insurance Platform)",
+      "company": "Airbnb",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-marketing-technology?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Airbnb: Engineering Manager, Marketing Technology",
+      "company": "Airbnb",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/sentilink-founding-mobile-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "SentiLink: Founding Mobile Software Engineer",
+      "company": "SentiLink",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/cribl-staff-software-engineer-search-core?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Cribl: Staff Software Engineer, Search Core",
+      "company": "Cribl",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/customer-io-staff-software-engineer-product-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Customer.io: Staff Software Engineer, Product/AI",
+      "company": "Customer.io",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/airbnb-staff-data-scientist-martech-platform-ml-algos?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Airbnb: Staff Data Scientist - Martech Platform (ML/Algos)",
+      "company": "Airbnb",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/grafana-labs-engineering-manager-grafana-productivity-canada-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Grafana Labs: Engineering Manager - Grafana Productivity | Canada | Remote",
+      "company": "Grafana Labs",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/grafana-labs-engineering-manager-grafana-infrastructure-remote-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Grafana Labs: Engineering Manager - Grafana Infrastructure (Remote, Canada)",
+      "company": "Grafana Labs",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-compliance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs": {
+      "title": "Reddit: Senior Backend Engineer, Compliance Engineering",
+      "company": "Reddit",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/reddit-senior-android-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs": {
+      "title": "Reddit: Senior Android Software Engineer, Consumer Engineering",
+      "company": "Reddit",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/ping-identity-principal-technical-account-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Ping Identity: Principal Technical Account Manager",
+      "company": "Ping Identity",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/mercury-senior-frontend-engineer-design-systems?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Mercury: Senior Frontend Engineer - Design Systems",
+      "company": "Mercury",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/mercury-senior-data-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Mercury: Senior Data Engineer",
+      "company": "Mercury",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/grafana-labs-engineering-manager-grafana-productivity-usa-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Grafana Labs: Engineering Manager - Grafana Productivity | USA | Remote",
+      "company": "Grafana Labs",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/grafana-labs-engineering-manager-grafana-infrastructure-usa-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Grafana Labs: Engineering Manager - Grafana Infrastructure | USA | Remote",
+      "company": "Grafana Labs",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/abnormal-director-professional-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Abnormal: Director, Professional Services",
+      "company": "Abnormal",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/gusto-inc-software-engineer-financial-data-payments?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Gusto, Inc.: Software Engineer, Financial Data & Payments",
+      "company": "Gusto, Inc.",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/ping-identity-director-public-sector-channels?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Ping Identity: Director, Public Sector Channels",
+      "company": "Ping Identity",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/abnormal-art-director?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Abnormal: Art Director",
+      "company": "Abnormal",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "Smartsheet: Sr. Software Engineer II, AI Experience (Remote Eligible)",
+      "company": "Smartsheet",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/docker-manager-engineering-infrastructure-platform-west-coast-preferred?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Docker: Manager, Engineering, Infrastructure & Platform (West Coast Preferred)",
+      "company": "Docker",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/mercury-senior-data-analyst-reconciliation?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Mercury: Senior Data Analyst - Reconciliation",
+      "company": "Mercury",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/ping-identity-senior-staff-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Ping Identity: Senior Staff Site Reliability Engineer",
+      "company": "Ping Identity",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/gitlab-corporate-development-director?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "GitLab: Corporate Development Director",
+      "company": "GitLab",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/coinbase-manager-sec-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Coinbase: Manager, SEC Reporting",
+      "company": "Coinbase",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer-data-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Doximity: Senior Software Engineer, Data Platform",
+      "company": "Doximity",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/ping-identity-rvp-channels-alliances-americas?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Ping Identity: RVP, Channels & Alliances - Americas",
+      "company": "Ping Identity",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/mercury-senior-analytics-engineer-marketing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Mercury: Senior Analytics Engineer - Marketing",
+      "company": "Mercury",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/mercury-senior-infrastructure-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Mercury: Senior Infrastructure Engineer",
+      "company": "Mercury",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/ping-identity-senior-engineering-manager-developer-platform-devex?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Ping Identity: Senior Engineering Manager - Developer Platform (DevEx)",
+      "company": "Ping Identity",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/maven-clinic-senior-manager-gtm-narrative?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Maven Clinic: Senior Manager, GTM Narrative",
+      "company": "Maven Clinic",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/bitwarden-senior-database-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Bitwarden: Senior Database Engineer",
+      "company": "Bitwarden",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/ping-identity-engineering-program-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Ping Identity: Engineering Program Manager",
+      "company": "Ping Identity",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/datadog-senior-sales-engineer-majors-west?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Datadog: Senior Sales Engineer - Majors (West)",
+      "company": "Datadog",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/datadog-senior-sales-engineer-majors-central?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Datadog: Senior Sales Engineer - Majors (Central)",
+      "company": "Datadog",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/datadog-senior-sales-engineer-fed?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Datadog: Senior Sales Engineer - FED",
+      "company": "Datadog",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/datadog-senior-sales-engineer-ai-accounts?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Datadog: Senior Sales Engineer - AI Accounts",
+      "company": "Datadog",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/datadog-senior-sales-engineer-socal?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Datadog: Senior Sales Engineer - SoCal",
+      "company": "Datadog",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/datadog-enterprise-sales-engineer-northcentral?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Datadog: Enterprise Sales Engineer - NorthCentral",
+      "company": "Datadog",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/asana-senior-implementation-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Asana: Senior Implementation Manager",
+      "company": "Asana",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-senior-software-engineer-java-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs": {
+      "title": "ZoomInfo Technologies LLC: Senior Software Engineer (Java)- US Remote",
+      "company": "ZoomInfo Technologies LLC",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/ping-identity-director-sales-sled?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Ping Identity: Director, Sales - SLED",
+      "company": "Ping Identity",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/rubrik-job-board-senior-commercial-compliance-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Rubrik Job Board: Senior Commercial Compliance Analyst",
+      "company": "Rubrik Job Board",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/maven-clinic-senior-client-success-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Maven Clinic: Senior Client Success Manager",
+      "company": "Maven Clinic",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-delivery-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "CircleCI: Staff Software Engineer, Delivery Engineering",
+      "company": "CircleCI",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "Smartsheet: Software Engineer II, AI Experience (Remote Eligible)",
+      "company": "Smartsheet",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/grafana-labs-engineering-manager-grafana-infrastructure-remote-ireland?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Grafana Labs: Engineering Manager - Grafana Infrastructure (Remote, Ireland)",
+      "company": "Grafana Labs",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/ping-identity-principal-value-advisor?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Ping Identity: Principal Value Advisor",
+      "company": "Ping Identity",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/datadog-enterprise-sales-engineer-sled?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Datadog: Enterprise Sales Engineer - SLED",
+      "company": "Datadog",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/maven-clinic-manager-payments-reconciliation?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Maven Clinic: Manager, Payments & Reconciliation",
+      "company": "Maven Clinic",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/ping-identity-gtm-solutions-management-director?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Ping Identity: GTM Solutions Management Director",
+      "company": "Ping Identity",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/grafana-labs-engineering-manager-grafana-infrastructure-remote-uk?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Grafana Labs: Engineering Manager - Grafana Infrastructure (Remote, UK)",
+      "company": "Grafana Labs",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/galileo-manager-licensing-and-credentialing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Galileo: Manager, Licensing and Credentialing",
+      "company": "Galileo",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/coinbase-compliance-investigations-associate?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Coinbase: Compliance Investigations Associate",
+      "company": "Coinbase",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Carrot: Software Engineer",
+      "company": "Carrot",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/general-dynamics-information-technology-servicenow-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "General Dynamics Information Technology: ServiceNow Developer",
+      "company": "General Dynamics Information Technology",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/grafana-labs-engineering-manager-grafana-infrastructure-remote-spain?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Grafana Labs: Engineering Manager - Grafana Infrastructure (Remote, Spain)",
+      "company": "Grafana Labs",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/pinterest-product-design-intern-usa?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Pinterest: Product Design Intern (USA)",
+      "company": "Pinterest",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-strategy-manager-iii?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "ZoomInfo Technologies LLC: Strategy Manager III",
+      "company": "ZoomInfo Technologies LLC",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/coinbase-inbound-specialist-ii-premium-wealth?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Coinbase: Inbound Specialist II, Premium & Wealth",
+      "company": "Coinbase",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/maven-clinic-member-services-senior-associate?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Maven Clinic: Member Services Senior Associate",
+      "company": "Maven Clinic",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/coinbase-compliance-international-investigations-associate?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Coinbase: Compliance, International Investigations Associate",
+      "company": "Coinbase",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/bounteous-lead-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Bounteous: Lead Forward Deployed Engineer",
+      "company": "Bounteous",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/ritual-machine-learning-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Ritual: Machine Learning Engineer",
+      "company": "Ritual",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/beyondtrust-principal-software-security-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "BeyondTrust: Principal Software Security Architect",
+      "company": "BeyondTrust",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/cribl-director-of-security-research-cribl-detect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Cribl: Director of Security Research, Cribl Detect",
+      "company": "Cribl",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/keeper-security-qa-analyst-keeper-app-backend-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs": {
+      "title": "Keeper Security: QA Analyst, Keeper App (Backend & Platform)",
+      "company": "Keeper Security",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/okx-vip-relationship-manager-emerging-markets?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "OKX: VIP Relationship Manager, Emerging Markets",
+      "company": "OKX",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/bybit-tradfi-solution-expert?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "Bybit: TradFi Solution Expert",
+      "company": "Bybit",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/okx-senior-compliance-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "OKX: Senior Compliance Analyst",
+      "company": "OKX",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/okx-head-of-tax-information-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "OKX: Head of Tax Information Reporting",
+      "company": "OKX",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/bybit-employee-experience-director?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "Bybit: Employee Experience Director",
+      "company": "Bybit",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/okx-head-of-eea-legal-deputy-general-counsel?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "OKX: Head of EEA Legal, Deputy General Counsel",
+      "company": "OKX",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/keeper-security-qa-analyst-console?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Keeper Security: QA Analyst, Console",
+      "company": "Keeper Security",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/dropbox-security-engineer-offensive-security-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Dropbox: Security Engineer, Offensive Security",
+      "company": "Dropbox",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/keeper-security-it-support-specialist-tier-2?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Keeper Security: IT Support Specialist, Tier 2",
+      "company": "Keeper Security",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/keeper-security-implementation-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Keeper Security: Implementation Specialist",
+      "company": "Keeper Security",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/keeper-security-implementation-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Keeper Security: Implementation Engineer",
+      "company": "Keeper Security",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/keeper-security-director-revops-strategy-operations?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Keeper Security: Director, RevOps Strategy & Operations",
+      "company": "Keeper Security",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/dropbox-senior-security-engineer-offensive-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Dropbox: Senior Security Engineer, Offensive Security",
+      "company": "Dropbox",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/epam-systems-senior-web-application-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "EPAM Systems: Senior Web Application Security Engineer",
+      "company": "EPAM Systems",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Lemon.io: Senior .NET Developer",
+      "company": "Lemon.io",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/anovia-process-trainer-service-desk?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Anovia: Process Trainer ( Service Desk)",
+      "company": "Anovia",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/beyondtrust-sr-staff-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "BeyondTrust: Sr Staff Software Development Engineer",
+      "company": "BeyondTrust",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/prointegrate-senior-intelligence-analyst-national-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Prointegrate: Senior Intelligence Analyst - National Security",
+      "company": "Prointegrate",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Ritual: Software Engineer Intern",
+      "company": "Ritual",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-8?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Lemon.io: Senior React Full-stack Developer",
+      "company": "Lemon.io",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/bybit-vip-relationship-manager-korea?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "Bybit: VIP Relationship Manager, Korea",
+      "company": "Bybit",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/bybit-vip-relationship-manager-cis-region?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "Bybit: VIP Relationship Manager, CIS Region",
+      "company": "Bybit",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/okx-general-manager-southeast-asia?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "OKX: General Manager, Southeast Asia",
+      "company": "OKX",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/bybit-payment-bd-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "Bybit: Payment BD Lead",
+      "company": "Bybit",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/bybit-governance-intern-business-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "Bybit: Governance Intern / Business Manager",
+      "company": "Bybit",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/bybit-fiat-payment-operations-specialist-brazil?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "Bybit: [Fiat] Payment Operations Specialist - Brazil",
+      "company": "Bybit",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/okx-community-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "OKX: Community Manager",
+      "company": "OKX",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/bybit-country-manager-germany?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "Bybit: Country Manager, Germany",
+      "company": "Bybit",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/okx-compliance-manager-mlro-el-salvador?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "OKX: Compliance Manager (MLRO), El Salvador",
+      "company": "OKX",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/okx-compliance-analyst-senior-compliance-analyst-special-investigations?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "OKX: Compliance Analyst / Senior Compliance Analyst (Special Investigations)",
+      "company": "OKX",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/okx-associate-general-counsel?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "OKX: Associate General Counsel",
+      "company": "OKX",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/okx-affiliate-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "OKX: Affiliate Manager",
+      "company": "OKX",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/bybit-country-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "Bybit: Country Manager",
+      "company": "Bybit",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/bybit-client-services-analyst-swedish?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "Bybit: Client Services Analyst - Swedish",
+      "company": "Bybit",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/sitetracker-vp-head-of-devsecops?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Sitetracker: VP, Head of DevSecOps",
+      "company": "Sitetracker",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/keeper-security-sales-engineer-devops?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Keeper Security: Sales Engineer, DevOps",
+      "company": "Keeper Security",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/keeper-security-rfp-administrator?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Keeper Security: RFP Administrator",
+      "company": "Keeper Security",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/abnormal-enterprise-platform-engineer-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Abnormal: Enterprise Platform Engineer, EMEA",
+      "company": "Abnormal",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/keeper-security-partner-enablement-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Keeper Security: Partner Enablement Specialist",
+      "company": "Keeper Security",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/keeper-security-channel-account-manager-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Keeper Security: Channel Account Manager, Canada",
+      "company": "Keeper Security",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/keeper-security-inside-sales-representative-mm-emea-pam?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Keeper Security: Inside Sales Representative MM, EMEA (PAM)",
+      "company": "Keeper Security",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/keeper-security-gtm-systems-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Keeper Security: GTM Systems Manager",
+      "company": "Keeper Security",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/coder-technologies-inc-senior-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Coder Technologies Inc.: Senior Platform Engineer",
+      "company": "Coder Technologies Inc.",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/keeper-security-google-cloud-gemini-enterprise-administrator?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Keeper Security: Google Cloud & Gemini Enterprise Administrator",
+      "company": "Keeper Security",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/keeper-security-enterprise-sales-executive-uk?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Keeper Security: Enterprise Sales Executive (UK)",
+      "company": "Keeper Security",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/coder-technologies-inc-staff-solutions-engineer-us-east?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Coder Technologies Inc.: Staff Solutions Engineer (US East)",
+      "company": "Coder Technologies Inc.",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/keeper-security-enterprise-sales-executive-sled?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Keeper Security: Enterprise Sales Executive, SLED",
+      "company": "Keeper Security",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/keeper-security-enterprise-sales-executive-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Keeper Security: Enterprise Sales Executive, EMEA",
+      "company": "Keeper Security",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/keeper-security-enterprise-sales-executive?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Keeper Security: Enterprise Sales Executive",
+      "company": "Keeper Security",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/keeper-security-bilingual-systems-support-engineer-spanish-wednesday-sunday?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Keeper Security: Bilingual Systems Support Engineer, Spanish (Wednesday - Sunday)",
+      "company": "Keeper Security",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/wevote-financial-controller-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "WeVote: Financial Controller 1",
+      "company": "WeVote",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/proarch-data-platform-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "ProArch: Data Platform Architect",
+      "company": "ProArch",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs": {
+      "title": "Lemon.io: Senior Magento Developer",
+      "company": "Lemon.io",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/localize-senior-full-stack-product-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Localize: Senior Full Stack Product Engineer",
+      "company": "Localize",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/reflect-health-lead-it-systems-engineer-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Reflect Health: Lead IT Systems Engineer - REMOTE",
+      "company": "Reflect Health",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/gitlab-data-scientist-enterprise-analytics?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "GitLab: Data Scientist, Enterprise Analytics",
+      "company": "GitLab",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/bounteous-aem-front-end-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Bounteous: AEM Front End Architect",
+      "company": "Bounteous",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/bounteous-ai-application-architect-engineer-ai-lead-backend-architecture-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Bounteous: AI Application Architect/Engineer (AI Lead & Backend Architecture) - (Contract)",
+      "company": "Bounteous",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer-windows-endpoint?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "BeyondTrust: Staff Software Development Engineer - Windows Endpoint",
+      "company": "BeyondTrust",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/beyondtrust-staff-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "BeyondTrust: Staff Site Reliability Engineer",
+      "company": "BeyondTrust",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/airbnb-systems-engineer-tech-foundations-jira-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Airbnb: Systems Engineer, Tech Foundations (Jira cloud)",
+      "company": "Airbnb",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "BeyondTrust: Sr Software Development Engineer",
+      "company": "BeyondTrust",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/playlab-head-of-machine-learning?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Playlab: Head of Machine Learning",
+      "company": "Playlab",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/stripe-enterprise-risk-management-erm-program-lead-malpb?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Stripe: Enterprise Risk Management (ERM) Program Lead, MALPB",
+      "company": "Stripe",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/oscilar-vp-of-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Oscilar: VP of Engineering",
+      "company": "Oscilar",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/3y-health-ai-product-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "3Y Health: AI Product Engineer",
+      "company": "3Y Health",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/oscilar-engineering-manager-ai-agents-agent-platform-llms-evals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Oscilar: Engineering Manager - AI Agents (Agent Platform, LLMs, Evals)",
+      "company": "Oscilar",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/one-applied-scientist-foundation-models?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "ONE: Applied Scientist, Foundation Models",
+      "company": "ONE",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-software-engineer-payments?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Airbnb: Senior Staff Software Engineer, Payments",
+      "company": "Airbnb",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/airbnb-senior-mobile-software-engineer-quality-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Airbnb: Senior Mobile Software Engineer, Quality Engineering",
+      "company": "Airbnb",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/beyondtrust-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "BeyondTrust: Site Reliability Engineer",
+      "company": "BeyondTrust",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/yooli-full-time-software-engineer-position-react-and-rest-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Yooli: FULL TIME: Software Engineer Position - React and Rest",
+      "company": "Yooli",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-ruby-plan-spec-driven-development-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs": {
+      "title": "GitLab: Backend Engineer (Ruby), Plan: Spec-Driven Development",
+      "company": "GitLab",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-ruby-plan-spec-driven-development?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs": {
+      "title": "GitLab: Backend Engineer (Ruby), Plan: Spec-Driven Development",
+      "company": "GitLab",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/okx-senior-ai-creative-innovator-paid-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "OKX: Senior AI Creative Innovator (Paid Ads)",
+      "company": "OKX",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/docker-contract-part-time-finance-data-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Docker: [CONTRACT] Part-Time Finance Data Analyst",
+      "company": "Docker",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/coupa-vp-software-engineering-quality-and-developer-experience-11981?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Coupa: VP, Software Engineering, Quality and Developer Experience - 11981",
+      "company": "Coupa",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/beyondtrust-sr-sales-ops-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "BeyondTrust: Sr Sales Ops Analyst",
+      "company": "BeyondTrust",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/ping-identity-professional-services-engagement-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Ping Identity: Professional Services Engagement Manager",
+      "company": "Ping Identity",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/dropbox-infrastructure-software-engineer-orchestration?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Dropbox: Infrastructure Software Engineer, Orchestration",
+      "company": "Dropbox",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/datadog-senior-partner-solutions-architect-pan-emea-gsi?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Datadog: Senior Partner Solutions Architect (Pan-EMEA GSI)",
+      "company": "Datadog",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/beyondtrust-lead-to-cash-business-partner?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "BeyondTrust: Lead-to-Cash Business Partner",
+      "company": "BeyondTrust",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/wrike-senior-cloudops-engineer-network-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Wrike: Senior CloudOps Engineer (Network Engineer)",
+      "company": "Wrike",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
+    },
+    "https://weworkremotely.com/remote-jobs/epam-systems-senior-devops-engineer-dhdp?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "EPAM Systems: Senior DevOps Engineer (DHDP)",
+      "company": "EPAM Systems",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-05"
     }
   },
   "applied": {
@@ -19529,6 +21017,34 @@
       "to": "careers@ritual.com",
       "title": "Ritual: Growth Engineer",
       "company": "Ritual"
+    },
+    "https://www.linkedin.com/jobs/view/senior-software-engineer-onchain-architect-multimodal-clearing-at-jobgether-4497112801::email": {
+      "date": "2026-12-05 03:19",
+      "via": "email",
+      "to": "home-women-1@3x.webp",
+      "title": "Senior Software Engineer (Onchain Architect) - Multimodal Clearing",
+      "company": "Jobgether"
+    },
+    "https://weworkremotely.com/remote-jobs/ritual-smart-contract-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs::email": {
+      "date": "2026-12-05 03:19",
+      "via": "email",
+      "to": "careers@ritual.com",
+      "title": "Ritual: Smart Contract Engineer",
+      "company": "Ritual"
+    },
+    "https://weworkremotely.com/remote-jobs/gemini-senior-manager-platform-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs::contact_form": {
+      "date": "2026-12-05 03:19",
+      "via": "contact_form",
+      "to": "https://www.gemini.com",
+      "title": "Gemini: Senior Manager, Platform Security",
+      "company": "Gemini"
+    },
+    "https://weworkremotely.com/remote-jobs/paxos-senior-application-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs::email": {
+      "date": "2026-12-05 03:19",
+      "via": "email",
+      "to": "subpoenas@paxos.com",
+      "title": "Paxos: Senior Application Security Engineer",
+      "company": "Paxos"
     }
   },
   "sent": {
@@ -20486,6 +22002,26 @@
       "kind": "email",
       "to": "careers@ritual.com",
       "date": "2026-12-04 21:50"
+    },
+    "https://www.linkedin.com/jobs/view/senior-software-engineer-onchain-architect-multimodal-clearing-at-jobgether-4497112801": {
+      "kind": "email",
+      "to": "home-women-1@3x.webp",
+      "date": "2026-12-05 03:19"
+    },
+    "https://weworkremotely.com/remote-jobs/ritual-smart-contract-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "kind": "email",
+      "to": "careers@ritual.com",
+      "date": "2026-12-05 03:19"
+    },
+    "https://weworkremotely.com/remote-jobs/gemini-senior-manager-platform-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "kind": "contact_form",
+      "to": "gemini.com",
+      "date": "2026-12-05 03:19"
+    },
+    "https://weworkremotely.com/remote-jobs/paxos-senior-application-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "kind": "email",
+      "to": "subpoenas@paxos.com",
+      "date": "2026-12-05 03:19"
     }
   },
   "replies": []
