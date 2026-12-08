@@ -20471,6 +20471,180 @@
       "company": "GitLab",
       "source": "jobicy",
       "first_seen": "2026-12-08"
+    },
+    "https://ae.linkedin.com/jobs/view/pmc-lead-hse-at-wood-4500005985": {
+      "title": "PMC Lead HSE",
+      "company": "Wood",
+      "source": "linkedin",
+      "first_seen": "2026-12-08"
+    },
+    "https://iq.linkedin.com/jobs/view/industrial-hygiene-specialist-at-wood-4499875595": {
+      "title": "Industrial Hygiene Specialist",
+      "company": "Wood",
+      "source": "linkedin",
+      "first_seen": "2026-12-08"
+    },
+    "https://ae.linkedin.com/jobs/view/hse-officer-uae-national-at-parsons-corporation-4499263153": {
+      "title": "HSE Officer (UAE National)",
+      "company": "Parsons Corporation",
+      "source": "linkedin",
+      "first_seen": "2026-12-08"
+    },
+    "https://sa.linkedin.com/jobs/view/project-hse-manager-saudi-national-at-parsons-corporation-4494183743": {
+      "title": "Project HSE Manager (Saudi National)",
+      "company": "Parsons Corporation",
+      "source": "linkedin",
+      "first_seen": "2026-12-08"
+    },
+    "https://jobicy.com/jobs/168067-senior-seo-geo-strategist-subject-matter-expert": {
+      "title": "Senior SEO & GEO Strategist (Subject Matter Expert)",
+      "company": "Foundry for Good",
+      "source": "jobicy",
+      "first_seen": "2026-12-08"
+    },
+    "https://weworkremotely.com/remote-jobs/keeper-security-senior-program-engineer-it-services-cloud-operations?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Keeper Security: Senior Program Engineer, IT Services & Cloud Operations",
+      "company": "Keeper Security",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-08"
+    },
+    "https://jobicy.com/jobs/168033-lead-data-scientist-causal-inference-clinical-outcomes-contractor": {
+      "title": "Lead Data Scientist, Causal Inference & Clinical Outcomes Contractor",
+      "company": "Phamily",
+      "source": "jobicy",
+      "first_seen": "2026-12-08"
+    },
+    "https://jobicy.com/jobs/168069-ai-native-website-developer-designer": {
+      "title": "AI Native Website Developer & Designer",
+      "company": "Foundry for Good",
+      "source": "jobicy",
+      "first_seen": "2026-12-08"
+    },
+    "https://weworkremotely.com/remote-jobs/okta-staff-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Okta: Staff Site Reliability Engineer",
+      "company": "Okta",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-08"
+    },
+    "https://weworkremotely.com/remote-jobs/coinbase-senior-data-scientist-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Coinbase: Senior Data Scientist, Platform",
+      "company": "Coinbase",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-08"
+    },
+    "https://weworkremotely.com/remote-jobs/grafana-labs-senior-backend-engineer-databases-analytics-canada-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs": {
+      "title": "Grafana Labs: Senior Backend Engineer - Databases - Analytics | Canada | Remote",
+      "company": "Grafana Labs",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-08"
+    },
+    "https://jobicy.com/jobs/168019-behavioral-threat-assessment-manager-australia": {
+      "title": "Behavioral Threat Assessment Manager, Australia",
+      "company": "Concentric",
+      "source": "jobicy",
+      "first_seen": "2026-12-08"
+    },
+    "https://jobicy.com/jobs/168025-junior-open-source-intelligence-analyst-singapore-remote": {
+      "title": "Junior Open Source Intelligence Analyst (Singapore, Remote)",
+      "company": "Concentric",
+      "source": "jobicy",
+      "first_seen": "2026-12-08"
+    },
+    "https://weworkremotely.com/remote-jobs/valsoft-corporation-it-operations-security-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Valsoft Corporation: IT Operations & Security Manager",
+      "company": "Valsoft Corporation",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-08"
+    },
+    "https://jobicy.com/jobs/168048-enterprise-kyb-manager": {
+      "title": "Enterprise KYB Manager",
+      "company": "Airtm",
+      "source": "jobicy",
+      "first_seen": "2026-12-08"
+    },
+    "https://weworkremotely.com/remote-jobs/okx-assistant-vip-relationship-manager-western-europe?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "OKX: Assistant VIP Relationship Manager - Western Europe",
+      "company": "OKX",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-08"
+    },
+    "https://weworkremotely.com/remote-jobs/keeper-security-deal-desk-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Keeper Security: Deal Desk Analyst",
+      "company": "Keeper Security",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-08"
+    },
+    "https://jobicy.com/jobs/168062-people-systems-specialist-12-month-ftc": {
+      "title": "People Systems Specialist (12 Month, FTC)",
+      "company": "Everway",
+      "source": "jobicy",
+      "first_seen": "2026-12-08"
+    },
+    "https://weworkremotely.com/remote-jobs/sonatype-payroll-manager-united-states-and-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Sonatype: Payroll Manager - United States and Canada",
+      "company": "Sonatype",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-08"
+    },
+    "https://weworkremotely.com/remote-jobs/miratech-genesys-cloud-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Miratech: Genesys Cloud Architect",
+      "company": "Miratech",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-08"
+    },
+    "https://weworkremotely.com/remote-jobs/coalfire-senior-consultant-cyber-resiliency-advisory?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Coalfire: Senior Consultant, Cyber Resiliency Advisory",
+      "company": "Coalfire",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-08"
+    },
+    "https://jobicy.com/jobs/168064-senior-data-analyst-7": {
+      "title": "Senior Data Analyst",
+      "company": "Everway",
+      "source": "jobicy",
+      "first_seen": "2026-12-08"
+    },
+    "https://jobicy.com/jobs/168059-director-data-engineering": {
+      "title": "Director, Data Engineering",
+      "company": "Everway",
+      "source": "jobicy",
+      "first_seen": "2026-12-08"
+    },
+    "https://jobicy.com/jobs/168054-head-of-product-growth-eu-uk-remote-m-f-d": {
+      "title": "Head of Product - Growth *EU/UK remote*(m/f/d)",
+      "company": "Pliant",
+      "source": "jobicy",
+      "first_seen": "2026-12-08"
+    },
+    "https://jobicy.com/jobs/168050-payment-program-manager-card-issuing-m-f-d": {
+      "title": "Payment Program Manager – Card Issuing (m/f/d)",
+      "company": "Pliant",
+      "source": "jobicy",
+      "first_seen": "2026-12-08"
+    },
+    "https://jobicy.com/jobs/168044-engineering-manager-platform-core-eu-uk-remote-m-f-d": {
+      "title": "Engineering Manager - Platform Core *EU/UK remote* (m/f/d)",
+      "company": "Pliant",
+      "source": "jobicy",
+      "first_seen": "2026-12-08"
+    },
+    "https://jobicy.com/jobs/168026-operations-engineer-ii": {
+      "title": "Operations Engineer II",
+      "company": "AWeber",
+      "source": "jobicy",
+      "first_seen": "2026-12-08"
+    },
+    "https://ae.linkedin.com/jobs/view/senior-officer-%E2%80%93-digital-assets-application-security-at-tat-it-technolgies-4499828394": {
+      "title": "Senior Officer – Digital Assets & Application Security",
+      "company": "TAT IT Technolgies",
+      "source": "linkedin",
+      "first_seen": "2026-12-08"
+    },
+    "https://sa.linkedin.com/jobs/view/senior-security-engineer-at-jobgether-4498697043": {
+      "title": "Senior Security Engineer",
+      "company": "Jobgether",
+      "source": "linkedin",
+      "first_seen": "2026-12-08"
     }
   },
   "applied": {

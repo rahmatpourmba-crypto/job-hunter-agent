@@ -1,5 +1,41 @@
 [
   {
+    "source": "linkedin",
+    "title": "Senior Blockchain Developer",
+    "company": "mTransform",
+    "location": "Abu Dhabi Emirate, United Arab Emirates",
+    "url": "https://ae.linkedin.com/jobs/view/senior-blockchain-developer-at-mtransform-4491379456",
+    "description": "mTransform is a crypto platform company based in Abu Dhabi, building at the center of one of the fastest-growing blockchain ecosystems in the world. We're a team of builders — not talkers. We ship real products, move fast, and give our engineers the ownership and autonomy to do their best work. If you're tired of big-company politics and want to actually build something meaningful in crypto, this is your shot. About the Role We're looking for a Senior Blockchain Engineer to own the blockchain layer of our platform. The technical direction for everything blockchain at mTransform. Smart contracts, on-chain integrations, protocol architecture, DeFi workflows, the whole thing. This role reports directly to engineering leadership and has real influence over the product roadmap. What you'll be doing Designing, developing, and deploying smart contracts for DeFi, DEX, CEX, token, and wallet systems Owning smart contract security — audits, testing, vulnerability assessments, and working with external auditors when needed Designing tokenomics implementation, staking mechanisms, liquidity pool architecture, and other DeFi primitives Leading a team of blockchain engineers — code reviews, mentorship, technical guidance, and hiring Making architecture decisions around on-chain vs off-chain logic, gas optimization, security, and scalability Building and maintaining integrations with blockchain networks like Ethereum, Solana, Polygon, or other L1/L2 chains Setting the technical vision and architecture for all blockchain and smart contract work across the platform Collaborating with backend, frontend, and product teams to ship end-to-end features that involve on-chain components Staying on top of the blockchain ecosystem — new protocols, tools, standards, security exploits — and bringing that knowledge back to the team Building internal tools, SDKs, and libraries that make blockchain development faster and safer for the whole engineering org Contributing to the product roadmap from a technical perspective — what's possible, what's risky, what's worth building What we're looking for 8+ years of professional software engineering experience, with at least 3-4 years focused on blockchain development Deep expertise in Solidity and smart contract development in production environments Strong experience with Ethereum and at least one other chain (Solana, Polygon, Arbitrum, Optimism, Avalanche, or similar) Proven track record of leading or technically mentoring a team of engineers Experience building real crypto products — DEX, CEX, DeFi protocols, wallet systems, token platforms, or trading infrastructure Deep understanding of smart contract security, common vulnerabilities (reentrancy, front-running, flash loan attacks), and how to prevent them Hands-on with development frameworks like Hardhat, Foundry, or Truffle Experience with Web3 libraries (ethers.js, web3.js, web3.py, or similar) Comfortable working with EVM internals, gas optimization, and on-chain data indexing (The Graph, custom indexers) Strong fundamentals in distributed systems, cryptography, and consensus mechanisms You communicate clearly, make decisions confidently, and don't need someone managing your day AI Tools & Automation Expertise (Must-Have): Hands-on experience leveraging AI tools and building automated workflows for day-to-day productivity, with the ability to demonstrate your personal AI setup and efficiency workflows during the interview. Experience with advanced smart contract security practices, including formal verification, invariant testing, and automated security tooling Strong understanding of modular blockchain stacks, restaking primitives, and decentralized cross-chain bridge architecture Experience using AI coding assistants (e.g., Cursor, GitHub Copilot) to accelerate smart contract development and debugging Familiarity with AI-driven security tools for automated vulnerability scanning and code review Interest or experience in integrating LLMs or AI agents with on-chain protocols (e.g., automated trading bots, smart contract interaction agents) Nice to have Experience with Rust (especially for Solana or substrate-based chains) Built or contributed to open-source blockchain tools or protocols Smart contract auditing experience or worked closely with audit firms (Trail of Bits, OpenZeppelin, Certik, etc.) Experience with zero-knowledge proofs, rollups, or cross-chain bridges Familiarity with DeFi primitives — AMMs, lending protocols, yield vaults, staking, governance systems Built or maintained a matching engine or order book for a crypto exchange Published research, blog posts, or talks related to blockchain engineering Good to have working knowledge in a regulated crypto environment.",
+    "published": "2026-11-19",
+    "remote": false,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 17,
+    "title_hits": [
+      "blockchain"
+    ],
+    "desc_hits": [
+      "solidity",
+      "smart contract",
+      "web3",
+      "defi",
+      "ethereum",
+      "polygon",
+      "crypto",
+      "token"
+    ],
+    "gulf_onsite": true,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [
+      "info@mtransform.com"
+    ],
+    "phones": [],
+    "emails_source": "mtransform.com",
+    "about": "One accountable group for digital finance — we build the technology, build the business, and guide the growth."
+  },
+  {
     "source": "weworkremotely",
     "title": "MetaMask: Senior Manager, Application Security",
     "company": "MetaMask",
@@ -405,32 +441,6 @@
     "gulf_onsite": false,
     "salary_ok": true,
     "salary_str": "$144,800-$212,900",
-    "emails": [],
-    "phones": []
-  },
-  {
-    "source": "jobicy",
-    "title": "Security Analyst - Governance, Risk, and Compliance",
-    "company": "LaunchDarkly",
-    "location": "USA",
-    "url": "https://jobicy.com/jobs/167684-security-analyst-governance-risk-and-compliance",
-    "description": "About the Job: LaunchDarkly 's Governance, Risk, and Compliance team is hiring a Security Analyst III to facilitate the definition, implementation, and operation of security and privacy programs at LaunchDarkly. LaunchDarkly is critical infrastructure. Our security team keeps it safe for the global systems that depend on us and the GRC team demonstrates that to earn the trust of our customers. As a member of the team, you'll drive initiatives to assess and reduce security risks to the company, advise stakeholders, and maintain compliance with the frameworks that we adhere to including ISO 27001, SOC 2 Type II, and FedRAMP. You'll report to the Director of Security and partner closely with stakeholders in Legal, Revenue, and other members of our security team. We expect you to bring a sharp point of view on where AI can take work off the team's plate and make our coverage deeper. Responsibilities: Collaborate with stakeholders to design and operate security controls that comprise the LaunchDarkly GRC program Use technology to automate compliance activities like gathering evidence and verifying controls Operationalize the health and maturity of the program by tracking metrics based on quantitative and qualitative data Drive progress towards results for GRC-related continuous improvement projects Contribute to documentation for security standards, policies, and processes Support audits and assessments with internal and external stakeholders Work with product and infrastructure delivery teams on engineering projects related to GRC requirements Qualifications: Deep cybersecurity, privacy, and risk management knowledge and skill Excellent communication skills - written and verbal Experience working on collaborative projects Depth with modern cloud-based SaaS organizations - specifically AWS control environments Information security experience at an organization with significant compliance requirements Strong familiarity with security standards (SOC 2, ISO 27001, ISO 27701, FedRAMP) as well as privacy laws (CCPA and GDPR) Familiarity with LaunchDarkly’s collaboration tools like Confluence, Slack, and Github Nice to Have: Considerable knowledge of software development and architecture CCSP, PCI QSA, CISSP, or CISA / CISM certifications Qualifications: You're proactive by default. You'd rather spot compliance drift early and fix the cause rather than chase symptoms during an audit. You believe good governance is a craft of habits and systems. Small consistent improvements beat heroic one-offs. You invest in relationships with the teams you work with. You know good governance and compliance relies heavily on trust and communication. You're a good partner. You're helpful and direct, you say no with reasons and alternatives, and you don't mistake gatekeeping for rigor. You're engineering-curious by nature. You want to understand how the systems work and how to adapt for compliance frameworks. You treat AI as part of the toolkit. You're skeptical where you should be, aggressive where it pays off, and you want to work somewhere that's serious about both. Pay: Target pay ranges based on Geographic Zones* for Level 4: Zone 1: San Francisco/Bay Area or NYC Metropolitan Area: $152,900 - $210,210** Zone 2: Boston, DC, Irvine, LA, Monterey, Santa Barbara, Santa Rosa, Seattle, All other US locations: $137,600 - $189,200** LaunchDarkly operates from a place of high trust and transparency; we are happy to state the pay range for our open roles to best align with your needs. Exact compensation may vary based on skills, experience, and location. *Within the United States, our geographic pay zones are defined by counties surrounding major metropolitan areas. **Restricted Stock Units (RSUs), health, vision, and dental insurance, and mental health benefits in addition to salary. About LaunchDarkly: Modern software delivery was supposed to be the foundation for a thriving digital business but reality has proven otherwise. Slow, inefficient development cycles, costly outages, and fragmented customer experiences are preventing developers from building their best software. The LaunchDarkly platform helps developers innovate on new features faster while protecting them with a safety valve to instantly rewind when things go wrong. Developers can target product experiences to any customer segment and maximize the business impact of every feature. And by gradually rolling out new application components, they escape nightmare \"big-bang\" technology migrations. The LaunchDarkly platform was built to guide engineers to the next frontier of DevOps by: Improving the velocity and stability of software releases, without the fear of end customer outages Delivering targeted experiences by easily personalizing features to customer cohorts Maximizing the business impact of every feature through the ability to experiment and optimize Coordinating the release and optimization of software to provide consistent experiences across mobile platforms and device types Improving the effectiveness and productivity of engineering teams, by providing insights into engineering cadence and stability At LaunchDarkly, we believe in the power of teams. We’re building a team that is humble, open, collaborative, respectful and kind. We are an equal opportunity employer and value diversity at our company. We do not discriminate on the basis of race, religion, color, national origin, gender, gender identity, sexual orientation, age, marital status, veteran status, or disability status. LD invites any applicant to review our written Affirmative Action Plan. To do so, contact People Ops. Do you need a disability accommodation? Fill out this accommodations request form and someone from our People Operations team will contact you for assistance. Your safety matters to us. To protect yourself from potential scams, LaunchDarkly recruiters will only contact you from @LaunchDarkly .com email addresses or via LinkedIn from “Verified Recruiter” accounts. Be cautious of emails from other domains. Legitimate LaunchDarkly recruiters will never ask for money, fees, or banking information before making a job offer. LaunchDarkly will never make a job offer without conducting a formal interview process. Our interview process does not involve asking detailed questions by email. If you are ever unsure about a communication that you receive, don’t click any links—visit Careers | LaunchDarkly directly for confirmed job openings and links to apply. Please notify us of any fraudulent representation by submitting this form . About the Job: LaunchDarkly's Governance, Risk, and Compliance team is hiring a Security Analyst III to facilitate the definition, implementation, and operation of security and privacy programs at LaunchDarkly. LaunchDarkly is critical infrastructure. Our security team keeps it safe for the global systems that depend on us and the GRC team demonstrates that to earn…",
-    "published": "2026-12-06",
-    "remote": true,
-    "currency": "USD",
-    "salary_min": 137600,
-    "salary_max": 210210,
-    "score": 9,
-    "title_hits": [
-      "security"
-    ],
-    "desc_hits": [
-      "defi",
-      "audit"
-    ],
-    "gulf_onsite": false,
-    "salary_ok": true,
-    "salary_str": "$137,600-$210,210",
     "emails": [],
     "phones": []
   },
