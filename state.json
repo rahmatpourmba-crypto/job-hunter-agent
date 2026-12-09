@@ -20729,6 +20729,216 @@
       "company": "Michael Page",
       "source": "gulftalent_uae",
       "first_seen": "2026-12-09"
+    },
+    "https://ae.linkedin.com/jobs/view/principal-safety-engineer-at-worley-4392578927": {
+      "title": "Principal Safety Engineer",
+      "company": "Worley",
+      "source": "linkedin",
+      "first_seen": "2026-12-09"
+    },
+    "https://www.gulftalent.com/uae/jobs/qhse-inspector-664647": {
+      "title": "QHSE Inspector",
+      "company": "STS Group",
+      "source": "gulftalent_uae",
+      "first_seen": "2026-12-09"
+    },
+    "https://jobicy.com/jobs/168205-lead-security-engineer": {
+      "title": "Lead Security Engineer",
+      "company": "Future PLC",
+      "source": "jobicy",
+      "first_seen": "2026-12-09"
+    },
+    "https://weworkremotely.com/remote-jobs/pinterest-staff-security-software-engineer-detection-response?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Pinterest: Staff Security Software Engineer, Detection & Response",
+      "company": "Pinterest",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-09"
+    },
+    "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-ireland-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Grafana Labs: AI Staff Application Security Engineer | Ireland | Remote",
+      "company": "Grafana Labs",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-09"
+    },
+    "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-germany-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Grafana Labs: AI Staff Application Security Engineer | Germany | Remote",
+      "company": "Grafana Labs",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-09"
+    },
+    "https://jobicy.com/jobs/168160-it-security-engineer": {
+      "title": "IT & Security Engineer",
+      "company": "Fluency",
+      "source": "jobicy",
+      "first_seen": "2026-12-09"
+    },
+    "https://jobicy.com/jobs/168217-senior-staff-security-engineer": {
+      "title": "Senior Staff Security Engineer",
+      "company": "FanDuel",
+      "source": "jobicy",
+      "first_seen": "2026-12-09"
+    },
+    "https://weworkremotely.com/remote-jobs/anthropic-staff-senior-data-center-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Anthropic: Staff / Senior Data Center Security Engineer",
+      "company": "Anthropic",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-09"
+    },
+    "https://weworkremotely.com/remote-jobs/anthropic-staff-application-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Anthropic: Staff+ Application Security Engineer",
+      "company": "Anthropic",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-09"
+    },
+    "https://jobicy.com/jobs/168140-security-software-engineer-detection-response": {
+      "title": "Security Software Engineer, Detection & Response",
+      "company": "Vercel",
+      "source": "jobicy",
+      "first_seen": "2026-12-09"
+    },
+    "https://weworkremotely.com/remote-jobs/jfrog-vice-presentation-of-professional-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "JFrog: Vice Presentation of Professional Services",
+      "company": "JFrog",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-09"
+    },
+    "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-ads-agent-infra?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Pinterest: Staff Software Engineer, Ads Agent Infra",
+      "company": "Pinterest",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-09"
+    },
+    "https://jobicy.com/jobs/168231-vp-strategic-partners-alliances": {
+      "title": "VP Strategic Partners & Alliances",
+      "company": "Redgate",
+      "source": "jobicy",
+      "first_seen": "2026-12-09"
+    },
+    "https://weworkremotely.com/remote-jobs/maven-clinic-head-of-partnerships?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Maven Clinic: Head of Partnerships",
+      "company": "Maven Clinic",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-09"
+    },
+    "https://jobicy.com/jobs/168153-mission-director-navy-mission-systems": {
+      "title": "Mission Director - Navy (Mission Systems)",
+      "company": "Defense Unicorns",
+      "source": "jobicy",
+      "first_seen": "2026-12-09"
+    },
+    "https://jobicy.com/jobs/168146-mission-director-navy-delivery": {
+      "title": "Mission Director - Navy (Delivery)",
+      "company": "Defense Unicorns",
+      "source": "jobicy",
+      "first_seen": "2026-12-09"
+    },
+    "https://weworkremotely.com/remote-jobs/docker-payroll-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Docker: Payroll Analyst",
+      "company": "Docker",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-09"
+    },
+    "https://jobicy.com/jobs/168228-it-support-specialist-4": {
+      "title": "IT Support Specialist",
+      "company": "Carrot",
+      "source": "jobicy",
+      "first_seen": "2026-12-09"
+    },
+    "https://weworkremotely.com/remote-jobs/keeper-security-senior-sales-engineer-identity-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Keeper Security: Senior Sales Engineer, Identity Security",
+      "company": "Keeper Security",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-09"
+    },
+    "https://jobicy.com/jobs/168218-risk-analyst-2": {
+      "title": "Risk Analyst",
+      "company": "Fin",
+      "source": "jobicy",
+      "first_seen": "2026-12-09"
+    },
+    "https://jobicy.com/jobs/168233-senior-counsel-commercial-government-contracts": {
+      "title": "Senior Counsel, Commercial & Government Contracts",
+      "company": "Rigetti Computing",
+      "source": "jobicy",
+      "first_seen": "2026-12-09"
+    },
+    "https://jobicy.com/jobs/168202-data-scientist-9": {
+      "title": "Data Scientist",
+      "company": "Lingaro",
+      "source": "jobicy",
+      "first_seen": "2026-12-09"
+    },
+    "https://jobicy.com/jobs/168197-azure-data-engineering-tech-lead": {
+      "title": "Azure Data Engineering Tech Lead",
+      "company": "Lingaro",
+      "source": "jobicy",
+      "first_seen": "2026-12-09"
+    },
+    "https://jobicy.com/jobs/168167-it-systems-engineer-2": {
+      "title": "IT Systems Engineer",
+      "company": "Teleport",
+      "source": "jobicy",
+      "first_seen": "2026-12-09"
+    },
+    "https://jobicy.com/jobs/168222-senior-backend-software-engineer-3": {
+      "title": "Senior Backend Software Engineer",
+      "company": "Fin",
+      "source": "jobicy",
+      "first_seen": "2026-12-09"
+    },
+    "https://jobicy.com/jobs/168203-data-scientist-generative-ai": {
+      "title": "Data Scientist (Generative AI)",
+      "company": "Lingaro",
+      "source": "jobicy",
+      "first_seen": "2026-12-09"
+    },
+    "https://jobicy.com/jobs/168200-data-architect-3": {
+      "title": "Data Architect",
+      "company": "Lingaro",
+      "source": "jobicy",
+      "first_seen": "2026-12-09"
+    },
+    "https://jobicy.com/jobs/168184-manager-sales-engineering-united-kingdom": {
+      "title": "Manager, Sales Engineering - United Kingdom",
+      "company": "JumpCloud",
+      "source": "jobicy",
+      "first_seen": "2026-12-09"
+    },
+    "https://jobicy.com/jobs/168189-product-marketing-manager-mexico": {
+      "title": "Product Marketing Manager - Mexico",
+      "company": "JumpCloud",
+      "source": "jobicy",
+      "first_seen": "2026-12-09"
+    },
+    "https://jobicy.com/jobs/168181-manager-payroll": {
+      "title": "Manager, Payroll",
+      "company": "EDB",
+      "source": "jobicy",
+      "first_seen": "2026-12-09"
+    },
+    "https://jobicy.com/jobs/168159-senior-product-designer-23": {
+      "title": "Senior Product Designer",
+      "company": "Teleport",
+      "source": "jobicy",
+      "first_seen": "2026-12-09"
+    },
+    "https://jobicy.com/jobs/168134-founding-customer-success-engineer": {
+      "title": "Founding Customer Success Engineer",
+      "company": "Tracebit",
+      "source": "jobicy",
+      "first_seen": "2026-12-09"
+    },
+    "https://sa.linkedin.com/jobs/view/lead-auditor-at-zakat-tax-and-customs-authority-4497435480": {
+      "title": "Lead Auditor",
+      "company": "Zakat, Tax and Customs Authority",
+      "source": "linkedin",
+      "first_seen": "2026-12-09"
+    },
+    "https://sa.linkedin.com/jobs/view/security-operations-engineer-at-jobgether-4499332908": {
+      "title": "Security Operations Engineer",
+      "company": "Jobgether",
+      "source": "linkedin",
+      "first_seen": "2026-12-09"
     }
   },
   "applied": {
@@ -22292,6 +22502,13 @@
       "to": "info@wood.com",
       "title": "Industrial Hygiene Specialist",
       "company": "Wood"
+    },
+    "https://iq.linkedin.com/jobs/view/health-safety-environment-engineer-at-al-awsat-distribution-4498955547::email": {
+      "date": "2026-12-09 21:33",
+      "via": "email",
+      "to": "KMEFIC1@kmefic.com",
+      "title": "Health Safety Environment Engineer",
+      "company": "Al Awsat Distribution"
     }
   },
   "sent": {
@@ -23294,6 +23511,11 @@
       "kind": "email",
       "to": "info@wood.com",
       "date": "2026-12-09 06:23"
+    },
+    "https://iq.linkedin.com/jobs/view/health-safety-environment-engineer-at-al-awsat-distribution-4498955547": {
+      "kind": "email",
+      "to": "KMEFIC1@kmefic.com",
+      "date": "2026-12-09 21:33"
     }
   },
   "replies": []
