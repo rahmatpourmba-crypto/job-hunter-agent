@@ -20645,6 +20645,90 @@
       "company": "Jobgether",
       "source": "linkedin",
       "first_seen": "2026-12-08"
+    },
+    "https://iq.linkedin.com/jobs/view/airfield-safety-manager-at-v2x-inc-4493102420": {
+      "title": "Airfield Safety Manager",
+      "company": "V2X Inc",
+      "source": "linkedin",
+      "first_seen": "2026-12-09"
+    },
+    "https://sa.linkedin.com/jobs/view/hse-specialist-at-nov-4497438074": {
+      "title": "HSE Specialist",
+      "company": "NOV",
+      "source": "linkedin",
+      "first_seen": "2026-12-09"
+    },
+    "https://weworkremotely.com/remote-jobs/ping-identity-vp-global-support?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Ping Identity: VP, Global Support",
+      "company": "Ping Identity",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-09"
+    },
+    "https://weworkremotely.com/remote-jobs/tebra-ai-senior-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Tebra: AI Senior Forward Deployed Engineer",
+      "company": "Tebra",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-09"
+    },
+    "https://weworkremotely.com/remote-jobs/grafana-labs-senior-backend-engineer-databases-analytics-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs": {
+      "title": "Grafana Labs: Senior Backend Engineer - Databases - Analytics | US | Remote",
+      "company": "Grafana Labs",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-09"
+    },
+    "https://weworkremotely.com/remote-jobs/keeper-security-senior-sales-engineer-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Keeper Security: Senior Sales Engineer (EMEA)",
+      "company": "Keeper Security",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-09"
+    },
+    "https://weworkremotely.com/remote-jobs/keeper-security-senior-qa-analyst-privileged-access-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Keeper Security: Senior QA Analyst, Privileged Access Management",
+      "company": "Keeper Security",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-09"
+    },
+    "https://weworkremotely.com/remote-jobs/appgate-cybersecurity-inc-cloud-devops-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "AppGate Cybersecurity, Inc.: Cloud DevOps Engineer",
+      "company": "AppGate Cybersecurity, Inc.",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-09"
+    },
+    "https://jobicy.com/jobs/168110-cybersecurity-saas-company-regional-sales-director": {
+      "title": "Cybersecurity SaaS Company - Regional Sales Director",
+      "company": "Silver.dev",
+      "source": "jobicy",
+      "first_seen": "2026-12-09"
+    },
+    "https://weworkremotely.com/remote-jobs/snowflake-senior-solution-engineer-public-sector?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Snowflake: Senior Solution Engineer, Public Sector",
+      "company": "Snowflake",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-09"
+    },
+    "https://weworkremotely.com/remote-jobs/gitlab-associate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs": {
+      "title": "GitLab: Associate Backend Engineer",
+      "company": "GitLab",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-09"
+    },
+    "https://jobicy.com/jobs/168121-principal-qa-engineer-qa-manager": {
+      "title": "Principal QA Engineer/ QA Manager",
+      "company": "BTSE",
+      "source": "jobicy",
+      "first_seen": "2026-12-09"
+    },
+    "https://iq.linkedin.com/jobs/view/information-security-assistant-manager-at-neo-iraq-4496441779": {
+      "title": "Information security assistant manager",
+      "company": "NEO Iraq",
+      "source": "linkedin",
+      "first_seen": "2026-12-09"
+    },
+    "https://www.gulftalent.com/uae/jobs/regional-sales-manager-b2g-security-solutions-664321": {
+      "title": "Regional Sales Manager - B2G Security Solutions",
+      "company": "Michael Page",
+      "source": "gulftalent_uae",
+      "first_seen": "2026-12-09"
     }
   },
   "applied": {
@@ -22201,6 +22285,13 @@
       "to": "accessibility@saveonenergy.com",
       "title": "HSE Engineer",
       "company": "ELSEWEDY ELECTRIC"
+    },
+    "https://iq.linkedin.com/jobs/view/industrial-hygiene-specialist-at-wood-4499875595::email": {
+      "date": "2026-12-09 06:23",
+      "via": "email",
+      "to": "info@wood.com",
+      "title": "Industrial Hygiene Specialist",
+      "company": "Wood"
     }
   },
   "sent": {
@@ -23198,6 +23289,11 @@
       "kind": "email",
       "to": "accessibility@saveonenergy.com",
       "date": "2026-12-07 23:59"
+    },
+    "https://iq.linkedin.com/jobs/view/industrial-hygiene-specialist-at-wood-4499875595": {
+      "kind": "email",
+      "to": "info@wood.com",
+      "date": "2026-12-09 06:23"
     }
   },
   "replies": []
