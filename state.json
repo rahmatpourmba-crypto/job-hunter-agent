@@ -20939,6 +20939,54 @@
       "company": "Jobgether",
       "source": "linkedin",
       "first_seen": "2026-12-09"
+    },
+    "https://sa.linkedin.com/jobs/view/hse-coordinator-saudi-national-at-parsons-corporation-4500030469": {
+      "title": "HSE Coordinator - Saudi National",
+      "company": "Parsons Corporation",
+      "source": "linkedin",
+      "first_seen": "2026-12-10"
+    },
+    "https://jobicy.com/jobs/168248-project-manager-and-customer-support-account-executive": {
+      "title": "Project Manager and Customer Support (Account Executive)",
+      "company": "CertiK",
+      "source": "jobicy",
+      "first_seen": "2026-12-10"
+    },
+    "https://jobicy.com/jobs/168262-pre-sales-solutions-engineer-europe-based": {
+      "title": "Pre-sales Solutions Engineer (Europe-based)",
+      "company": "Spin Technology",
+      "source": "jobicy",
+      "first_seen": "2026-12-10"
+    },
+    "https://weworkremotely.com/remote-jobs/veriforce-senior-data-scientist?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Veriforce: Senior Data Scientist",
+      "company": "Veriforce",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-10"
+    },
+    "https://jobicy.com/jobs/168280-senior-site-reliability-engineer-aus": {
+      "title": "Senior Site Reliability Engineer - AUS",
+      "company": "Teleport",
+      "source": "jobicy",
+      "first_seen": "2026-12-10"
+    },
+    "https://jobicy.com/jobs/168276-software-engineer-18": {
+      "title": "Software Engineer",
+      "company": "Cloudbeds",
+      "source": "jobicy",
+      "first_seen": "2026-12-10"
+    },
+    "https://jobicy.com/jobs/160299-product-manager-discovery-process-optimization": {
+      "title": "Product Manager – Discovery & Process Optimization",
+      "company": "Quest Analytics",
+      "source": "jobicy",
+      "first_seen": "2026-12-10"
+    },
+    "https://jobicy.com/jobs/160292-senior-solutions-engineer-commercial": {
+      "title": "Senior Solutions Engineer, Commercial",
+      "company": "ClickUp",
+      "source": "jobicy",
+      "first_seen": "2026-12-10"
     }
   },
   "applied": {
