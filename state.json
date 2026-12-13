@@ -21611,6 +21611,90 @@
       "company": "Cregis",
       "source": "linkedin",
       "first_seen": "2026-12-12"
+    },
+    "https://ae.linkedin.com/jobs/view/industrial-hygiene-consultant-at-bureau-veritas-4498679522": {
+      "title": "Industrial Hygiene Consultant",
+      "company": "Bureau Veritas",
+      "source": "linkedin",
+      "first_seen": "2026-12-13"
+    },
+    "https://weworkremotely.com/remote-jobs/coinbase-security-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Coinbase: Security Engineer, Infrastructure",
+      "company": "Coinbase",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-13"
+    },
+    "https://jobicy.com/jobs/168597-senior-application-security-engineer-7": {
+      "title": "Senior Application Security Engineer",
+      "company": "ShopFully",
+      "source": "jobicy",
+      "first_seen": "2026-12-13"
+    },
+    "https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-l3-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Twilio: Machine Learning Engineer L3",
+      "company": "Twilio",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-13"
+    },
+    "https://weworkremotely.com/remote-jobs/okta-staff-software-engineer-ts-sci?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+      "title": "Okta: Staff Software Engineer (TS/SCI)",
+      "company": "Okta",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-13"
+    },
+    "https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-l2?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Twilio: Machine Learning Engineer L2",
+      "company": "Twilio",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-13"
+    },
+    "https://jobicy.com/jobs/168656-principal-machine-learning-engineer-4": {
+      "title": "Principal Machine Learning Engineer",
+      "company": "iFIT",
+      "source": "jobicy",
+      "first_seen": "2026-12-13"
+    },
+    "https://weworkremotely.com/remote-jobs/coinbase-senior-data-scientist-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Coinbase: Senior Data Scientist, Product",
+      "company": "Coinbase",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-13"
+    },
+    "https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer-fde?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Databricks: Forward Deployed Engineer (FDE)",
+      "company": "Databricks",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-13"
+    },
+    "https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs": {
+      "title": "GitLab: Intermediate Backend Engineer",
+      "company": "GitLab",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-13"
+    },
+    "https://weworkremotely.com/remote-jobs/ping-identity-staff-software-quality-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Ping Identity: Staff Software Quality Engineer",
+      "company": "Ping Identity",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-13"
+    },
+    "https://jobicy.com/jobs/168612-ml-ai-engineer": {
+      "title": "ML / AI Engineer",
+      "company": "Lingaro",
+      "source": "jobicy",
+      "first_seen": "2026-12-13"
+    },
+    "https://jobicy.com/jobs/168607-gcp-data-architect-freelance": {
+      "title": "GCP Data Architect - freelance",
+      "company": "Lingaro",
+      "source": "jobicy",
+      "first_seen": "2026-12-13"
+    },
+    "https://jobicy.com/jobs/168604-fullstack-java-developer": {
+      "title": "Fullstack Java Developer",
+      "company": "Lingaro",
+      "source": "jobicy",
+      "first_seen": "2026-12-13"
     }
   },
   "applied": {
@@ -23195,6 +23279,13 @@
       "to": "privacy@trmlabs.com",
       "title": "Blockchain Intelligence Analyst, Transnational Crime Organizations",
       "company": "TRM Labs"
+    },
+    "https://iq.linkedin.com/jobs/view/health-safety-environment-engineer-at-jerash-iq-4496435498::email": {
+      "date": "2026-12-13 02:14",
+      "via": "email",
+      "to": "info@jerashiq.com",
+      "title": "Health Safety Environment Engineer",
+      "company": "Jerash-iq"
     }
   },
   "sent": {
@@ -24212,6 +24303,11 @@
       "kind": "email",
       "to": "privacy@trmlabs.com",
       "date": "2026-12-12 10:16"
+    },
+    "https://iq.linkedin.com/jobs/view/health-safety-environment-engineer-at-jerash-iq-4496435498": {
+      "kind": "email",
+      "to": "info@jerashiq.com",
+      "date": "2026-12-13 02:14"
     }
   },
   "replies": []
