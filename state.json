@@ -21845,6 +21845,156 @@
       "company": "Caylent",
       "source": "jobicy",
       "first_seen": "2026-12-13"
+    },
+    "https://jobicy.com/jobs/161782-chief-information-security-officer-ciso-rfa": {
+      "title": "Chief Information Security Officer (CISO), RFA",
+      "company": "TITAN",
+      "source": "jobicy",
+      "first_seen": "2026-12-14"
+    },
+    "https://iq.linkedin.com/jobs/view/hse-manager-at-miran-energy-4499912416": {
+      "title": "HSE Manager",
+      "company": "Miran Energy",
+      "source": "linkedin",
+      "first_seen": "2026-12-14"
+    },
+    "https://sa.linkedin.com/jobs/view/safety-engineer-%E2%80%93-oil-gas-pmc-%E2%80%93-ksa-4500838383": {
+      "title": "Safety Engineer – Oil & Gas PMC – KSA",
+      "company": "INTERNATIONAL ENGINEERING CONSULTANCY",
+      "source": "linkedin",
+      "first_seen": "2026-12-14"
+    },
+    "https://sa.linkedin.com/jobs/view/senior-safety-engineer-%E2%80%93-oil-gas-pmc-%E2%80%93-ksa-4500817885": {
+      "title": "Senior Safety Engineer – Oil & Gas PMC – KSA",
+      "company": "INTERNATIONAL ENGINEERING CONSULTANCY",
+      "source": "linkedin",
+      "first_seen": "2026-12-14"
+    },
+    "https://www.gulftalent.com/qatar/jobs/safety-engineer-665824": {
+      "title": "Safety Engineer",
+      "company": "Italconsult S.P.A",
+      "source": "gulftalent_qatar",
+      "first_seen": "2026-12-14"
+    },
+    "https://jobicy.com/jobs/161951-senior-sales-associate-api-l3": {
+      "title": "Senior Sales Associate, API (L3)",
+      "company": "CoinGecko",
+      "source": "jobicy",
+      "first_seen": "2026-12-14"
+    },
+    "https://jobicy.com/jobs/161936-ai-scientist-latam": {
+      "title": "AI Scientist (LATAM)",
+      "company": "TRM Labs",
+      "source": "jobicy",
+      "first_seen": "2026-12-14"
+    },
+    "https://jobicy.com/jobs/161920-senior-data-engineer-graph-analytics": {
+      "title": "Senior Data Engineer, Graph Analytics",
+      "company": "TRM Labs",
+      "source": "jobicy",
+      "first_seen": "2026-12-14"
+    },
+    "https://jobicy.com/jobs/161962-senior-security-engineer-detection-response": {
+      "title": "Senior Security Engineer, Detection & Response",
+      "company": "ANGI",
+      "source": "jobicy",
+      "first_seen": "2026-12-14"
+    },
+    "https://jobicy.com/jobs/161720-senior-compliance-manager-derivatives-trade-reporting": {
+      "title": "Senior Compliance Manager, Derivatives Trade Reporting",
+      "company": "OKX",
+      "source": "jobicy",
+      "first_seen": "2026-12-14"
+    },
+    "https://weworkremotely.com/remote-jobs/anthropic-staff-software-engineer-deployment?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Anthropic: Staff+ Software Engineer, Deployment",
+      "company": "Anthropic",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-14"
+    },
+    "https://weworkremotely.com/remote-jobs/twilio-manager-software-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Twilio: Manager, Software Engineering",
+      "company": "Twilio",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-14"
+    },
+    "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-agentic-ads-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Reddit: Senior Software Engineer, Agentic Ads Experience",
+      "company": "Reddit",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-14"
+    },
+    "https://jobicy.com/jobs/161787-network-operations-manager-contracting": {
+      "title": "Network Operations Manager, Contracting",
+      "company": "Maven Clinic",
+      "source": "jobicy",
+      "first_seen": "2026-12-14"
+    },
+    "https://jobicy.com/jobs/161911-director-digital-pr": {
+      "title": "Director, Digital PR",
+      "company": "Wpromote",
+      "source": "jobicy",
+      "first_seen": "2026-12-14"
+    },
+    "https://jobicy.com/jobs/161952-field-intelligence-analyst-tokyo": {
+      "title": "Field Intelligence Analyst (Tokyo)",
+      "company": "Sayari",
+      "source": "jobicy",
+      "first_seen": "2026-12-14"
+    },
+    "https://jobicy.com/jobs/162071-compliance-officer-mlro-switzerland-liechtenstein": {
+      "title": "Compliance Officer / MLRO Switzerland & Liechtenstein",
+      "company": "Keyrock",
+      "source": "jobicy",
+      "first_seen": "2026-12-14"
+    },
+    "https://weworkremotely.com/remote-jobs/dragos-associate-ot-security-analyst-aus?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Dragos: Associate OT Security Analyst (AUS)",
+      "company": "Dragos",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-14"
+    },
+    "https://ae.linkedin.com/jobs/view/senior-specialist-virtual-assets-intelligence-at-central-bank-of-the-uae-4499831384": {
+      "title": "Senior Specialist - Virtual Assets Intelligence",
+      "company": "Central Bank of The UAE",
+      "source": "linkedin",
+      "first_seen": "2026-12-14"
+    },
+    "https://weworkremotely.com/remote-jobs/databricks-senior-forward-deployed-engineer-sr-fde?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Databricks: Senior Forward Deployed Engineer (Sr FDE)",
+      "company": "Databricks",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-14"
+    },
+    "https://jobicy.com/jobs/162052-senior-software-development-engineer-in-test": {
+      "title": "Senior Software Development Engineer in Test",
+      "company": "Varicent",
+      "source": "jobicy",
+      "first_seen": "2026-12-14"
+    },
+    "https://jobicy.com/jobs/161946-customer-support-coach-integrations": {
+      "title": "Customer Support Coach – Integrations",
+      "company": "Cloudbeds",
+      "source": "jobicy",
+      "first_seen": "2026-12-14"
+    },
+    "https://jobicy.com/jobs/161912-founding-sales-engineer": {
+      "title": "Founding Sales Engineer",
+      "company": "Tracebit",
+      "source": "jobicy",
+      "first_seen": "2026-12-14"
+    },
+    "https://jobicy.com/jobs/161895-junior-expansion-account-executive": {
+      "title": "Junior Expansion Account Executive",
+      "company": "Nextiva",
+      "source": "jobicy",
+      "first_seen": "2026-12-14"
+    },
+    "https://jobicy.com/jobs/161726-software-engineer-systems-architecture": {
+      "title": "Software Engineer, Systems Architecture",
+      "company": "Valinor Enterprises, Inc.",
+      "source": "jobicy",
+      "first_seen": "2026-12-14"
     }
   },
   "applied": {
@@ -23443,6 +23593,13 @@
       "to": "admin@contracting.com",
       "title": "Health And Safety Manager",
       "company": "Jazera Arabia Contracting"
+    },
+    "https://jobicy.com/jobs/161782-chief-information-security-officer-ciso-rfa::email": {
+      "date": "2026-12-14 06:39",
+      "via": "email",
+      "to": "support@titan.com",
+      "title": "Chief Information Security Officer (CISO), RFA",
+      "company": "TITAN"
     }
   },
   "sent": {
@@ -24470,6 +24627,11 @@
       "kind": "email",
       "to": "admin@contracting.com",
       "date": "2026-12-13 16:25"
+    },
+    "https://jobicy.com/jobs/161782-chief-information-security-officer-ciso-rfa": {
+      "kind": "email",
+      "to": "support@titan.com",
+      "date": "2026-12-14 06:39"
     }
   },
   "replies": []
