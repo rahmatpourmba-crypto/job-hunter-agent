@@ -22475,6 +22475,120 @@
       "company": "De Art",
       "source": "linkedin",
       "first_seen": "2026-12-16"
+    },
+    "https://sa.linkedin.com/jobs/view/senior-hse-manager-at-parsons-corporation-4503090325": {
+      "title": "Senior HSE Manager",
+      "company": "Parsons Corporation",
+      "source": "linkedin",
+      "first_seen": "2026-12-16"
+    },
+    "https://sa.linkedin.com/jobs/view/health-safety-environment-officer-at-sameer-al-marzouki-engineering-consultants-4503092285": {
+      "title": "Health Safety Environment Officer",
+      "company": "Sameer Al-Marzouki Engineering Consultants",
+      "source": "linkedin",
+      "first_seen": "2026-12-16"
+    },
+    "https://jobicy.com/jobs/169497-senior-director-product-security": {
+      "title": "Senior Director, Product Security",
+      "company": "1Password",
+      "source": "jobicy",
+      "first_seen": "2026-12-16"
+    },
+    "https://jobicy.com/jobs/169440-security-engineer-product": {
+      "title": "Security Engineer (Product)",
+      "company": "Headway.co",
+      "source": "jobicy",
+      "first_seen": "2026-12-16"
+    },
+    "https://jobicy.com/jobs/169403-lead-engineer-security": {
+      "title": "Lead Engineer, Security",
+      "company": "Taptap Send",
+      "source": "jobicy",
+      "first_seen": "2026-12-16"
+    },
+    "https://jobicy.com/jobs/169433-senior-security-engineer-infrastructure": {
+      "title": "Senior Security Engineer (Infrastructure)",
+      "company": "Headway.co",
+      "source": "jobicy",
+      "first_seen": "2026-12-16"
+    },
+    "https://jobicy.com/jobs/169309-data-platform-product-analytics-engineer": {
+      "title": "Data Platform & Product Analytics Engineer",
+      "company": "Animoca Brands Limited",
+      "source": "jobicy",
+      "first_seen": "2026-12-16"
+    },
+    "https://jobicy.com/jobs/169442-senior-engineering-manager-infrastructure": {
+      "title": "Senior Engineering Manager (Infrastructure)",
+      "company": "Headway.co",
+      "source": "jobicy",
+      "first_seen": "2026-12-16"
+    },
+    "https://weworkremotely.com/remote-jobs/trm-labs-gtm-ai-systems-revenue-ops?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "TRM Labs: GTM AI Systems, Revenue Ops",
+      "company": "TRM Labs",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-16"
+    },
+    "https://jobicy.com/jobs/169486-senior-developer-device-trust": {
+      "title": "Senior Developer, Device Trust",
+      "company": "1Password",
+      "source": "jobicy",
+      "first_seen": "2026-12-16"
+    },
+    "https://jobicy.com/jobs/169492-senior-self-serve-campaigns-manager": {
+      "title": "Senior Self-Serve Campaigns Manager",
+      "company": "1Password",
+      "source": "jobicy",
+      "first_seen": "2026-12-16"
+    },
+    "https://jobicy.com/jobs/169462-platform-engineering-lead-gn-data-intelligence-platform": {
+      "title": "Platform Engineering Lead [gn] – Data Intelligence Platform",
+      "company": "Actian",
+      "source": "jobicy",
+      "first_seen": "2026-12-16"
+    },
+    "https://jobicy.com/jobs/169456-salesforce-operations-senior-manager": {
+      "title": "Salesforce Operations Senior Manager",
+      "company": "Superside",
+      "source": "jobicy",
+      "first_seen": "2026-12-16"
+    },
+    "https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs": {
+      "title": "Collaboration.Ai : Senior Software Engineer",
+      "company": "Collaboration.Ai",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-16"
+    },
+    "https://jobicy.com/jobs/169470-senior-java-engineer-aws-microservices": {
+      "title": "Senior Java Engineer (AWS & Microservices)",
+      "company": "Oowlish Technology",
+      "source": "jobicy",
+      "first_seen": "2026-12-16"
+    },
+    "https://jobicy.com/jobs/169466-technical-support-engineer-bilingual-english-portuguese-brasil-sao-paulo": {
+      "title": "Technical Support Engineer - Bilingual English/Portuguese – Brasil/ São Paulo",
+      "company": "Tenable",
+      "source": "jobicy",
+      "first_seen": "2026-12-16"
+    },
+    "https://jobicy.com/jobs/169457-channel-account-manager-7": {
+      "title": "Channel Account Manager",
+      "company": "Tenable",
+      "source": "jobicy",
+      "first_seen": "2026-12-16"
+    },
+    "https://jobicy.com/jobs/169315-forward-deployed-engineer-ai-adoption-acceleration": {
+      "title": "Forward Deployed Engineer, AI Adoption Acceleration",
+      "company": "Kong Inc.",
+      "source": "jobicy",
+      "first_seen": "2026-12-16"
+    },
+    "https://www.gulftalent.com/uae/jobs/network-security-implementation-engineer-666638": {
+      "title": "Network & Security Implementation Engineer",
+      "company": "Michael Page",
+      "source": "gulftalent_uae",
+      "first_seen": "2026-12-16"
     }
   },
   "applied": {
@@ -24094,6 +24208,13 @@
       "to": "home-women-1@3x.webp",
       "title": "Senior Smart Contract Engineer",
       "company": "Jobgether"
+    },
+    "https://jobicy.com/jobs/169497-senior-director-product-security::email": {
+      "date": "2026-12-16 20:12",
+      "via": "email",
+      "to": "nextbit@agilebits.com",
+      "title": "Senior Director, Product Security",
+      "company": "1Password"
     }
   },
   "sent": {
@@ -25136,6 +25257,11 @@
       "kind": "email",
       "to": "home-women-1@3x.webp",
       "date": "2026-12-15 23:38"
+    },
+    "https://jobicy.com/jobs/169497-senior-director-product-security": {
+      "kind": "email",
+      "to": "nextbit@agilebits.com",
+      "date": "2026-12-16 20:12"
     }
   },
   "replies": []
