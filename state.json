@@ -22589,6 +22589,18 @@
       "company": "Michael Page",
       "source": "gulftalent_uae",
       "first_seen": "2026-12-16"
+    },
+    "https://sa.linkedin.com/jobs/view/hse-engineer-at-elsewedy-electric-4501971114": {
+      "title": "HSE Engineer",
+      "company": "ELSEWEDY ELECTRIC",
+      "source": "linkedin",
+      "first_seen": "2026-12-17"
+    },
+    "https://sa.linkedin.com/jobs/view/blockchain-digital-identity-researcher-at-de-art-4503217233": {
+      "title": "Blockchain Digital Identity Researcher",
+      "company": "De Art",
+      "source": "linkedin",
+      "first_seen": "2026-12-17"
     }
   },
   "applied": {
@@ -24215,6 +24227,13 @@
       "to": "nextbit@agilebits.com",
       "title": "Senior Director, Product Security",
       "company": "1Password"
+    },
+    "https://sa.linkedin.com/jobs/view/hse-engineer-at-elsewedy-electric-4501971114::email": {
+      "date": "2026-12-17 01:31",
+      "via": "email",
+      "to": "accessibility@saveonenergy.com",
+      "title": "HSE Engineer",
+      "company": "ELSEWEDY ELECTRIC"
     }
   },
   "sent": {
@@ -25262,6 +25281,11 @@
       "kind": "email",
       "to": "nextbit@agilebits.com",
       "date": "2026-12-16 20:12"
+    },
+    "https://sa.linkedin.com/jobs/view/hse-engineer-at-elsewedy-electric-4501971114": {
+      "kind": "email",
+      "to": "accessibility@saveonenergy.com",
+      "date": "2026-12-17 01:31"
     }
   },
   "replies": []
