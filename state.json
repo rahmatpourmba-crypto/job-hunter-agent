@@ -22601,6 +22601,90 @@
       "company": "De Art",
       "source": "linkedin",
       "first_seen": "2026-12-17"
+    },
+    "https://ae.linkedin.com/jobs/view/senior-officer-%E2%80%93-digital-asset-blockchain-application-web3-security-assurance-at-tat-it-technolgies-4502330696": {
+      "title": "Senior Officer – Digital Asset, Blockchain & Application Web3 Security Assurance",
+      "company": "TAT IT Technolgies",
+      "source": "linkedin",
+      "first_seen": "2026-12-17"
+    },
+    "https://jobicy.com/jobs/162679-senior-systems-administrator-2": {
+      "title": "Senior Systems Administrator",
+      "company": "Consensys",
+      "source": "jobicy",
+      "first_seen": "2026-12-17"
+    },
+    "https://jobicy.com/jobs/169520-director-enterprise-sales-key-accounts": {
+      "title": "Director, Enterprise Sales, Key Accounts",
+      "company": "Ironclad",
+      "source": "jobicy",
+      "first_seen": "2026-12-17"
+    },
+    "https://jobicy.com/jobs/162590-senior-sales-engineer-public-sector-germany": {
+      "title": "Senior Sales Engineer, Public Sector - Germany",
+      "company": "Zscaler",
+      "source": "jobicy",
+      "first_seen": "2026-12-17"
+    },
+    "https://jobicy.com/jobs/162586-senior-sales-engineer-italy": {
+      "title": "Senior Sales Engineer - Italy",
+      "company": "Zscaler",
+      "source": "jobicy",
+      "first_seen": "2026-12-17"
+    },
+    "https://ae.linkedin.com/jobs/view/litigation-counsel-at-binance-4501638440": {
+      "title": "Litigation Counsel",
+      "company": "Binance",
+      "source": "linkedin",
+      "first_seen": "2026-12-17"
+    },
+    "https://jobicy.com/jobs/169517-automation-engineer": {
+      "title": "Automation Engineer",
+      "company": "RFA",
+      "source": "jobicy",
+      "first_seen": "2026-12-17"
+    },
+    "https://jobicy.com/jobs/169513-senior-back-end-engineer-net-azure-creative-media-social-dr": {
+      "title": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (DR)",
+      "company": "Truelogic",
+      "source": "jobicy",
+      "first_seen": "2026-12-17"
+    },
+    "https://jobicy.com/jobs/162686-site-reliability-engineer-remotelocated-in-the-united-kingdom": {
+      "title": "Site Reliability Engineer (Remote)(Located in the United Kingdom)",
+      "company": "KnowBe4, Inc.",
+      "source": "jobicy",
+      "first_seen": "2026-12-17"
+    },
+    "https://jobicy.com/jobs/162653-staff-software-engineer-ckd": {
+      "title": "Staff Software Engineer, CKD",
+      "company": "NerdWallet",
+      "source": "jobicy",
+      "first_seen": "2026-12-17"
+    },
+    "https://jobicy.com/jobs/162659-senior-product-manager-credit-cards": {
+      "title": "Senior Product Manager (Credit Cards)",
+      "company": "NerdWallet",
+      "source": "jobicy",
+      "first_seen": "2026-12-17"
+    },
+    "https://jobicy.com/jobs/162622-staff-product-manager-self-hosted-and-connected-temporal": {
+      "title": "Staff Product Manager, Self-Hosted and Connected Temporal",
+      "company": "Temporal Technologies",
+      "source": "jobicy",
+      "first_seen": "2026-12-17"
+    },
+    "https://jobicy.com/jobs/169512-director-product-marketing-management-united-states": {
+      "title": "Director, Product Marketing Management - United States",
+      "company": "JumpCloud",
+      "source": "jobicy",
+      "first_seen": "2026-12-17"
+    },
+    "https://ae.linkedin.com/jobs/view/senior-seo-manager-at-startrader-4499950441": {
+      "title": "Senior SEO Manager",
+      "company": "STARTRADER",
+      "source": "linkedin",
+      "first_seen": "2026-12-17"
     }
   },
   "applied": {
@@ -24234,6 +24318,20 @@
       "to": "accessibility@saveonenergy.com",
       "title": "HSE Engineer",
       "company": "ELSEWEDY ELECTRIC"
+    },
+    "https://ae.linkedin.com/jobs/view/pmc-lead-hse-at-wood-4500005985::email": {
+      "date": "2026-12-17 07:44",
+      "via": "email",
+      "to": "info@wood.com",
+      "title": "PMC Lead HSE",
+      "company": "Wood"
+    },
+    "https://weworkremotely.com/remote-jobs/gemini-staff-platform-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs::contact_form": {
+      "date": "2026-12-17 07:45",
+      "via": "contact_form",
+      "to": "https://www.gemini.com",
+      "title": "Gemini: Staff Platform Security Engineer",
+      "company": "Gemini"
     }
   },
   "sent": {
@@ -25286,6 +25384,16 @@
       "kind": "email",
       "to": "accessibility@saveonenergy.com",
       "date": "2026-12-17 01:31"
+    },
+    "https://ae.linkedin.com/jobs/view/pmc-lead-hse-at-wood-4500005985": {
+      "kind": "email",
+      "to": "info@wood.com",
+      "date": "2026-12-17 07:44"
+    },
+    "https://weworkremotely.com/remote-jobs/gemini-staff-platform-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "kind": "contact_form",
+      "to": "gemini.com",
+      "date": "2026-12-17 07:45"
     }
   },
   "replies": []
