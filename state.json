@@ -22913,6 +22913,12 @@
       "company": "Tether.io",
       "source": "linkedin",
       "first_seen": "2026-12-17"
+    },
+    "https://www.linkedin.com/jobs/view/blockchain-developer-at-amoha-recruitment-services-llc-4502035291": {
+      "title": "Blockchain Developer",
+      "company": "Amoha Recruitment Services LLC",
+      "source": "linkedin",
+      "first_seen": "2026-12-18"
     }
   },
   "applied": {
@@ -24560,6 +24566,13 @@
       "to": "https://www.gemini.com",
       "title": "Gemini: Staff Platform Security Engineer",
       "company": "Gemini"
+    },
+    "https://www.linkedin.com/jobs/view/blockchain-developer-at-amoha-recruitment-services-llc-4502035291::email": {
+      "date": "2026-12-18 02:04",
+      "via": "email",
+      "to": "info@amoharecruitment.com",
+      "title": "Blockchain Developer",
+      "company": "Amoha Recruitment Services LLC"
     }
   },
   "sent": {
@@ -25622,6 +25635,11 @@
       "kind": "contact_form",
       "to": "gemini.com",
       "date": "2026-12-17 07:45"
+    },
+    "https://www.linkedin.com/jobs/view/blockchain-developer-at-amoha-recruitment-services-llc-4502035291": {
+      "kind": "email",
+      "to": "info@amoharecruitment.com",
+      "date": "2026-12-18 02:04"
     }
   },
   "replies": []
