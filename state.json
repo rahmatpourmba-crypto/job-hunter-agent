@@ -23375,6 +23375,30 @@
       "company": "Protiviti Middle East Member Firm",
       "source": "linkedin",
       "first_seen": "2026-12-19"
+    },
+    "https://jobicy.com/jobs/170034-underwriter-ii": {
+      "title": "Underwriter II",
+      "company": "CompScience",
+      "source": "jobicy",
+      "first_seen": "2026-12-19"
+    },
+    "https://jobicy.com/jobs/170042-associate-director-of-agency-partnerships-telephonic": {
+      "title": "Associate Director of Agency Partnerships, Telephonic",
+      "company": "Spark Advisors",
+      "source": "jobicy",
+      "first_seen": "2026-12-19"
+    },
+    "https://jobicy.com/jobs/170032-product-marketing-manager-latam": {
+      "title": "Product Marketing Manager - LATAM",
+      "company": "Binance",
+      "source": "jobicy",
+      "first_seen": "2026-12-19"
+    },
+    "https://jobicy.com/jobs/170039-payroll-manager-ukg": {
+      "title": "Payroll Manager (UKG)",
+      "company": "livingHR",
+      "source": "jobicy",
+      "first_seen": "2026-12-19"
     }
   },
   "applied": {
@@ -25036,6 +25060,13 @@
       "to": "https://www.consensys.com/contact",
       "title": "Senior Manager, Application Security",
       "company": "Consensys"
+    },
+    "https://jobicy.com/jobs/170034-underwriter-ii::email": {
+      "date": "2026-12-19 19:14",
+      "via": "email",
+      "to": "submissions@compscience.com",
+      "title": "Underwriter II",
+      "company": "CompScience"
     }
   },
   "sent": {
@@ -26108,6 +26139,11 @@
       "kind": "contact_form",
       "to": "consensys.com",
       "date": "2026-12-19 09:52"
+    },
+    "https://jobicy.com/jobs/170034-underwriter-ii": {
+      "kind": "email",
+      "to": "submissions@compscience.com",
+      "date": "2026-12-19 19:14"
     }
   },
   "replies": []

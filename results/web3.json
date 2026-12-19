@@ -1,37 +1,81 @@
 [
   {
     "source": "linkedin",
-    "title": "Senior Officer – Digital Asset, Blockchain & Application Web3 Security Assurance",
-    "company": "TAT IT Technolgies",
-    "location": "Dubai, Dubai, United Arab Emirates",
-    "url": "https://ae.linkedin.com/jobs/view/senior-officer-%E2%80%93-digital-asset-blockchain-application-web3-security-assurance-at-tat-it-technolgies-4502330696",
-    "description": "urgent requirement for Senior Officer – Digital Asset, Blockchain & Application Web3 Security Assurance is required for our banking clients in Dubai Experience on Web2 AppSec, API, Cloud & Penetration: DevSecOps (SAST/DAST/SCA), IAM/PAM, cloud security, and penetration testing/vulnerability management (Burp Suite, OWASP) is MUST Experience on Web3, Blockchain & Smart Contract Security Smart contract/dApp/blockchain security reviews, on-chain flaws (reentrancy, oracle/bridge, MEV), Solidity/EVM (Rust), Foundry/Hardhat, Slither/Mythril/Tenderly is MUST Experience on Custody, Wallet & Key Management Security: Security reviews of MPC/multi-sig/hardware wallets, HSMs, key lifecycles, custody platforms, and node/RPC endpoints is MUST Experience on Security assessments, threat modeling, Web3 incident response, blockchain data privacy is MUST We are seeking a Senior Officer – Digital Assets, Application & Web3 Security Assurance to strengthen security, risk assurance, and privacy across our blockchain, digital-asset, Web3, and application environments. Operating within the Information Security & Data Privacy function, this role protects the stack from web, mobile, API, and cloud layers through to wallets, keys, smart contracts, and on-chain integrations, while supporting broader application security reviews. Role Focus: This is a security assessment, penetration testing, risk, and assurance role—not a software developer or pure systems architect role. Candidates with hands-on security assessment experience at blockchain security or auditing firms are strongly preferred. Web3 & Digital Asset Security Governance and Risk Perform threat modeling and security architecture reviews across web, mobile, API, cloud, and Web3-connected front-end applications. Embed DevSecOps controls—including SAST, SCA, DAST, secrets scanning, and supply-chain checks—into build pipelines. Coordinate and validate web, API, and mobile penetration tests aligned with OWASP Top 10, OWASP API Security Top 10, and OWASP MASVS. Review IAM, PAM, MFA, and session/token controls across digital channels and admin consoles, manage vulnerability triage/SLAs, and support broader application security reviews. Technical Security Assurance (Web3 & Blockchain) Review security across blockchain applications, dApps, APIs, wallets, custody platforms, bridges, oracles, and cloud-hosted Web3 infrastructure. Conduct, coordinate, or review smart-contract security assessments, code reviews, penetration tests, and external audit findings, then validate remediation of smart-contract flaws, insecure wallet integrations, exposed secrets, access-control gaps, and transaction-signing risks. Establish secure practices for cryptographic key generation, storage, rotation, recovery, signing, multi-signature setups, and HSMs, and harden nodes, RPC endpoints, indexing services, CI/CD pipelines, repositories, and cloud infrastructure. Enforce smart-contract pre-deployment security gates, including independent audit sign-off, upgradeability/admin-key controls, timelocks, and emergency pause mechanisms. Security Monitoring, Incident Response & Privacy Monitor emerging Web3 threats (wallet compromise, phishing, malicious contracts, rug pulls, oracle manipulation, bridge exploits, transaction-simulation attacks, key theft) and support alerting on blockchain transactions, privileged wallet activity, abnormal fund movements, and suspicious contract interactions. Participate in incident response, tabletop exercises, containment, recovery, and post-incident reviews, and maintain playbooks for compromised keys, unauthorized transactions, contract exploits, and protocol incidents. Perform due diligence and assurance on custody providers, MPC/multi-sig wallet platforms, node/RPC providers, oracles, and smart-contract audit firms, and report security metrics to governance committees. Partner with Data Privacy to assess blockchain privacy risks (wallet identifiers, decentralized identity, immutable records, cross-border transfers, public-ledger transparency), enforce privacy-by-design and security-by-design, and maintain audit-ready documentation aligned with ISO 27001, NIST CSF/Privacy, OWASP, and SOC 2. Core Experience (Mandatory) 5+ years in information security, cybersecurity, IT risk, application security, or cloud security. 3+ years of hands-on experience in application, API, or cloud security. 2+ years of hands-on experience in blockchain, digital assets, smart contracts, dApps, wallet security, or Web3 infrastructure. Proven track record conducting or supporting security reviews, risk assessments, threat modeling, penetration testing, or security architecture assessments. Preferred Background (Strongly Preferred): Hands-on security assessment experience at blockchain security or auditing firms (as well as banking/BFSI/FinTech transitions into Web3/digital assets). Technical & Domain Skills (Mandatory) Strong command of IAM, cryptography, secure SDLC, vulnerability management, incident response, third-party risk, and blockchain fundamentals (keys, signing, consensus, wallets, token standards, smart contracts, decentralized protocols). Deep knowledge of smart-contract vulnerabilities (reentrancy, access-control flaws, integer/logic errors, oracle risks, front-running/MEV, bridge flaws) and custody/wallet/key tooling (custody platforms, multi-sig/hardware wallets, HSMs, KMS). Hands-on experience with Web3 tooling (Solidity/EVM, ideally Rust, Foundry/Hardhat, Slither, Echidna, Mythril, Tenderly) and Web2 tooling (Burp Suite, SAST/DAST, CSPM), plus blockchain data-privacy implications. Familiarity with ISO 27001, NIST CSF, NIST Privacy Framework, OWASP, SOC 2, and Secure SDLC. Skills: digital,security,blockchain",
+    "title": "Blockchain Developer",
+    "company": "Amoha Recruitment Services LLC",
+    "location": "New York City Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/blockchain-developer-at-amoha-recruitment-services-llc-4502035291",
+    "description": "WE'RE HIRING | BLOCKCHAIN DEVELOPER Company: Amoha Recruitment Services LLC Location: New York City, NY Work Arrangement: Onsite / Hybrid / Remote, depending on client requirements Employment Type: Full-Time Experience: 0–3 Years Compensation: $85,000 – $125,000/year (depending on experience, location, and skill set) About This Opportunity Amoha Recruitment Services LLC is seeking motivated and aspiring Blockchain Developers for full-time opportunities with our client network across the United States. We are looking for candidates with a strong foundation in programming, Blockchain Technology, Smart Contract Development, and Distributed Systems who are interested in building secure and scalable decentralized applications. Candidates with academic projects, internships, hands-on experience, or a strong understanding of Blockchain and Web3 technologies are encouraged to apply. We welcome recent graduates and early-career professionals interested in developing their careers in Blockchain Development and Web3 technologies. What You'll Do Develop and implement blockchain-based applications and solutions. Build and maintain smart contracts using Solidity and other blockchain programming languages. Work with blockchain platforms such as Ethereum, Polygon, and Solana. Develop decentralized applications (DApps) and Web3 integrations. Design and implement smart contract functionality for decentralized systems. Work with blockchain APIs, wallets, and Web3 libraries. Integrate blockchain applications with frontend and backend systems. Understand and implement blockchain protocols and distributed ledger technologies. Perform smart contract testing, debugging, and optimization. Explore decentralized finance (DeFi) applications and tokenization solutions. Collaborate with software engineers and cross-functional development teams. Assist in deploying and maintaining blockchain-based applications. Required Qualifications Bachelor's or Master's degree in Computer Science, Information Technology, Software Engineering, Artificial Intelligence, or a related field. 0–3 years of experience in Blockchain Development, Software Engineering, Web3, or a related technical domain. Strong foundation in programming languages such as JavaScript, Python, or Java. Basic understanding of Blockchain Technology and Distributed Systems. Familiarity with Smart Contracts and Decentralized Applications (DApps). Understanding of Ethereum and blockchain fundamentals. Basic knowledge of Solidity or other blockchain programming languages. Familiarity with APIs and backend integration. Understanding of cryptography, hashing, and consensus mechanisms. Familiarity with SQL and database fundamentals. Strong analytical, problem-solving, and communication skills. Skills That Strengthen Your Application Blockchain Development and Web3 Technologies. Solidity and Smart Contract Development. Ethereum, Polygon, and Solana. JavaScript, TypeScript, and Python. Hyperledger Fabric. Decentralized Applications (DApps). Smart Contract Testing and Debugging. Web3.js and Ethers.js. Hardhat and Truffle. Decentralized Finance (DeFi). Blockchain Security and Cryptography. Distributed Systems and Consensus Mechanisms. Node.js and REST APIs. React.js and Backend Development. Git and Docker. AWS, Microsoft Azure, or Google Cloud Platform. Work Authorization We welcome applications from: US Citizens. Green Card Holders. Candidates currently on F-1 OPT or STEM-OPT. Candidates eligible for or currently holding H-1B status. Work authorization and sponsorship requirements are subject to individual client and employer policies. Compensation & Benefits Competitive annual compensation of $85,000–$125,000. Health and wellness benefits through the hiring employer, where available. Paid Time Off (PTO), according to employer policies. Professional development and learning opportunities. Exposure to real-world Blockchain and Web3 projects. Opportunities to work with modern blockchain technologies and development platforms. How to Apply Interested candidates can share their updated resumes through LinkedIn or connect directly with our recruiting team. Please mention BLOCKCHAIN DEVELOPER when reaching out. Shortlisted candidates will be contacted for further discussions and relevant client opportunities. Amoha Recruitment Services LLC is an equal opportunity staffing and placement partner and welcomes applicants regardless of race, gender, religion, national origin, disability, or veteran status.",
     "published": "2026-12-17",
-    "remote": false,
+    "remote": true,
     "currency": null,
-    "salary_min": null,
-    "salary_max": null,
+    "salary_min": 85000,
+    "salary_max": 125000,
     "score": 19,
     "title_hits": [
-      "blockchain",
-      "web3",
-      "security"
+      "blockchain"
     ],
     "desc_hits": [
       "solidity",
       "smart contract",
-      "smart-contract",
+      "web3",
+      "defi",
+      "ethereum",
+      "polygon",
       "crypto",
+      "token"
+    ],
+    "gulf_onsite": false,
+    "salary_ok": true,
+    "salary_str": "$85,000-$125,000",
+    "emails": [
+      "info@amoharecruitment.com"
+    ],
+    "phones": [
+      "+13072180651"
+    ],
+    "emails_source": "amoharecruitment.com",
+    "about": "IT and non IT staffing for growing teams across the United States."
+  },
+  {
+    "source": "linkedin",
+    "title": "Senior Smart Contract Engineer",
+    "company": "Jobgether",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-smart-contract-engineer-at-jobgether-4500981622",
+    "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Senior Smart Contract Engineer based in the United States. Join a highly experienced engineering team building and maintaining critical decentralized finance infrastructure across multiple EVM-compatible blockchain networks. In this senior role, you will contribute to the evolution of an immutable, permissionless settlement layer that powers onchain trading activity. You will design and develop sophisticated smart contract systems, integrate new trading venues, and support deployments across additional blockchain networks. Working closely with principal engineers, you will tackle complex challenges involving numerical algorithms, advanced data structures, gas optimization, and protocol security. You will play a key role in code reviews, audits, and the preparation of smart contracts for future Ethereum upgrades. This is an opportunity to shape foundational Web3 infrastructure within a remote-first environment that values technical excellence, security, and continuous learning. Accountabilities Co-design and develop new smart contract systems in collaboration with principal engineers, contributing from early architectural decisions and data structure design through implementation, auditing, and mainnet launch. Maintain, improve, and extend the existing settlement protocol, ensuring its reliability, security, and performance across supported blockchain networks. Integrate new trading venues into the settlement infrastructure while maintaining strict standards for security, gas efficiency, and contract bytecode size. Lead and participate in comprehensive code reviews across smart contract systems, identifying vulnerabilities, architectural weaknesses, and opportunities for improvement. Support deployments and integrations across new EVM-compatible chains while ensuring consistent protocol behavior and security. Prepare smart contract infrastructure for upcoming Ethereum network upgrades and explore post-quantum readiness. Develop and improve AI-powered tools that support smart contract development, testing, analysis, and verification. Collaborate with external security auditors throughout audit processes, addressing technical questions and supporting remediation efforts. Respond to technical questions from customers and the developer community when required. Apply rigorous security practices, including threat modeling and testing against realistic blockchain state, to ensure contracts operate safely in production. Make and defend architectural decisions involving contract boundaries, state management, trust assumptions, and protocol design. Requirements Expert-level Solidity development skills, supported by experience independently designing, deploying, and securely maintaining complex smart contract systems on mainnet. Demonstrated experience building sophisticated protocol infrastructure from first principles, such as decentralized exchanges, lending or derivatives protocols, trading routers, settlement systems, or launchpads. Basic ERC-20 deployments or simple Uniswap v3 forks alone are not sufficient. Deep expertise in gas optimization and EVM bytecode optimization, with the ability to balance performance improvements against security, readability, maintainability, and functionality. Master's degree or higher in computer science, or equivalent professional experience demonstrating strong knowledge of data structures and numerical methods. Solid understanding of fixed-point arithmetic, rounding behavior, numerical precision, and precision-loss considerations in smart contract development. Strong architectural judgment, including the ability to determine contract boundaries, define state ownership, establish trust assumptions, and explain technical design decisions. Security-first engineering mindset, with practical experience developing threat models and validating smart contracts against realistic onchain conditions rather than relying exclusively on unit tests. Ability to work collaboratively with senior engineers, contribute to technical discussions, review complex code, and communicate architectural decisions clearly. Preferred qualifications: Experience with formal verification, particularly Lean 4, Certora, Halmos, or comparable tools. Experience leading formal verification audits or verification initiatives. Background in program analysis or static analysis. Strong knowledge of Yul and EVM assembly. Open-source contributions to gas-optimized smart contract libraries. Benefits Annual base salary: $175,000–$280,000, depending on relevant skills, experience, location, business needs, and compensation preferences. Additional equity and ZRX token compensation. Comprehensive medical, dental, vision, life, and disability insurance for U.S.-based employees, with 100% of the base plan premium covered for employees and dependents. 401(k) retirement plan for U.S.-based employees. Flexible Spending Account (FSA) for U.S.-based employees. Monthly mobile phone expense reimbursement. Monthly wellness and pre-tax transportation benefits. Mental health coverage, including professional therapy sessions. Remote-first working environment with a stipend for home-office equipment and setup. Lunch reimbursement for employees worldwide. 12 weeks of paid parental leave. Flexible vacation policy. Access to a conveniently located office in San Francisco's Financial District for employees in the area. How Jobgether Works We use an AI-powered matching process to ensure your application is reviewed quickly, objectively, and fairly against the role's core requirements. Our system identifies the top-fitting candidates, and this shortlist is then shared directly with the hiring company. The final decision and next steps (interviews, assessments) are managed by their internal team. We appreciate your interest and wish you the best! Why Apply Through Jobgether? Data Privacy Notice: By ",
+    "published": "2026-12-14",
+    "remote": true,
+    "currency": null,
+    "salary_min": 175000,
+    "salary_max": 280000,
+    "score": 16,
+    "title_hits": [
+      "smart contract"
+    ],
+    "desc_hits": [
+      "solidity",
+      "blockchain",
+      "web3",
+      "defi",
+      "ethereum",
       "token",
       "audit",
-      "hardhat",
-      "foundry"
+      "security"
     ],
-    "gulf_onsite": true,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [],
-    "phones": []
+    "gulf_onsite": false,
+    "salary_ok": true,
+    "salary_str": "$175,000-$280,000",
+    "emails": [
+      "home-women-1@3x.webp",
+      "men-ipad@3x.webp",
+      "men-laptop-1@3x.webp",
+      "review-document@3x.webp",
+      "support@jobgether.com"
+    ],
+    "phones": [],
+    "emails_source": "jobgether.com",
+    "about": "We turn years of experience into a visible competitive advantage."
   },
   {
     "source": "weworkremotely",
@@ -131,34 +175,6 @@
     "phones": [],
     "emails_source": "ritual.com",
     "about": "Offers cannot be combined with other discounts, cannot be applied to prior purchases, and may only be redeemed once per eligible new customer."
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Gemini: Senior Manager, Platform Security",
-    "company": "Gemini",
-    "location": "Remote",
-    "url": "https://weworkremotely.com/remote-jobs/gemini-senior-manager-platform-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "description": "Headquarters: New York, New York; Miami, Florida; Remote (USA) About the Company Gemini is a global crypto and Web3 platform founded by Cameron and Tyler Winklevoss in 2014, offering a wide range of simple, reliable, and secure crypto products and services to individuals and institutions in over 70 countries. Our mission is to unlock the next era of financial, creative, and personal freedom by providing trusted access to the decentralized future. We envision a world where crypto reshapes the global financial system, internet, and money to create greater choice, independence, and opportunity for all — bridging traditional finance with the emerging cryptoeconomy in a way that is more open, fair, and secure. As a publicly traded company, Gemini is poised to accelerate this vision with greater scale, reach, and impact. The Department: Platform Security In the emerging industry of digital assets, there is nothing more important than trust. The Gemini security team forms the backbone of trust. In fact, Gemini’s very first hires were security specialists and we continue to tackle unique challenges in the crypto space. Our team ensures that our customers, clients, and employees are safe, secure, and supported. The Role: Senior Manager, Platform Security Gemini takes a cloud-first approach to our services, platforms, and vendors, allowing the organization to continue scaling with hypergrowth hiring, innovative product development, and demanding customer needs. To achieve that scale securely, Gemini has a dedicated Platform Security team whose mission is to enable the business to achieve secure-by-design architectures, implement best-in-class security technologies, and help our engineering partners to achieve security success easily & confidently. To further that mission, we’re looking for a new leader to join the existing team to take our vision, strategy, internal partnerships, business alignment, & technical expertise to the next stage of maturity. At Gemini, our best leaders lead from the trenches — we need this Senior Manager to remain hands-on, spending a meaningful portion of their time in the code, IaC, and architecture diagrams alongside their team — writing Terraform, reviewing PRs, and prototyping solutions, not just unblocking others when they're stuck. Responsibilities: Provide strategic and technical leadership of Gemini's Platform Security team, personally architecting and implementing security solutions alongside engineers — including writing and reviewing Terraform, CI/CD pipelines, and security tooling code Align team-wide strategy with the needs of the business, internal partners, & peer Security leadership Enable the ongoing success & growth of the team through creation of hiring plans and hands-on technical mentorship — pairing with engineers, reviewing designs and PRs, and staying current on the team's actual codebase Establish a Platform Security roadmap for initiatives that will provide ever-increasing maturity of capabilities for stakeholders, while also reducing toil through automation Serve as a senior technical escalation point for the team's hardest architecture and engineering problems, contributing working code/IaC when the situation calls for it Foster trust-centric relationships with key partner teams, ensuring that their voices are heard and needs are being met, while achieving excellent security outcomes together Lead the development of security policies, procedures, standards, & guidelines that will guide functional security outcomes with all GRC and Audits needs being met Determine program KPIs that will meaningfully highlight where we’re succeeding, or falling short of, the mission we aim to accomplish for the business Provide guidance through lived-experience and industry awareness on the different approaches to architecture, security engineering, and business-achievement goals Define a customer-first process, choosing to provide self-service solutions that minimize friction, create agility, and provide value-oriented ways to solve problems Manage relevant third-party vendor relationships, leading the determination of when & why to “build” vs. “buy” in response to gaps in capabilities the business may have Qualifications: 5+ years of leadership experience for cloud-native engineering and/or security teams, with a strong preference for Amazon Web Services (AWS)-based organizations 10+ years of direct, technical experience in relevant roles (e.g., Platform Engineering, Security), with continued hands-on coding/IaC work within the last 2-3 years — not solely past practitioner experience Strong experience in AWS, EKS (Kubernetes), IAM, Terraform, GitHub Enterprise Cloud Experience leveraging industry security frameworks & standards that act as the basis of maturing the overall security program and enable successful business outcomes Comfortable with hiring & scaling a team Prior success in leading a team through organizational change management, with a strong preference for start-up experience in a technology-centric business Able to easily communicate with technical stakeholders at their level, hearing their feedback and translating those needs or concerns into program-level outcomes Pragmatic about security requirements, ignoring “best practices” that don’t make sense to the needs of the business by leveraging your team’s expertise for decision making Strong written and verbal communication skills with an attention to detail It Pays to Work Here The compensation & benefits package for this role includes: Competitive starting pay A discretionary annual bonus Long-term incentive in the form of a new hire equity grant Comprehensive health plans 401K with company matching Paid Parental Leave Flexible time off Salary Range : The base salary range for this role is between $195,000 - $300,000 in the State of New York. This range is not inclusive of our discretionary bonus or equity package. When determining a candidate’s compensation, we consider a number of factors including skillset, experience, job scope, and current market data. In the United States, we offer a hybrid work approach at our hub offices, balancing the benefits of in-person collaboration with the flexibility of remote work. Expectations may vary by location and role, so candidates are encouraged to connect with their recruiter to learn more about the specific policy for the role. Employees who do not live near one of our hubs are part of our remote workforce. All employees, however, are required to onboard in-person at one of our office locations. At Gemini, we strive to build diverse teams that reflect the people we want to empower through our products, and we are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity, or Veteran status. Equal Opportunity is the Law, and Gemini is proud to be an equal opportunity workplace. If you have a specific need that requires accommodation, please let a member of the People Team know. #LI-AA1 To apply: https://weworkremotely.com/remote-jobs/gemini-senior-manager-platform-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "published": "Thu, 19 Nov 2026",
-    "remote": true,
-    "currency": null,
-    "salary_min": 195000,
-    "salary_max": 300000,
-    "score": 11,
-    "title_hits": [
-      "security"
-    ],
-    "desc_hits": [
-      "web3",
-      "defi",
-      "crypto",
-      "audit"
-    ],
-    "gulf_onsite": false,
-    "salary_ok": true,
-    "salary_str": "$195,000-$300,000",
-    "emails": [],
-    "phones": []
   },
   {
     "source": "jobicy",
@@ -520,35 +536,6 @@
   },
   {
     "source": "weworkremotely",
-    "title": "Ritual: Validator Engineer",
-    "company": "Ritual",
-    "location": "Remote",
-    "url": "https://weworkremotely.com/remote-jobs/ritual-validator-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "description": "Headquarters: Remote About Ritual Ritual is building a sovereign, execution layer for AI, with our private testnet already live and running. The Ritual chain is the first blockchain custom-built to support AI-native operations, designed from the ground up to enable a new class of applications at the intersection of crypto and AI. Our first product, Infernet, is pioneering new ground as the first solution to enable developers to access AI models both on-chain via smart contracts and off-chain, demonstrating our commitment to bridging these transformative technologies. About the role As a Validator Engineer, you will own the uptime, performance, and reliability of Ritual’s validators. You’ll be responsible for managing upgrades, snapshots, and sync performance, while also serving as the primary technical point of contact for validator operators — owning deployment tooling, documentation, and support to ensure seamless participation across testnet and mainnet. Build and automate bare-metal & cloud deployments for our validators using our existing full-fledged simulation framework Orchestrate client upgrades, parameter changes, and hard-forks with zero downtime across staging and mainnet Profile and patch critical paths for optimal performance of the execution and consensus clients Produce run-books, maintain clear documentation, and actively support validator operators via Discord to keep staking participation healthy About you 4+ years operating high-availability distributed systems, including direct experience running PoS validators on EVM-based chains Proficient in Go and Rust, with the ability to read, debug, and extend both Execution Layer (EL) and Consensus Layer (CL) client code Strong grasp of protocol-level concepts such as fork-choice, evidence handling, slashing conditions, and state sync Expertise in Kubernetes/Helm, Terraform, and CI/CD workflows — automating everything from container builds to canary deployments Advanced Linux user with deep networking knowledge and a strong focus on system hardening and security Passionate about observability — logs, metrics, and traces are at the core of every operational decision Nice to have Direct experience supporting external validator operators — including writing documentation, maintaining snapshots, and answering integration questions during testnet or mainnet launches Upstream contributions to both execution and consensus clients Experience orchestrating GPU workloads or other compute-intensive pipelines Familiarity with deploying, maintaining, and tuning open-source AI models Experience interfacing with infrastructure partners, custodians, and auditors in high-uptime environment Why join us Join a passionate group of engineers, researchers, and operators on a mission to build the next generation of AI infrastructure Highly competitive compensation package, including annual discretionary bonus & optimized tax structure compared to the vast majority of web3 startups Top 1% of benefits across the web3 startup space 100% of premiums covered on highest quality healthcare Aggressive company 401k match Fully remote and/or hybrid, up to you! Participate in virtual and in-person events Much much more! To apply: https://weworkremotely.com/remote-jobs/ritual-validator-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "published": "Wed, 25 Nov 2026",
-    "remote": true,
-    "currency": null,
-    "salary_min": null,
-    "salary_max": null,
-    "score": 9,
-    "title_hits": [],
-    "desc_hits": [
-      "smart contract",
-      "blockchain",
-      "web3",
-      "crypto",
-      "audit",
-      "security",
-      "evm"
-    ],
-    "gulf_onsite": false,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [],
-    "phones": []
-  },
-  {
-    "source": "weworkremotely",
     "title": "Ritual: Ecosystem Engineer",
     "company": "Ritual",
     "location": "Remote",
@@ -568,6 +555,35 @@
       "web3",
       "crypto",
       "foundry",
+      "evm"
+    ],
+    "gulf_onsite": false,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [],
+    "phones": []
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Ritual: Validator Engineer",
+    "company": "Ritual",
+    "location": "Remote",
+    "url": "https://weworkremotely.com/remote-jobs/ritual-validator-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters: Remote About Ritual Ritual is building a sovereign, execution layer for AI, with our private testnet already live and running. The Ritual chain is the first blockchain custom-built to support AI-native operations, designed from the ground up to enable a new class of applications at the intersection of crypto and AI. Our first product, Infernet, is pioneering new ground as the first solution to enable developers to access AI models both on-chain via smart contracts and off-chain, demonstrating our commitment to bridging these transformative technologies. About the role As a Validator Engineer, you will own the uptime, performance, and reliability of Ritual’s validators. You’ll be responsible for managing upgrades, snapshots, and sync performance, while also serving as the primary technical point of contact for validator operators — owning deployment tooling, documentation, and support to ensure seamless participation across testnet and mainnet. Build and automate bare-metal & cloud deployments for our validators using our existing full-fledged simulation framework Orchestrate client upgrades, parameter changes, and hard-forks with zero downtime across staging and mainnet Profile and patch critical paths for optimal performance of the execution and consensus clients Produce run-books, maintain clear documentation, and actively support validator operators via Discord to keep staking participation healthy About you 4+ years operating high-availability distributed systems, including direct experience running PoS validators on EVM-based chains Proficient in Go and Rust, with the ability to read, debug, and extend both Execution Layer (EL) and Consensus Layer (CL) client code Strong grasp of protocol-level concepts such as fork-choice, evidence handling, slashing conditions, and state sync Expertise in Kubernetes/Helm, Terraform, and CI/CD workflows — automating everything from container builds to canary deployments Advanced Linux user with deep networking knowledge and a strong focus on system hardening and security Passionate about observability — logs, metrics, and traces are at the core of every operational decision Nice to have Direct experience supporting external validator operators — including writing documentation, maintaining snapshots, and answering integration questions during testnet or mainnet launches Upstream contributions to both execution and consensus clients Experience orchestrating GPU workloads or other compute-intensive pipelines Familiarity with deploying, maintaining, and tuning open-source AI models Experience interfacing with infrastructure partners, custodians, and auditors in high-uptime environment Why join us Join a passionate group of engineers, researchers, and operators on a mission to build the next generation of AI infrastructure Highly competitive compensation package, including annual discretionary bonus & optimized tax structure compared to the vast majority of web3 startups Top 1% of benefits across the web3 startup space 100% of premiums covered on highest quality healthcare Aggressive company 401k match Fully remote and/or hybrid, up to you! Participate in virtual and in-person events Much much more! To apply: https://weworkremotely.com/remote-jobs/ritual-validator-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "published": "Wed, 25 Nov 2026",
+    "remote": true,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 9,
+    "title_hits": [],
+    "desc_hits": [
+      "smart contract",
+      "blockchain",
+      "web3",
+      "crypto",
+      "audit",
+      "security",
       "evm"
     ],
     "gulf_onsite": false,
@@ -634,6 +650,31 @@
     "phones": []
   },
   {
+    "source": "linkedin",
+    "title": "Senior Officer – Digital Asset, Blockchain & Application Web3 Security Assurance",
+    "company": "TAT IT Technolgies",
+    "location": "Dubai, Dubai, United Arab Emirates",
+    "url": "https://ae.linkedin.com/jobs/view/senior-officer-%E2%80%93-digital-asset-blockchain-application-web3-security-assurance-at-tat-it-technolgies-4502330696",
+    "description": "",
+    "published": "2026-12-17",
+    "remote": false,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 9,
+    "title_hits": [
+      "blockchain",
+      "web3",
+      "security"
+    ],
+    "desc_hits": [],
+    "gulf_onsite": true,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [],
+    "phones": []
+  },
+  {
     "source": "jobicy",
     "title": "Senior Data Scientist, Full Stack (Brazil)",
     "company": "TRM Labs",
@@ -659,31 +700,6 @@
     "emails": [
       "privacy@trmlabs.com"
     ],
-    "phones": []
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Twilio: Principal Engineer, Cloud Security",
-    "company": "Twilio",
-    "location": "Remote",
-    "url": "https://weworkremotely.com/remote-jobs/twilio-principal-engineer-cloud-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "description": "Headquarters: Remote - US Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. . Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions! Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings. . See yourself at Twilio Join the team as Twilio’s next Principal Engineer, Cloud Security About the job This position is needed to lead the strategic design, implementation, and governance of Twilio's global cloud security architecture and infrastructure. As a Principal Cloud Security Engineer, you will shape Twilio's cloud security strategy, driving secure-by-default architecture across multi-cloud environments. You will tackle complex infrastructure challenges, championing robust protection mechanisms at scale. By partnering with engineering teams globally, you will foster a culture of proactive security, ensuring our platforms remain highly secure and resilient. Responsibilities In this role, you’ll: Architect and implement secure-by-default cloud infrastructure blueprints across AWS, GCP and Azure and multi-cloud environments. Lead threat modeling and vulnerability assessments on complex cloud architectures to mitigate systemic risks. Drive the automation of cloud security controls and compliance checks. Partner with engineering leaders to Own the Outcome of security remediation and incident response initiatives. Mentor senior engineers, fostering a collaborative security culture that prioritizes We > Me. Qualifications Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people who will bring something new to the table! Required: 12+ years of experience in cybersecurity, with a dedicated focus on cloud security engineering. Deep expertise in AWS security services, IAM policy design, and cloud infrastructure security. Strong experience with Infrastructure as Code (IaC) security tools (e.g., Terraform, CloudFormation). Strong Experience with container security and orchestration platforms like Kubernetes and Docker. Proven track record of designing and implementing secure-by-default cloud architectures at enterprise scale. Demonstrated ability to lead complex threat modeling and risk assessment exercises for cloud systems. Strong understanding of AI Security, including securing models, agents, and agentic harnesses within cloud environments. Exceptional communication skills to articulate technical security risks to both technical and non-technical stakeholders. Bachelor's degree in Computer Science, Engineering, or equivalent practical experience. Desired: Advanced cloud security certifications (e.g., AWS Certified Security Specialty, CCSP, or CCSK). Experience utilizing AI agents to automate cloud security operations, workflows, and use cases. Background in automated compliance monitoring and cloud security posture management (CSPM) tools. Active participant in the broader cloud security community or open-source security projects. Location This role will be remote, but is not eligible to be hired in CA, CT, NJ, NY, PA, WA, Washington D.C. area. Travel We prioritize connection and opportunities to build relationships with our customers and each other. For this role, you may be required to travel occasionally to participate in project or team in-person meetings. What We Offer Working at Twilio offers many benefits, including competitive pay, generous time off, ample parental and wellness leave, healthcare, a retirement savings program, and much more. Offerings vary by location. Compensation *Please note the salary range information provided applies only to candidates residing in California, Colorado, Hawaii, Illinois, Maryland, Massachusetts, Minnesota, New Jersey, New York, Vermont, Washington D.C., and Washington State due to local requirements. Compensation for candidates in other locations will be discussed during the hiring process. Please note that hiring for this role is not restricted to the locations listed above. The estimated pay ranges for this role are as follows: Based in Colorado, Hawaii, Illinois, Maryland (outside of the DC area), Massachusetts, Minnesota, or Vermont: $192,560 - $240,700. Based in New York (outside of the New York City area), New Jersey (outside of the New York City area), Washington State (outside of the Seattle area), Washington D.C., Washington D.C. area, Maryland, or California (outside of the San Francisco Bay area): $203,920 - $254,900. Based in California (within the San Francisco Bay area), New York (within the New York City area), New Jersey (within the New York City area), or Washington State (within the Seattle area): $226,560 - $283,200. This role may be eligible to participate in Twilio’s equity plan and corporate bonus plan. All roles are generally eligible for the following benefits: health care insurance, 401(k) retirement account, paid sick time, paid personal time off, paid parental leave. The successful candidate’s starting salary will be determined based on permissible, non-discriminatory factors such as skills, experience, and geographic location. Applications for this role are intended to be accepted until Dec. 21st., but may change based on business needs. . Twilio thinks big. Do you? We like to solve problems, take initiative, pitch in when needed, and are always up for trying new things. That's why we seek out colleagues who embody our values — something we call Twilio Magic . Additionally, we empower employees to build positive change in their communities by supporting their volunteering and donation efforts. So, if you're ready to unleash your full potential, do your best work, and be the best version of yourself, apply now! If this role isn't what you're looking for, please consider other open positions. . Stay alert to recruitment fraud We care about your safety. Scammers sometimes impersonate Twilio recruiters through fake job postings, emails, websites, or messages. Please ensure you are engaging with an official @ twilio.com email address. We will never ask for payment, gift cards, cryptocurrency, or banking information during the recruiting process. We do not make job offers without a formal interview process or conduct interviews exclusively through text-based messaging apps. . Twilio is proud to be an equal opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, reproductive health decisions, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, genetic information, political views or activity, or other applicable legally protected characteristics. We also consider qualified applicants with criminal histories, consistent with applicable federal, state and local law. Qualified applicants with arrest or conviction records will be considered for employment in accordance with the Los Angeles County Fair Chance Ordinance for Employers and the California Fair Chance Act. Additionally, Twilio participates in the E-Verify program in certain locations, as required by law. To apply: https://weworkremotely.com/remote-jobs/twilio-principal-engineer-cloud-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "published": "Sat, 05 Dec 2026",
-    "remote": true,
-    "currency": null,
-    "salary_min": 192560,
-    "salary_max": 283200,
-    "score": 8,
-    "title_hits": [
-      "security"
-    ],
-    "desc_hits": [
-      "crypto"
-    ],
-    "gulf_onsite": false,
-    "salary_ok": true,
-    "salary_str": "$192,560-$283,200",
-    "emails": [],
     "phones": []
   }
 ]

@@ -87,6 +87,34 @@
     "phones": []
   },
   {
+    "source": "jobicy",
+    "title": "Underwriter II",
+    "company": "CompScience",
+    "location": "USA",
+    "url": "https://jobicy.com/jobs/170034-underwriter-ii",
+    "description": "About CompScience At CompScience, we're not just building software, we're saving lives. We're a high-growth startup on a mission to prevent 1 million workplace injuries through bold technological innovations, ensuring that everyone can go home safe at the end of the day. Founded in 2019 and backed by investors from SpaceX, Tesla, and Anduril, we've assembled a powerhouse team that bridges two worlds: Cutting-Edge Technology: Our product, design, and engineering teams are composed of distinguished computer vision engineers, software architects, data scientists and product and design leaders from Amazon R&D, Meta, and the self-driving car industry. They bring unparalleled expertise in AI, machine learning, and design to the realm of workplace safety. Insurance Acumen: Our insurance team is made up of seasoned professionals who understand the nuances of workers' compensation policies. They work hand-in-hand with our tech experts to translate advanced analytics into tangible insurance products that truly serve our clients' needs. Our groundbreaking perception-based risk assessment program, the first of its kind, provides the most comprehensive data stream available for risk analysis and monitoring and has proven to significantly reduce accidents in some of the world's most hazardous occupations. About the Role As an Underwriter II at CompScience, you'll own a book of complex workers' compensation risks across the Eastern Region, operating with broad underwriting authority. You'll pair your underwriting judgment with our AI-powered, perception-based risk data to select, price and bind accounts for employers who are serious about keeping their people safe. You'll report to our SVP of UW and work closely with Business Development and our broker partners. Success looks like a profitable, growing book: a healthy loss ratio, rising GWP and audit-ready files every time. Responsibilities Own complex workers' compensation accounts end to end, from submission review to bind, with full accountability for risk quality, pricing accuracy and timely execution Evaluate and price new business and renewals using CompScience's AI-powered risk data alongside your own coverage and loss analysis Actively manage loss ratio and GWP performance for your Eastern Region book Leverage broker relationships across the Eastern region to position, negotiate and close accounts Keep every file audit-ready and compliant, and raise the bar on documentation and underwriting quality across the team Partner with Business Development and other teams, clearly communicating underwriting risks and proposed solutions Serve as a technical resource for teammates, share market insights that shape team strategy, and help interview future hires Required Experience 5+ years in underwriting with established broker relationships Hands-on workers' compensation underwriting experience on complex risks Solid command of risk selection and coverage interpretation Strong pricing, coverage and loss analysis skills A track record of actively managing loss ratio and GWP performance on your own book Clear communicator who can explain underwriting decisions to brokers and cross-functional partners Nice-to-have Established broker network in the Eastern Region CPCU or similar designation MGA or startup experience Comfort using AI and data-driven underwriting tools Working at CompScience Compensation: CompScience is committed to fair and equitable compensation practices. The base salary range for this role is $120,000 – $146,000. Compensation is determined within the range based on your qualifications and experience. Our total compensation package also includes equity and comprehensive benefits. Benefits at CompScience: Fast-paced startup environment where your ideas can quickly become reality Opportunity to wear multiple hats and grow beyond your job description Remote-first culture with home office support Comprehensive health benefits (Medical, Dental, Vision, HSA) 401(k) plan and life insurance Flexible time off and 12 weeks parental leave Professional development reimbursement Our Ideal Teammate: Thrives in a fast-paced startup and is comfortable navigating ambiguity Excited to wear multiple hats and grow rapidly Committed to our mission of saving lives through technology About CompScience At CompScience, we're not just building software, we're saving lives. We're a high-growth startup on a mission to prevent 1 million workplace injuries through bold technological innovations, ensuring that everyone can go home safe at the end of the day. Founded in 2019 and backed by investors from SpaceX, Tesla, and Anduril, we've…",
+    "published": "2026-12-19",
+    "remote": true,
+    "currency": "USD",
+    "salary_min": 120000,
+    "salary_max": 146000,
+    "score": 6,
+    "title_hits": [],
+    "desc_hits": [
+      "risk assessment",
+      "workplace safety"
+    ],
+    "gulf_onsite": false,
+    "salary_ok": true,
+    "salary_str": "$120,000-$146,000",
+    "emails": [
+      "submissions@compscience.com"
+    ],
+    "phones": [],
+    "emails_source": "compscience.com",
+    "about": "For brokers and account managers ### Easier than the market you're using now * 01#### A premier program partnership National reach, fast answers, real capacity."
+  },
+  {
     "source": "linkedin",
     "title": "HSE Engineer",
     "company": "Parsons Corporation",
@@ -172,6 +200,130 @@
   },
   {
     "source": "linkedin",
+    "title": "HSE Engineer",
+    "company": "ELSEWEDY ELECTRIC",
+    "location": "Al Ula, Al Madinah, Saudi Arabia",
+    "url": "https://sa.linkedin.com/jobs/view/hse-engineer-at-elsewedy-electric-4501971114",
+    "description": "",
+    "published": "2026-12-14",
+    "remote": false,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 6,
+    "title_hits": [
+      "hse",
+      "hse engineer"
+    ],
+    "desc_hits": [],
+    "gulf_onsite": true,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [
+      "accessibility@saveonenergy.com"
+    ],
+    "phones": [],
+    "emails_source": "electric.com",
+    "about": "Some examples of Red Ventures' brands are Allconnect, Bankrate, CNET, MyMove, Online MBA, and The Points Guy."
+  },
+  {
+    "source": "linkedin",
+    "title": "Sr. HSE Engineer - alfanar Electric",
+    "company": "alfanar",
+    "location": "Riyadh, Riyadh, Saudi Arabia",
+    "url": "https://sa.linkedin.com/jobs/view/sr-hse-engineer-alfanar-electric-at-alfanar-4495910902",
+    "description": "",
+    "published": "2026-11-30",
+    "remote": false,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 6,
+    "title_hits": [
+      "hse",
+      "hse engineer"
+    ],
+    "desc_hits": [],
+    "gulf_onsite": true,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [],
+    "phones": []
+  },
+  {
+    "source": "linkedin",
+    "title": "Health and Safety Engineer",
+    "company": "WSP in the Middle East",
+    "location": "Riyadh, Riyadh, Saudi Arabia",
+    "url": "https://sa.linkedin.com/jobs/view/health-and-safety-engineer-at-wsp-in-the-middle-east-4453457692",
+    "description": "",
+    "published": "2026-12-05",
+    "remote": false,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 6,
+    "title_hits": [
+      "safety engineer",
+      "health and safety"
+    ],
+    "desc_hits": [],
+    "gulf_onsite": true,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [],
+    "phones": []
+  },
+  {
+    "source": "linkedin",
+    "title": "EHS Engineer",
+    "company": "Larsen & Toubro",
+    "location": "Riyadh, Riyadh, Saudi Arabia",
+    "url": "https://sa.linkedin.com/jobs/view/ehs-engineer-at-larsen-toubro-4476354669",
+    "description": "",
+    "published": "2026-12-10",
+    "remote": false,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 6,
+    "title_hits": [
+      "ehs",
+      "ehs engineer"
+    ],
+    "desc_hits": [],
+    "gulf_onsite": true,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [],
+    "phones": []
+  },
+  {
+    "source": "linkedin",
+    "title": "HSE Engineer",
+    "company": "WSP in the Middle East",
+    "location": "Jeddah, Makkah, Saudi Arabia",
+    "url": "https://sa.linkedin.com/jobs/view/hse-engineer-at-wsp-in-the-middle-east-4463967396",
+    "description": "",
+    "published": "2026-12-07",
+    "remote": false,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 6,
+    "title_hits": [
+      "hse",
+      "hse engineer"
+    ],
+    "desc_hits": [],
+    "gulf_onsite": true,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [],
+    "phones": []
+  },
+  {
+    "source": "linkedin",
     "title": "Vice President - HSE, North America - remote opportunity",
     "company": "Hitachi Energy",
     "location": "Orlando, FL",
@@ -190,12 +342,8 @@
     "gulf_onsite": false,
     "salary_ok": false,
     "salary_str": "",
-    "emails": [
-      "TradeComplianceInquiry@hitachienergy.com"
-    ],
-    "phones": [],
-    "emails_source": "hitachienergy.com",
-    "about": "Know more](https://www.hitachienergy.com/careers/about-us/recruitment-process) [![Image 17](https://dynamicassets.hitachienergy.com/adobe/assets/urn:aaid:aem:97957d9e-44e8-4a60-a266-03623c7b6474/as/fraud-awareness.jpg?wi"
+    "emails": [],
+    "phones": []
   },
   {
     "source": "linkedin",
@@ -219,12 +367,8 @@
     "gulf_onsite": true,
     "salary_ok": false,
     "salary_str": "",
-    "emails": [
-      "btrust@petrochem.com"
-    ],
-    "phones": [],
-    "emails_source": "petrochem.com",
-    "about": "Our areas of operation include Louisiana, Arkansas, Mississippi, Texas & Kansas."
+    "emails": [],
+    "phones": []
   },
   {
     "source": "linkedin",
@@ -441,144 +585,6 @@
     "url": "https://ae.linkedin.com/jobs/view/manager-hse-at-penspen-4411574523",
     "description": "",
     "published": "2026-12-14",
-    "remote": false,
-    "currency": null,
-    "salary_min": null,
-    "salary_max": null,
-    "score": 3,
-    "title_hits": [
-      "hse"
-    ],
-    "desc_hits": [],
-    "gulf_onsite": true,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [],
-    "phones": []
-  },
-  {
-    "source": "linkedin",
-    "title": "PMC HSE Manager",
-    "company": "Wood",
-    "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
-    "url": "https://ae.linkedin.com/jobs/view/pmc-hse-manager-at-wood-4501942868",
-    "description": "",
-    "published": "2026-12-14",
-    "remote": false,
-    "currency": null,
-    "salary_min": null,
-    "salary_max": null,
-    "score": 3,
-    "title_hits": [
-      "hse"
-    ],
-    "desc_hits": [],
-    "gulf_onsite": true,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [],
-    "phones": []
-  },
-  {
-    "source": "linkedin",
-    "title": "PMC Lead HSE",
-    "company": "Wood",
-    "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
-    "url": "https://ae.linkedin.com/jobs/view/pmc-lead-hse-at-wood-4500005985",
-    "description": "",
-    "published": "2026-12-08",
-    "remote": false,
-    "currency": null,
-    "salary_min": null,
-    "salary_max": null,
-    "score": 3,
-    "title_hits": [
-      "hse"
-    ],
-    "desc_hits": [],
-    "gulf_onsite": true,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [],
-    "phones": []
-  },
-  {
-    "source": "linkedin",
-    "title": "HSE Officer (Fresh Graduate) - Saudi National",
-    "company": "Vanderlande",
-    "location": "Riyadh, Riyadh, Saudi Arabia",
-    "url": "https://sa.linkedin.com/jobs/view/hse-officer-fresh-graduate-saudi-national-at-vanderlande-4492163170",
-    "description": "",
-    "published": "2026-12-10",
-    "remote": false,
-    "currency": null,
-    "salary_min": null,
-    "salary_max": null,
-    "score": 3,
-    "title_hits": [
-      "hse"
-    ],
-    "desc_hits": [],
-    "gulf_onsite": true,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [],
-    "phones": []
-  },
-  {
-    "source": "linkedin",
-    "title": "Sr. HSE Officer",
-    "company": "Aljomaih Energy and Water Company",
-    "location": "Medina, Al Madinah, Saudi Arabia",
-    "url": "https://sa.linkedin.com/jobs/view/sr-hse-officer-at-aljomaih-energy-and-water-company-4503438916",
-    "description": "",
-    "published": "2026-12-17",
-    "remote": false,
-    "currency": null,
-    "salary_min": null,
-    "salary_max": null,
-    "score": 3,
-    "title_hits": [
-      "hse"
-    ],
-    "desc_hits": [],
-    "gulf_onsite": true,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [],
-    "phones": []
-  },
-  {
-    "source": "linkedin",
-    "title": "HSEW Officer- Bridges project",
-    "company": "AtkinsRéalis",
-    "location": "Riyadh Region",
-    "url": "https://sa.linkedin.com/jobs/view/hsew-officer-bridges-project-at-atkinsr%C3%A9alis-4502685864",
-    "description": "",
-    "published": "2026-12-15",
-    "remote": false,
-    "currency": null,
-    "salary_min": null,
-    "salary_max": null,
-    "score": 3,
-    "title_hits": [
-      "hse"
-    ],
-    "desc_hits": [],
-    "gulf_onsite": true,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [],
-    "phones": []
-  },
-  {
-    "source": "linkedin",
-    "title": "Senior HSE Manager",
-    "company": "Parsons Corporation",
-    "location": "Riyadh, Riyadh, Saudi Arabia",
-    "url": "https://sa.linkedin.com/jobs/view/senior-hse-manager-at-parsons-corporation-4503090325",
-    "description": "",
-    "published": "2026-12-16",
     "remote": false,
     "currency": null,
     "salary_min": null,
