@@ -23201,6 +23201,78 @@
       "company": "Datadog",
       "source": "jobicy",
       "first_seen": "2026-12-18"
+    },
+    "https://jobicy.com/jobs/163118-senior-manager-application-security": {
+      "title": "Senior Manager, Application Security",
+      "company": "Consensys",
+      "source": "jobicy",
+      "first_seen": "2026-12-19"
+    },
+    "https://jobicy.com/jobs/163107-account-director-private-sector-mea-turkey": {
+      "title": "Account Director, Private Sector (MEA & Turkey)",
+      "company": "TRM Labs",
+      "source": "jobicy",
+      "first_seen": "2026-12-19"
+    },
+    "https://jobicy.com/jobs/163158-vice-president-of-commercialization": {
+      "title": "Vice President of Commercialization",
+      "company": "Kodiak AI, Inc.",
+      "source": "jobicy",
+      "first_seen": "2026-12-19"
+    },
+    "https://jobicy.com/jobs/169941-national-partner-manager-2": {
+      "title": "National Partner Manager",
+      "company": "Nextiva",
+      "source": "jobicy",
+      "first_seen": "2026-12-19"
+    },
+    "https://jobicy.com/jobs/163168-forward-deployed-engineer-ii-remote-us": {
+      "title": "Forward Deployed Engineer II (Remote, US)",
+      "company": "Sayari",
+      "source": "jobicy",
+      "first_seen": "2026-12-19"
+    },
+    "https://jobicy.com/jobs/163092-product-engineer-nino": {
+      "title": "Product Engineer, Nino",
+      "company": "CoinTracker",
+      "source": "jobicy",
+      "first_seen": "2026-12-19"
+    },
+    "https://jobicy.com/jobs/163159-principal-product-marketing-manager-iis": {
+      "title": "Principal Product Marketing Manager - IIS",
+      "company": "Huntress",
+      "source": "jobicy",
+      "first_seen": "2026-12-19"
+    },
+    "https://jobicy.com/jobs/162784-sr-audit-associate-remote-usa-based": {
+      "title": "Sr. Audit Associate (Remote, USA-Based)",
+      "company": "Manay CPA Inc.",
+      "source": "jobicy",
+      "first_seen": "2026-12-19"
+    },
+    "https://weworkremotely.com/remote-jobs/cribl-sr-software-engineer-search?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Cribl: Sr Software Engineer, Search",
+      "company": "Cribl",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-19"
+    },
+    "https://jobicy.com/jobs/169945-senior-product-designer-25": {
+      "title": "Senior Product Designer",
+      "company": "Nextiva",
+      "source": "jobicy",
+      "first_seen": "2026-12-19"
+    },
+    "https://jobicy.com/jobs/163121-backend-developer": {
+      "title": "Backend Developer",
+      "company": "BJAK",
+      "source": "jobicy",
+      "first_seen": "2026-12-19"
+    },
+    "https://jobicy.com/jobs/163189-renewals-manager-latam": {
+      "title": "Renewals Manager - LATAM",
+      "company": "GitLab",
+      "source": "jobicy",
+      "first_seen": "2026-12-19"
     }
   },
   "applied": {
@@ -24855,6 +24927,13 @@
       "to": "info@amoharecruitment.com",
       "title": "Blockchain Developer",
       "company": "Amoha Recruitment Services LLC"
+    },
+    "https://jobicy.com/jobs/163118-senior-manager-application-security::contact_form": {
+      "date": "2026-12-19 09:52",
+      "via": "contact_form",
+      "to": "https://www.consensys.com/contact",
+      "title": "Senior Manager, Application Security",
+      "company": "Consensys"
     }
   },
   "sent": {
@@ -25922,6 +26001,11 @@
       "kind": "email",
       "to": "info@amoharecruitment.com",
       "date": "2026-12-18 02:04"
+    },
+    "https://jobicy.com/jobs/163118-senior-manager-application-security": {
+      "kind": "contact_form",
+      "to": "consensys.com",
+      "date": "2026-12-19 09:52"
     }
   },
   "replies": []
