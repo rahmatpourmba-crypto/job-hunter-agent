@@ -23699,6 +23699,132 @@
       "company": "FirstPrinciples",
       "source": "jobicy",
       "first_seen": "2026-12-20"
+    },
+    "https://jobicy.com/jobs/163564-field-hardware-engineer": {
+      "title": "Field Hardware Engineer",
+      "company": "Geotab",
+      "source": "jobicy",
+      "first_seen": "2026-12-21"
+    },
+    "https://jobicy.com/jobs/163507-senior-product-manager-prediction-markets": {
+      "title": "Senior Product Manager (Prediction Markets)",
+      "company": "Phantom",
+      "source": "jobicy",
+      "first_seen": "2026-12-21"
+    },
+    "https://jobicy.com/jobs/163504-head-of-internal-communications": {
+      "title": "Head of Internal Communications",
+      "company": "Phantom",
+      "source": "jobicy",
+      "first_seen": "2026-12-21"
+    },
+    "https://jobicy.com/jobs/163493-sr-manager-of-it-operations": {
+      "title": "Sr. Manager of IT & Operations",
+      "company": "Osano",
+      "source": "jobicy",
+      "first_seen": "2026-12-21"
+    },
+    "https://jobicy.com/jobs/163495-copywriter": {
+      "title": "Copywriter",
+      "company": "Phantom",
+      "source": "jobicy",
+      "first_seen": "2026-12-21"
+    },
+    "https://jobicy.com/jobs/163477-enterprise-account-executive-42": {
+      "title": "Enterprise Account Executive",
+      "company": "Osano",
+      "source": "jobicy",
+      "first_seen": "2026-12-21"
+    },
+    "https://jobicy.com/jobs/163497-senior-director-b2b-media-strategy": {
+      "title": "Senior Director, B2B Media Strategy",
+      "company": "Wpromote",
+      "source": "jobicy",
+      "first_seen": "2026-12-21"
+    },
+    "https://jobicy.com/jobs/163536-senior-customer-engineer-ai-factory": {
+      "title": "Senior Customer Engineer, AI-Factory",
+      "company": "Armada",
+      "source": "jobicy",
+      "first_seen": "2026-12-21"
+    },
+    "https://jobicy.com/jobs/163484-director-paid-search-2": {
+      "title": "Director, Paid Search",
+      "company": "Wpromote",
+      "source": "jobicy",
+      "first_seen": "2026-12-21"
+    },
+    "https://jobicy.com/jobs/163431-enterprise-solution-engineer-east": {
+      "title": "Enterprise Solution Engineer - East",
+      "company": "Sigma Computing",
+      "source": "jobicy",
+      "first_seen": "2026-12-21"
+    },
+    "https://jobicy.com/jobs/163534-android-engineer-apac-remote": {
+      "title": "Android Engineer (APAC Remote)",
+      "company": "Binance",
+      "source": "jobicy",
+      "first_seen": "2026-12-21"
+    },
+    "https://jobicy.com/jobs/163544-growth-campaign-manager-sea": {
+      "title": "Growth & Campaign Manager - SEA",
+      "company": "Binance",
+      "source": "jobicy",
+      "first_seen": "2026-12-21"
+    },
+    "https://jobicy.com/jobs/163540-binance-accelerator-program-vip-sales-operation": {
+      "title": "Binance Accelerator Program - VIP Sales operation",
+      "company": "Binance",
+      "source": "jobicy",
+      "first_seen": "2026-12-21"
+    },
+    "https://jobicy.com/jobs/163452-senior-business-development-manager-germany": {
+      "title": "Senior Business Development Manager, Germany",
+      "company": "OKX",
+      "source": "jobicy",
+      "first_seen": "2026-12-21"
+    },
+    "https://jobicy.com/jobs/163465-security-systems-solutions-engineer": {
+      "title": "Security Systems Solutions Engineer",
+      "company": "Bogaard Group International",
+      "source": "jobicy",
+      "first_seen": "2026-12-21"
+    },
+    "https://jobicy.com/jobs/163574-staff-site-reliability-engineer-remote-in-brazil": {
+      "title": "Staff Site Reliability Engineer (Remote in Brazil)",
+      "company": "KnowBe4, Inc.",
+      "source": "jobicy",
+      "first_seen": "2026-12-21"
+    },
+    "https://jobicy.com/jobs/163409-snr-site-reliability-engineer-remote-in-brazil": {
+      "title": "Snr. Site Reliability Engineer (Remote in Brazil)",
+      "company": "KnowBe4, Inc.",
+      "source": "jobicy",
+      "first_seen": "2026-12-21"
+    },
+    "https://jobicy.com/jobs/163571-head-of-myg-core-workflows": {
+      "title": "Head of MyG Core Workflows",
+      "company": "Geotab",
+      "source": "jobicy",
+      "first_seen": "2026-12-21"
+    },
+    "https://jobicy.com/jobs/163468-senior-frontend-engineer-foundations": {
+      "title": "Senior Frontend Engineer, Foundations",
+      "company": "NetBox Labs",
+      "source": "jobicy",
+      "first_seen": "2026-12-21"
+    },
+    "https://jobicy.com/jobs/163442-senior-counsel-privacy-ai-eu-uk": {
+      "title": "Senior Counsel, Privacy & AI (EU/UK)",
+      "company": "hims &#038; hers",
+      "source": "jobicy",
+      "first_seen": "2026-12-21"
+    },
+    "https://jobicy.com/jobs/163585-channel-account-manager-5": {
+      "title": "Channel Account Manager",
+      "company": "Cobalt",
+      "source": "jobicy",
+      "first_seen": "2026-12-21"
     }
   },
   "applied": {
@@ -25367,6 +25493,13 @@
       "to": "submissions@compscience.com",
       "title": "Underwriter II",
       "company": "CompScience"
+    },
+    "https://jobicy.com/jobs/163564-field-hardware-engineer::email": {
+      "date": "2026-12-21 06:02",
+      "via": "email",
+      "to": "careers@geotab.com",
+      "title": "Field Hardware Engineer",
+      "company": "Geotab"
     }
   },
   "sent": {
@@ -26444,6 +26577,11 @@
       "kind": "email",
       "to": "submissions@compscience.com",
       "date": "2026-12-19 19:14"
+    },
+    "https://jobicy.com/jobs/163564-field-hardware-engineer": {
+      "kind": "email",
+      "to": "careers@geotab.com",
+      "date": "2026-12-21 06:02"
     }
   },
   "replies": []
