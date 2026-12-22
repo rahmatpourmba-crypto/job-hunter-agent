@@ -27,32 +27,6 @@
     "phones": []
   },
   {
-    "source": "jobicy",
-    "title": "Behavioral Safety Manager",
-    "company": "Torc Robotics",
-    "location": "USA",
-    "url": "https://jobicy.com/jobs/170365-behavioral-safety-manager",
-    "description": "Meet the Team: This role is responsible for driving the execution framework that enables the safe, scalable deployment of autonomous capabilities across multiple platforms and operational domains. As autonomy systems increase in complexity, this position ensures that safety, systems engineering, validation, and operational readiness activities are planned, integrated, and executed with the rigor required for safety-critical systems. Working across engineering, behavioral safety, systems engineering, autonomy, hardware, software, and operations, the Behavioral Safety Manager provides the structure, governance, and visibility needed to deliver safety-critical capabilities from concept through deployment. The role ensures requirements traceability, verification and validation readiness, risk management, and alignment of safety objectives with program milestones, supporting both product delivery and safety assurance objectives. What You’ll Do: Lead planning and execution of safety-critical initiatives across the autonomous vehicle lifecycle, ensuring alignment between product roadmaps, safety goals, and deployment milestones. Establish and maintain traceability between hazards, safety requirements, system requirements, verification activities, validation evidence, and release decisions. Coordinate cross-functional safety activities including hazard analysis, safety assessments, safety case development, and operational readiness reviews. Drive integrated verification and validation planning across simulation, test environments, closed-course testing, and field operations to support evidence-based deployment decisions. Manage program risks, technical dependencies, and change impacts across systems, software, hardware, perception, localization, controls, and operational teams. Monitor safety and program metrics, proactively identifying issues that could impact system performance, safety objectives, regulatory compliance, or delivery commitments. Facilitate executive reviews and technical governance forums, providing clear visibility into program health, residual risk, and safety readiness. What you need to succeed Experience leading programs involving autonomous systems, ADAS, robotics, aerospace, industrial automation, or other safety-critical platforms. Demonstrated experience applying ISO 21448 (SOTIF) across the safety lifecycle, including hazard analysis and risk assessment (HARA), safety goals, functional and technical safety concepts, and ASIL decomposition. Working knowledge of ISO 26262 and other related standards such as IEC 61508, UL 4600, or ISO/PAS 8800 is a plus. Familiarity with safety lifecycle artifacts including Item Definitions, HARA, HIRE, FMEA/FMEDA, Safety Requirements, Safety Plans, Safety Cases, and Verification & Validation strategies. Demonstrated ability to align engineering execution with safety assurance objectives while maintaining program delivery commitments. Bachelor’s Degree in Computer Science, Robotics, Electrical Engineering or related technical field plus demonstrated competencies and technical proficiencies typically acquired through 6+ years of experience OR; Master’s Degree in Computer Science, Robotics, Electrical Engineering or related technical field plus demonstrated competencies and technical proficiencies typically acquired through 3+ years of experience OR; PhD in Computer Science, Robotics, Electrical Engineering or related technical field plus demonstrated competencies and technical proficiencies typically acquired through 1+ years of experience. ID: R-103060 Hiring Range for Job Opening US Pay Range $153,200—$183,800 USD Meet the Team: This role is responsible for driving the execution framework that enables the safe, scalable deployment of autonomous capabilities across multiple platforms and operational domains. As autonomy systems increase in complexity, this position ensures that safety, systems engineering, validation, and operational readiness activities are planned, integrated, and executed with the rigor required for…",
-    "published": "2026-12-22",
-    "remote": true,
-    "currency": "USD",
-    "salary_min": 153200,
-    "salary_max": 183800,
-    "score": 9,
-    "title_hits": [
-      "safety manager"
-    ],
-    "desc_hits": [
-      "risk assessment",
-      "hazard analysis"
-    ],
-    "gulf_onsite": false,
-    "salary_ok": true,
-    "salary_str": "$153,200-$183,800",
-    "emails": [],
-    "phones": []
-  },
-  {
     "source": "linkedin",
     "title": "Vice President - HSE, North America - remote opportunity",
     "company": "Hitachi Energy",
@@ -118,6 +92,70 @@
   },
   {
     "source": "linkedin",
+    "title": "Health Safety Environment Engineer",
+    "company": "Al Awsat Distribution",
+    "location": "Abu Ghraib, Baghdad Governorate, Iraq",
+    "url": "https://iq.linkedin.com/jobs/view/health-safety-environment-engineer-at-al-awsat-distribution-4498955547",
+    "description": "Summary Al-Awsat is seeking a proactive and detail-oriented HSE Engineer to lead and maintain health, safety, and environmental standards at our Potato Chips manufacturing facility in Abu Ghraib, Baghdad. The ideal candidate will ensure full compliance with local regulations, international safety standards, and food manufacturing best practices to foster a zero-incident workplace culture. Key Responsibilities Develop, implement, and monitor comprehensive HSE policies, procedures, and risk assessments across production lines, frying units, packaging areas, and warehouses. Conduct regular safety inspections, hazard identifications, and workplace audits to ensure proactive risk mitigation. Enforce Permit-to-Work (PTW) and Lockout/Tagout (LOTO) procedures during mechanical, electrical, and ammonia refrigeration maintenance activities. Lead incident, near-miss, and accident investigations using Root Cause Analysis (RCA), ensuring effective corrective and preventive actions (CAPA) are closed on time. Manage fire safety systems, emergency preparedness drills, evacuation plans, and first-aid readiness across the plant. Deliver regular HSE inductions and toolbox talks for factory employees, technicians, and third-party contractors. Ensure strict compliance with PPE standards, chemical handling (MSDS/SDS), wastewater treatment safety, and food safety hygiene protocols (GMP / HACCP). Track HSE KPIs and submit periodic safety performance reports to senior management. Qualifications & Requirements Education: Bachelor’s degree in Engineering (Industrial, Chemical, Mechanical, Electrical, Environmental) or a related technical field. Experience: 2–4 years of proven experience as an HSE Engineer/Officer in a manufacturing or industrial environment (FMCG or food & beverage manufacturing experience is strongly preferred). Certifications: Accredited HSE certifications such as NEBOSH IGC, IOSH Managing Safely, or OSHA (30-Hour General Industry) are highly desirable. Knowledge: Strong familiarity with Iraqi labor and environmental safety regulations, ISO 45001, fire prevention standards, and industrial machinery safety. Skills: Strong communication, leadership, and reporting skills in both Arabic and English, with proficiency in MS Office.",
+    "published": "2026-12-06",
+    "remote": false,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 9,
+    "title_hits": [
+      "health safety environment"
+    ],
+    "desc_hits": [
+      "hse",
+      "risk assessment",
+      "iso 45001",
+      "osha",
+      "fire safety",
+      "hse engineer"
+    ],
+    "gulf_onsite": true,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [
+      "KMEFIC1@kmefic.com"
+    ],
+    "phones": [],
+    "emails_source": "awsat.com",
+    "about": " Choose Language: [Arabic](https://www.alawsat.com/indexar.html)/[English](https://www.alawsat.com/index.html) * [Open an Account](https://www.alawsat.com/en/open-account-start) * [FAQ](https://www.alawsat.com/en/header-"
+  },
+  {
+    "source": "linkedin",
+    "title": "HSE Manager",
+    "company": "Anton Drilling Group",
+    "location": "Al-Basra Governorate, Iraq",
+    "url": "https://iq.linkedin.com/jobs/view/hse-manager-4502517099",
+    "description": "1.Responsible for overall HSE management, establishment and implementation of HSE management systems, risk assessments, safety training, incident investigations, internal audits, and compliance with international standards and local regulations. 2.Minimum 10 years of HSE management experience in oil and gas drilling or related industries. 3.Bachelor's degree or above in Safety Engineering, Environmental Engineering, Petroleum Engineering, or a related field. Strong knowledge of ISO 45001, ISO 14001, and HSE management systems is required. NEBOSH, IOSH, or equivalent international certification is preferred. Excellent Chinese and English communication skills are required.",
+    "published": "2026-12-18",
+    "remote": false,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 9,
+    "title_hits": [
+      "hse"
+    ],
+    "desc_hits": [
+      "safety engineer",
+      "risk assessment",
+      "iso 45001",
+      "incident investigation",
+      "environmental engineer",
+      "safety training"
+    ],
+    "gulf_onsite": true,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [],
+    "phones": []
+  },
+  {
+    "source": "linkedin",
     "title": "Manager II, HSE",
     "company": "Worley",
     "location": "Kirkuk, Kirkuk Governorate, Iraq",
@@ -143,6 +181,33 @@
     "salary_str": "",
     "emails": [],
     "phones": []
+  },
+  {
+    "source": "linkedin",
+    "title": "PMC Senior HSE Engineer",
+    "company": "Wood",
+    "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+    "url": "https://ae.linkedin.com/jobs/view/pmc-senior-hse-engineer-at-wood-4504596066",
+    "description": "",
+    "published": "2026-12-21",
+    "remote": false,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 6,
+    "title_hits": [
+      "hse",
+      "hse engineer"
+    ],
+    "desc_hits": [],
+    "gulf_onsite": true,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [
+      "info@wood.com"
+    ],
+    "phones": [],
+    "emails_source": "wood.com"
   },
   {
     "source": "linkedin",
@@ -176,33 +241,6 @@
   },
   {
     "source": "linkedin",
-    "title": "PMC Senior HSE Engineer",
-    "company": "Wood",
-    "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
-    "url": "https://ae.linkedin.com/jobs/view/pmc-senior-hse-engineer-at-wood-4504596066",
-    "description": "",
-    "published": "",
-    "remote": false,
-    "currency": null,
-    "salary_min": null,
-    "salary_max": null,
-    "score": 6,
-    "title_hits": [
-      "hse",
-      "hse engineer"
-    ],
-    "desc_hits": [],
-    "gulf_onsite": true,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [
-      "info@wood.com"
-    ],
-    "phones": [],
-    "emails_source": "wood.com"
-  },
-  {
-    "source": "linkedin",
     "title": "Senior HSE Engineer - Offshore",
     "company": "Penspen",
     "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
@@ -222,11 +260,8 @@
     "gulf_onsite": true,
     "salary_ok": false,
     "salary_str": "",
-    "emails": [
-      "contact@penspen.com"
-    ],
-    "phones": [],
-    "emails_source": "penspen.com"
+    "emails": [],
+    "phones": []
   },
   {
     "source": "linkedin",
@@ -235,78 +270,6 @@
     "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
     "url": "https://ae.linkedin.com/jobs/view/hse-engineer-at-penspen-4416135679",
     "description": "",
-    "published": "2026-11-30",
-    "remote": false,
-    "currency": null,
-    "salary_min": null,
-    "salary_max": null,
-    "score": 6,
-    "title_hits": [
-      "hse",
-      "hse engineer"
-    ],
-    "desc_hits": [],
-    "gulf_onsite": true,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [],
-    "phones": []
-  },
-  {
-    "source": "linkedin",
-    "title": "HSE Engineer",
-    "company": "ELSEWEDY ELECTRIC",
-    "location": "Al Ula, Al Madinah, Saudi Arabia",
-    "url": "https://sa.linkedin.com/jobs/view/hse-engineer-at-elsewedy-electric-4501971114",
-    "description": "",
-    "published": "2026-12-14",
-    "remote": false,
-    "currency": null,
-    "salary_min": null,
-    "salary_max": null,
-    "score": 6,
-    "title_hits": [
-      "hse",
-      "hse engineer"
-    ],
-    "desc_hits": [],
-    "gulf_onsite": true,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [],
-    "phones": []
-  },
-  {
-    "source": "linkedin",
-    "title": "Sr. HSE Engineer - alfanar Electric",
-    "company": "alfanar",
-    "location": "Riyadh, Riyadh, Saudi Arabia",
-    "url": "https://sa.linkedin.com/jobs/view/sr-hse-engineer-alfanar-electric-at-alfanar-4495910902",
-    "description": "",
-    "published": "2026-11-30",
-    "remote": false,
-    "currency": null,
-    "salary_min": null,
-    "salary_max": null,
-    "score": 6,
-    "title_hits": [
-      "hse",
-      "hse engineer"
-    ],
-    "desc_hits": [],
-    "gulf_onsite": true,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [],
-    "phones": []
-  },
-  {
-    "source": "linkedin",
-    "title": "HSE Engineer-Saudi National",
-    "company": "ENGIE Solutions Middle East",
-    "location": "Abha, 'Asir, Saudi Arabia",
-    "url": "https://sa.linkedin.com/jobs/view/hse-engineer-saudi-national-at-engie-solutions-middle-east-4505142677",
-    "description": "",
     "published": "",
     "remote": false,
     "currency": null,
@@ -316,149 +279,6 @@
     "title_hits": [
       "hse",
       "hse engineer"
-    ],
-    "desc_hits": [],
-    "gulf_onsite": true,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [],
-    "phones": []
-  },
-  {
-    "source": "linkedin",
-    "title": "Health and Safety Engineer",
-    "company": "WSP in the Middle East",
-    "location": "Riyadh, Riyadh, Saudi Arabia",
-    "url": "https://sa.linkedin.com/jobs/view/health-and-safety-engineer-at-wsp-in-the-middle-east-4453457692",
-    "description": "",
-    "published": "2026-12-05",
-    "remote": false,
-    "currency": null,
-    "salary_min": null,
-    "salary_max": null,
-    "score": 6,
-    "title_hits": [
-      "safety engineer",
-      "health and safety"
-    ],
-    "desc_hits": [],
-    "gulf_onsite": true,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [],
-    "phones": []
-  },
-  {
-    "source": "linkedin",
-    "title": "EHS Engineer",
-    "company": "Larsen & Toubro",
-    "location": "Riyadh, Riyadh, Saudi Arabia",
-    "url": "https://sa.linkedin.com/jobs/view/ehs-engineer-at-larsen-toubro-4476354669",
-    "description": "",
-    "published": "2026-12-10",
-    "remote": false,
-    "currency": null,
-    "salary_min": null,
-    "salary_max": null,
-    "score": 6,
-    "title_hits": [
-      "ehs",
-      "ehs engineer"
-    ],
-    "desc_hits": [],
-    "gulf_onsite": true,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [],
-    "phones": []
-  },
-  {
-    "source": "linkedin",
-    "title": "HSE Engineer – Marine Works",
-    "company": "Saudi Diyar Consultants",
-    "location": "Jeddah, Makkah, Saudi Arabia",
-    "url": "https://sa.linkedin.com/jobs/view/hse-engineer-%E2%80%93-marine-works-at-saudi-diyar-consultants-4503676276",
-    "description": "",
-    "published": "",
-    "remote": false,
-    "currency": null,
-    "salary_min": null,
-    "salary_max": null,
-    "score": 6,
-    "title_hits": [
-      "hse",
-      "hse engineer"
-    ],
-    "desc_hits": [],
-    "gulf_onsite": true,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [],
-    "phones": []
-  },
-  {
-    "source": "linkedin",
-    "title": "Project Engineer - Drilling Fluids (Oil & Gas)",
-    "company": "Petrochem Performance Chemicals",
-    "location": "Erbil Governorate, Iraq",
-    "url": "https://iq.linkedin.com/jobs/view/project-engineer-drilling-fluids-oil-gas-at-petrochem-performance-chemicals-4499960262",
-    "description": "Location :- Iraq Brief about company: Petrochem Performance Chemicals (PPC) (Part of Mazrui Energy). PPC specializes in drilling fluids and associated equipment services. We increase customer asset value through the provision of cost effective, customized technical solutions in the drilling and completion fluids, solids control, filtration equipment, and waste management services. Our geographical territory covers the Middle East and Caspian with current operations in the UAE, Iraq, Kuwait, and Yemen. Mazrui Energy , Together with our operating businesses and joint ventures, Mazrui Energy is a respected and trusted partner in the Middle East’s energy industry. Our operations focus on engineering and oilfield services, local manufacturing, representation and investments. We provide technical value added solutions to a broad and long established customer base. PPC and Mazrui Energy are part of Mazrui International (Diversified holding group with businesses across different industries such as Oil & Gas, Oilfield Engineering Services, Manufacturing, Chemicals, Financial Investments, Real Estate, Construction, Trading, Distribution, Transportation, Logistics, Retail, Hospitality, Education etc.). Websites: https://ppc.ae/ ( Petrochem Performance Chemicals) https://mazruienergyservices.ae/ (Mazrui Energy) https://www.mazruiinternational.ae/ (Main Holding Group) Designation: Project Engineer - Drilling Fluids (Oil % Gas) Job Objective: The Project Engineer is responsible to execute safe, technically sound and commercially efficient drilling fluids operations across assigned rigs and wells in Iraq. Ensure delivery against approved client programs, coordinate personnel and resources, and provide technical and operational support. Key Responsibilities/Duties :- Technical & Operational Support the design, review, and optimization of WBM, OBM, and SBM systems Assist in preparing and executing drilling fluids programs (hydraulics, hole cleaning, ECD, wellbore stability) Monitor and troubleshoot real-time fluid performance (rheology, filtration, sag, contamination) Support HPHT, ERD, shale, and reactive formations Supervise field implementation and coordinate mud engineers and service crews Perform post-well analysis and capture lessons learned Support drilling fluids operations across single or multiple wells/rigs as assigned Provide technical input on fluids-related critical operations and escalate key decisions to the Operations Lead Guide and support junior engineers and field personnel on fluids best practices Contribute to innovation in fluids technology, additives selection, and system performance optimization Coordinate with mud engineers on daily operations to ensure alignment with client-agreed mud and drilling programs Ensure daily operations are technically and operationally in line with approved programs, and act accordingly with client instructions Perform historical technical or operational studies as required by the company or client in a timely manner Project & Commercial Manage assigned drilling fluids scope (budget, schedule, materials) in coordination with the Operations Lead. Optimize chemical selection, inventory, and logistics Support tenders, technical proposals, and cost estimates. Track fluids-related NPT and drive continuous improvement. Interface with operators, drilling engineers, rig teams, and vendors. Execute assigned drilling fluids projects from planning through execution to closeout. Coordinate with drilling, cementing, completions, and HSE teams. Monitor and report KPIs for fluids operations (cost per barrel, NPT reduction, performance metrics). Support service contract administration and vendor performance evaluation. Support engineers crew change schedule and rotation planning. Forecast required drilling fluids products based on operational plans and well programs. Manage products inventory (chemicals, additives, base fluids) to ensure optimal stock levels and prevent shortages. Attend client meetings verbally or in person at client offices or in the field as required. Visit rigs or client work sites as requested to provide on-site technical and operational support. Support company requirements remotely and during days off as per company or client requests. Support the Operations Lead with all additional tasks related to in-country business operations. HSE & Quality: Ensure compliance with HSE standards, MSDS, waste management, and environmental regulations. Conduct risk assessments and toolbox talks, and support incident investigations. Enforce QA/QC on mud products, testing, and reporting. Champion HSE culture and lead by example in field operations. Implement stop-work authority and ensure adherence to safe operating procedures. Drive environmental stewardship through waste minimization and circular economy initiatives. Ensure all equipment related to drilling fluids and waste management is valid and certified. Maintain certification tracking system for equipment (shakers, centrifuges, mixing equipment, waste management units, testing instruments). Coordinate timely equipment inspections and recertification to prevent operational delays. Mandatory qualifications and skills: Degree in Petroleum Engineering, Chemical Engineering, or equivalent 5+ years experience in drilling fluids / mud engineering Strong hands-on experience with WBM, OBM, SBM Proven ability to troubleshoot downhole and surface fluid issues Solid understanding of drilling operations and well construction Experience with operators and major service companies Strong reporting, communication, and stakeholder management skills Demonstrated experience supporting drilling fluids operations on complex wells or multi-well campaigns Track record of delivering fluids programs on time, on budget, and with zero HSE incidents Ability to work in high-pressure environments and make sound technical decisions within delegated authority Exposure to crew rotations and product inventory forecasting Flexibility to s",
-    "published": "2026-12-14",
-    "remote": false,
-    "currency": null,
-    "salary_min": null,
-    "salary_max": null,
-    "score": 3,
-    "title_hits": [],
-    "desc_hits": [
-      "hse",
-      "risk assessment",
-      "incident investigation"
-    ],
-    "gulf_onsite": true,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [],
-    "phones": []
-  },
-  {
-    "source": "linkedin",
-    "title": "Health Safety Environment Engineer",
-    "company": "Al Awsat Distribution",
-    "location": "Abu Ghraib, Baghdad Governorate, Iraq",
-    "url": "https://iq.linkedin.com/jobs/view/health-safety-environment-engineer-at-al-awsat-distribution-4498955547",
-    "description": "",
-    "published": "2026-12-06",
-    "remote": false,
-    "currency": null,
-    "salary_min": null,
-    "salary_max": null,
-    "score": 3,
-    "title_hits": [
-      "health safety environment"
-    ],
-    "desc_hits": [],
-    "gulf_onsite": true,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [],
-    "phones": []
-  },
-  {
-    "source": "linkedin",
-    "title": "HSE Manager",
-    "company": "Anton Drilling Group",
-    "location": "Al-Basra Governorate, Iraq",
-    "url": "https://iq.linkedin.com/jobs/view/hse-manager-4502517099",
-    "description": "",
-    "published": "2026-12-18",
-    "remote": false,
-    "currency": null,
-    "salary_min": null,
-    "salary_max": null,
-    "score": 3,
-    "title_hits": [
-      "hse"
     ],
     "desc_hits": [],
     "gulf_onsite": true,
@@ -473,17 +293,20 @@
     "company": "Anton Drilling Group",
     "location": "Al-Basra Governorate, Iraq",
     "url": "https://iq.linkedin.com/jobs/view/hse-supervisor-4502502665",
-    "description": "",
+    "description": "1.Responsible for daily HSE supervision, site inspections, hazard identification, risk control, emergency response, safety training, and implementation of HSE requirements at the drilling site. 2.Minimum 10 years of HSE management experience or at least 5 years of safety supervision experience, preferably in Iraq drilling projects. 3.Good English communication skills and strong on-site safety management capabilities are required. NEBOSH certification is preferred.",
     "published": "2026-12-18",
     "remote": false,
     "currency": null,
     "salary_min": null,
     "salary_max": null,
-    "score": 3,
+    "score": 5,
     "title_hits": [
       "hse"
     ],
-    "desc_hits": [],
+    "desc_hits": [
+      "site safety",
+      "safety training"
+    ],
     "gulf_onsite": true,
     "salary_ok": false,
     "salary_str": "",
@@ -496,17 +319,19 @@
     "company": "Geo-Jade Middle East SBIPRO FZ-LLC",
     "location": "Basra, Al-Basra Governorate, Iraq",
     "url": "https://iq.linkedin.com/jobs/view/qhse-section-head-at-geo-jade-middle-east-sbipro-fz-llc-4494516042",
-    "description": "",
+    "description": "Geo-Jade Petroleum – South Basra Integrated Project (SBIPRO) is seeking an experienced ( Expats Candidate ) QHSE Section Head with 18 years solid Oil & Gas experience . This role works with Facilities & Construction Department on rotation basis based in Basra Iraq. To serve as the F&C's Quality & Safety (QHSE) authority for all upstream surface facilities projects and associated infrastructure. The Section Head is responsible for overseeing quality, health, safety and environmental management throughout the project lifecycle, ensuring compliance with Company requirements, contractual obligations, applicable Iraqi regulations and recognized international standards. The role safeguards the Company's interests by providing effective QHSE governance and assurance to ensure safe project execution, technical quality, regulatory compliance and reliable facility delivery. Key responsibilities of the role (mentioned the role function) Technical Review & Approval: Review, assess and approve, within delegated authority, QHSE-related technical documents, including Scope of Work, Responsibility Matrix, Basis of Design, Specifications, Quality Plans, HSE Plans, Procedures, Method Statements, Job Safety Analysis (JSA/JHA), Risk Assessments, Permit to Work (PTW) systems, Emergency Response Plans, Fire & Gas Philosophies, Firefighting Systems, SIMOPS Plans, Lifting Plans and Shutdown/Turnaround QHSE Plans. Ensure QHSE requirements are adequately incorporated into project design and execution documents. Quality Assurance & Quality Control (QA/QC): Establish and oversee quality assurance and quality control requirements throughout Engineering, Procurement, Construction, Pre-commissioning and Commissioning. Review contractors' Quality Management Plans, Inspection and Test Plans (ITPs), inspection procedures and quality documentation. Monitor quality control activities, including vendor inspections, FAT, material receiving, welding, NDT, pressure testing and construction inspections. Ensure proper management and closure of NCRs, quality deviations and corrective actions, and verify the completeness of quality records and handover dossiers. Key responsibilities of the role (mentioned the role function) Technical Review & Approval: Review, assess and approve, within delegated authority, QHSE-related technical documents, including Scope of Work, Responsibility Matrix, Basis of Design, Specifications, Quality Plans, HSE Plans, Procedures, Method Statements, Job Safety Analysis (JSA/JHA), Risk Assessments, Permit to Work (PTW) systems, Emergency Response Plans, Fire & Gas Philosophies, Firefighting Systems, SIMOPS Plans, Lifting Plans and Shutdown/Turnaround QHSE Plans. Ensure QHSE requirements are adequately incorporated into project design and execution documents. Quality Assurance & Quality Control (QA/QC): Establish and oversee quality assurance and quality control requirements throughout Engineering, Procurement, Construction, Pre-commissioning and Commissioning. Review contractors' Quality Management Plans, Inspection and Test Plans (ITPs), inspection procedures and quality documentation. Monitor quality control activities, including vendor inspections, FAT, material receiving, welding, NDT, pressure testing and construction inspections. Ensure proper management and closure of NCRs, quality deviations and corrective actions, and verify the completeness of quality records and handover dossiers. HSE Surveillance & Compliance Assurance: Provide QHSE oversight and assurance during engineering, construction, commissioning, start-up, plant modifications, debottlenecking, brownfield projects, major maintenance, shutdowns and turnaround activities. Ensure compliance with Company QHSE requirements, contractual obligations, applicable Iraqi regulations and international standards. Conduct risk-based audits, inspections and site surveillance, monitor contractor compliance and drive timely closure of identified deficiencies. Process Safety Management (PSM): Lead and oversee the implementation of Process Safety Management requirements. Ensure process safety considerations are adequately addressed in gas processing, compression, separation, dehydration, utilities and flaring systems. Verify the integrity and adequacy of safety-critical equipment and systems, including Fire & Gas Detection, Emergency Shutdown (ESD), pressure relief devices, flare systems and firefighting facilities. Monitor critical activities such as isolation, line breaking, energization and start-up. Participate in and provide QHSE input to HAZID, HAZOP, SIL, QRA, Bow-Tie and other process safety studies. Technical Studies & Design Safety: Provide QHSE input to major project schemes, technical alternatives, facility modifications and debottlenecking studies. Participate in design safety reviews, constructability and operability reviews, and Management of Change (MOC) assessments. Review design suitability considering local site conditions, operational requirements and applicable safety and environmental standards. Contribute to the development and improvement of Company QHSE standards, specifications and design guidelines. Construction & Commissioning Support: Provide QHSE leadership and assurance during construction, pre-commissioning, commissioning and start-up activities. Ensure effective control of high-risk construction activities, SIMOPS, lifting operations, confined space entry, hot work and other critical activities. Participate in project readiness reviews, system completion, handover and operational acceptance processes. Ensure identified QHSE and quality issues are resolved before facility handover. Change & Deviation Management: Act as the Company's QHSE focal point for Management of Change (MOC), technical deviations and waivers. Review the QHSE and quality implications of proposed changes, ensuring associated risks are identified, assessed, mitigated and formally approved by the relevant authority before implementation. PMC & Contractor S",
     "published": "2026-11-30",
     "remote": false,
     "currency": null,
     "salary_min": null,
     "salary_max": null,
-    "score": 3,
+    "score": 4,
     "title_hits": [
       "hse"
     ],
-    "desc_hits": [],
+    "desc_hits": [
+      "risk assessment"
+    ],
     "gulf_onsite": true,
     "salary_ok": false,
     "salary_str": "",
@@ -561,12 +386,12 @@
   },
   {
     "source": "linkedin",
-    "title": "HSE Manager",
-    "company": "Parsons Corporation",
-    "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
-    "url": "https://ae.linkedin.com/jobs/view/hse-manager-at-parsons-corporation-4498577488",
+    "title": "HSE Officer (Fresh Graduate) - Saudi National",
+    "company": "Vanderlande",
+    "location": "Riyadh, Riyadh, Saudi Arabia",
+    "url": "https://sa.linkedin.com/jobs/view/hse-officer-fresh-graduate-saudi-national-at-vanderlande-4492163170",
     "description": "",
-    "published": "2026-12-04",
+    "published": "2026-12-10",
     "remote": false,
     "currency": null,
     "salary_min": null,
@@ -584,12 +409,127 @@
   },
   {
     "source": "linkedin",
-    "title": "Manager - EHS",
-    "company": "Larsen & Toubro",
-    "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
-    "url": "https://ae.linkedin.com/jobs/view/manager-ehs-at-larsen-toubro-4475170815",
+    "title": "Sr. HSE Officer",
+    "company": "Aljomaih Energy and Water Company",
+    "location": "Medina, Al Madinah, Saudi Arabia",
+    "url": "https://sa.linkedin.com/jobs/view/sr-hse-officer-at-aljomaih-energy-and-water-company-4503438916",
     "description": "",
-    "published": "2026-12-09",
+    "published": "2026-12-17",
+    "remote": false,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 3,
+    "title_hits": [
+      "hse"
+    ],
+    "desc_hits": [],
+    "gulf_onsite": true,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [],
+    "phones": []
+  },
+  {
+    "source": "linkedin",
+    "title": "Senior HSE Manager",
+    "company": "Parsons Corporation",
+    "location": "Riyadh, Riyadh, Saudi Arabia",
+    "url": "https://sa.linkedin.com/jobs/view/senior-hse-manager-at-parsons-corporation-4503090325",
+    "description": "",
+    "published": "2026-12-16",
+    "remote": false,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 3,
+    "title_hits": [
+      "hse"
+    ],
+    "desc_hits": [],
+    "gulf_onsite": true,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [],
+    "phones": []
+  },
+  {
+    "source": "linkedin",
+    "title": "Project HSE Manager (Saudi National)",
+    "company": "Parsons Corporation",
+    "location": "Riyadh, Riyadh, Saudi Arabia",
+    "url": "https://sa.linkedin.com/jobs/view/project-hse-manager-saudi-national-at-parsons-corporation-4494183743",
+    "description": "",
+    "published": "2026-11-24",
+    "remote": false,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 3,
+    "title_hits": [
+      "hse"
+    ],
+    "desc_hits": [],
+    "gulf_onsite": true,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [],
+    "phones": []
+  },
+  {
+    "source": "linkedin",
+    "title": "HSE Officer",
+    "company": "Larsen & Toubro",
+    "location": "Riyadh, Riyadh, Saudi Arabia",
+    "url": "https://sa.linkedin.com/jobs/view/hse-officer-at-larsen-toubro-4494655334",
+    "description": "",
+    "published": "2026-12-17",
+    "remote": false,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 3,
+    "title_hits": [
+      "hse"
+    ],
+    "desc_hits": [],
+    "gulf_onsite": true,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [],
+    "phones": []
+  },
+  {
+    "source": "linkedin",
+    "title": "HSE Manager",
+    "company": "Penspen",
+    "location": "Khafji, Eastern, Saudi Arabia",
+    "url": "https://sa.linkedin.com/jobs/view/hse-manager-at-penspen-4474829524",
+    "description": "",
+    "published": "2026-11-23",
+    "remote": false,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 3,
+    "title_hits": [
+      "hse"
+    ],
+    "desc_hits": [],
+    "gulf_onsite": true,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [],
+    "phones": []
+  },
+  {
+    "source": "linkedin",
+    "title": "Project EHS Manager",
+    "company": "Larsen & Toubro",
+    "location": "Riyadh, Riyadh, Saudi Arabia",
+    "url": "https://sa.linkedin.com/jobs/view/project-ehs-manager-at-larsen-toubro-4476343987",
+    "description": "",
+    "published": "2026-12-10",
     "remote": false,
     "currency": null,
     "salary_min": null,
@@ -597,6 +537,75 @@
     "score": 3,
     "title_hits": [
       "ehs"
+    ],
+    "desc_hits": [],
+    "gulf_onsite": true,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [],
+    "phones": []
+  },
+  {
+    "source": "linkedin",
+    "title": "HSE Officer - Saudi National",
+    "company": "Vanderlande",
+    "location": "Riyadh, Riyadh, Saudi Arabia",
+    "url": "https://sa.linkedin.com/jobs/view/hse-officer-saudi-national-at-vanderlande-4476803068",
+    "description": "",
+    "published": "2026-12-13",
+    "remote": false,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 3,
+    "title_hits": [
+      "hse"
+    ],
+    "desc_hits": [],
+    "gulf_onsite": true,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [],
+    "phones": []
+  },
+  {
+    "source": "linkedin",
+    "title": "Health Safety Environment Officer",
+    "company": "Dussmann-Ajlan & Bros",
+    "location": "Riyadh, Saudi Arabia",
+    "url": "https://sa.linkedin.com/jobs/view/health-safety-environment-officer-at-dussmann-ajlan-bros-4502828503",
+    "description": "",
+    "published": "2026-12-20",
+    "remote": false,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 3,
+    "title_hits": [
+      "health safety environment"
+    ],
+    "desc_hits": [],
+    "gulf_onsite": true,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [],
+    "phones": []
+  },
+  {
+    "source": "linkedin",
+    "title": "HSE Lead - Facility",
+    "company": "Hitachi Energy",
+    "location": "Dammam, Eastern, Saudi Arabia",
+    "url": "https://sa.linkedin.com/jobs/view/hse-lead-facility-at-hitachi-energy-4498991077",
+    "description": "",
+    "published": "2026-12-06",
+    "remote": false,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 3,
+    "title_hits": [
+      "hse"
     ],
     "desc_hits": [],
     "gulf_onsite": true,
