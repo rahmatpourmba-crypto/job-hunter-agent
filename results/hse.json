@@ -27,6 +27,32 @@
     "phones": []
   },
   {
+    "source": "jobicy",
+    "title": "Behavioral Safety Manager",
+    "company": "Torc Robotics",
+    "location": "USA",
+    "url": "https://jobicy.com/jobs/170365-behavioral-safety-manager",
+    "description": "Meet the Team: This role is responsible for driving the execution framework that enables the safe, scalable deployment of autonomous capabilities across multiple platforms and operational domains. As autonomy systems increase in complexity, this position ensures that safety, systems engineering, validation, and operational readiness activities are planned, integrated, and executed with the rigor required for safety-critical systems. Working across engineering, behavioral safety, systems engineering, autonomy, hardware, software, and operations, the Behavioral Safety Manager provides the structure, governance, and visibility needed to deliver safety-critical capabilities from concept through deployment. The role ensures requirements traceability, verification and validation readiness, risk management, and alignment of safety objectives with program milestones, supporting both product delivery and safety assurance objectives. What You’ll Do: Lead planning and execution of safety-critical initiatives across the autonomous vehicle lifecycle, ensuring alignment between product roadmaps, safety goals, and deployment milestones. Establish and maintain traceability between hazards, safety requirements, system requirements, verification activities, validation evidence, and release decisions. Coordinate cross-functional safety activities including hazard analysis, safety assessments, safety case development, and operational readiness reviews. Drive integrated verification and validation planning across simulation, test environments, closed-course testing, and field operations to support evidence-based deployment decisions. Manage program risks, technical dependencies, and change impacts across systems, software, hardware, perception, localization, controls, and operational teams. Monitor safety and program metrics, proactively identifying issues that could impact system performance, safety objectives, regulatory compliance, or delivery commitments. Facilitate executive reviews and technical governance forums, providing clear visibility into program health, residual risk, and safety readiness. What you need to succeed Experience leading programs involving autonomous systems, ADAS, robotics, aerospace, industrial automation, or other safety-critical platforms. Demonstrated experience applying ISO 21448 (SOTIF) across the safety lifecycle, including hazard analysis and risk assessment (HARA), safety goals, functional and technical safety concepts, and ASIL decomposition. Working knowledge of ISO 26262 and other related standards such as IEC 61508, UL 4600, or ISO/PAS 8800 is a plus. Familiarity with safety lifecycle artifacts including Item Definitions, HARA, HIRE, FMEA/FMEDA, Safety Requirements, Safety Plans, Safety Cases, and Verification & Validation strategies. Demonstrated ability to align engineering execution with safety assurance objectives while maintaining program delivery commitments. Bachelor’s Degree in Computer Science, Robotics, Electrical Engineering or related technical field plus demonstrated competencies and technical proficiencies typically acquired through 6+ years of experience OR; Master’s Degree in Computer Science, Robotics, Electrical Engineering or related technical field plus demonstrated competencies and technical proficiencies typically acquired through 3+ years of experience OR; PhD in Computer Science, Robotics, Electrical Engineering or related technical field plus demonstrated competencies and technical proficiencies typically acquired through 1+ years of experience. ID: R-103060 Hiring Range for Job Opening US Pay Range $153,200—$183,800 USD Meet the Team: This role is responsible for driving the execution framework that enables the safe, scalable deployment of autonomous capabilities across multiple platforms and operational domains. As autonomy systems increase in complexity, this position ensures that safety, systems engineering, validation, and operational readiness activities are planned, integrated, and executed with the rigor required for…",
+    "published": "2026-12-22",
+    "remote": true,
+    "currency": "USD",
+    "salary_min": 153200,
+    "salary_max": 183800,
+    "score": 9,
+    "title_hits": [
+      "safety manager"
+    ],
+    "desc_hits": [
+      "risk assessment",
+      "hazard analysis"
+    ],
+    "gulf_onsite": false,
+    "salary_ok": true,
+    "salary_str": "$153,200-$183,800",
+    "emails": [],
+    "phones": []
+  },
+  {
     "source": "linkedin",
     "title": "Vice President - HSE, North America - remote opportunity",
     "company": "Hitachi Energy",
@@ -223,11 +249,8 @@
     "gulf_onsite": true,
     "salary_ok": false,
     "salary_str": "",
-    "emails": [
-      "contact@penspen.com"
-    ],
-    "phones": [],
-    "emails_source": "penspen.com"
+    "emails": [],
+    "phones": []
   },
   {
     "source": "linkedin",
@@ -261,6 +284,30 @@
     "url": "https://sa.linkedin.com/jobs/view/sr-hse-engineer-alfanar-electric-at-alfanar-4495910902",
     "description": "",
     "published": "2026-11-30",
+    "remote": false,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 6,
+    "title_hits": [
+      "hse",
+      "hse engineer"
+    ],
+    "desc_hits": [],
+    "gulf_onsite": true,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [],
+    "phones": []
+  },
+  {
+    "source": "linkedin",
+    "title": "HSE Engineer-Saudi National",
+    "company": "ENGIE Solutions Middle East",
+    "location": "Abha, 'Asir, Saudi Arabia",
+    "url": "https://sa.linkedin.com/jobs/view/hse-engineer-saudi-national-at-engie-solutions-middle-east-4505142677",
+    "description": "",
+    "published": "",
     "remote": false,
     "currency": null,
     "salary_min": null,
@@ -333,30 +380,6 @@
     "url": "https://sa.linkedin.com/jobs/view/hse-engineer-%E2%80%93-marine-works-at-saudi-diyar-consultants-4503676276",
     "description": "",
     "published": "",
-    "remote": false,
-    "currency": null,
-    "salary_min": null,
-    "salary_max": null,
-    "score": 6,
-    "title_hits": [
-      "hse",
-      "hse engineer"
-    ],
-    "desc_hits": [],
-    "gulf_onsite": true,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [],
-    "phones": []
-  },
-  {
-    "source": "linkedin",
-    "title": "HSE Engineer",
-    "company": "WSP in the Middle East",
-    "location": "Jeddah, Makkah, Saudi Arabia",
-    "url": "https://sa.linkedin.com/jobs/view/hse-engineer-at-wsp-in-the-middle-east-4463967396",
-    "description": "",
-    "published": "2026-12-07",
     "remote": false,
     "currency": null,
     "salary_min": null,
@@ -567,29 +590,6 @@
     "url": "https://ae.linkedin.com/jobs/view/manager-ehs-at-larsen-toubro-4475170815",
     "description": "",
     "published": "2026-12-09",
-    "remote": false,
-    "currency": null,
-    "salary_min": null,
-    "salary_max": null,
-    "score": 3,
-    "title_hits": [
-      "ehs"
-    ],
-    "desc_hits": [],
-    "gulf_onsite": true,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [],
-    "phones": []
-  },
-  {
-    "source": "linkedin",
-    "title": "Manager - EHS",
-    "company": "Larsen & Toubro",
-    "location": "Dubai, Dubai, United Arab Emirates",
-    "url": "https://ae.linkedin.com/jobs/view/manager-ehs-at-larsen-toubro-4482442348",
-    "description": "",
-    "published": "2026-12-03",
     "remote": false,
     "currency": null,
     "salary_min": null,
