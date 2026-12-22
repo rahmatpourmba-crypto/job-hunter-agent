@@ -24335,6 +24335,66 @@
       "company": "ACCA Careers",
       "source": "linkedin",
       "first_seen": "2026-12-22"
+    },
+    "https://iq.linkedin.com/jobs/view/junior-hse-assistant-occupational-health-support-onsite-at-kbr-inc-4503532707": {
+      "title": "Junior HSE Assistant (Occupational Health Support)-Onsite",
+      "company": "KBR, Inc.",
+      "source": "linkedin",
+      "first_seen": "2026-12-22"
+    },
+    "https://iq.linkedin.com/jobs/view/site-safety-coordinator-at-kbr-inc-4503538396": {
+      "title": "Site Safety Coordinator",
+      "company": "KBR, Inc.",
+      "source": "linkedin",
+      "first_seen": "2026-12-22"
+    },
+    "https://ae.linkedin.com/jobs/view/occupational-health-specialist-%E2%80%93-offshore-site-at-kbr-inc-4503187909": {
+      "title": "Occupational Health Specialist – Offshore Site",
+      "company": "KBR, Inc.",
+      "source": "linkedin",
+      "first_seen": "2026-12-22"
+    },
+    "https://www.gulftalent.com/saudi-arabia/jobs/hse-manager-668112": {
+      "title": "HSE Manager",
+      "company": "QS Quest Global Markets Ltd.",
+      "source": "gulftalent_saudi-arabia",
+      "first_seen": "2026-12-22"
+    },
+    "https://www.linkedin.com/jobs/view/blockchain-developer-at-certavale-verification-llc-4504437009": {
+      "title": "Blockchain Developer",
+      "company": "CertaVale Verification LLC",
+      "source": "linkedin",
+      "first_seen": "2026-12-22"
+    },
+    "https://weworkremotely.com/remote-jobs/think-ahead-security-analyst-vulnerability-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Think Ahead: Security Analyst - Vulnerability Management",
+      "company": "Think Ahead",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-22"
+    },
+    "https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Lemon.io: Senior React Full-stack Developer",
+      "company": "Lemon.io",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-22"
+    },
+    "https://weworkremotely.com/remote-jobs/ttec-digital-senior-manager-data-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "TTEC Digital: Senior Manager, Data Engineering",
+      "company": "TTEC Digital",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-22"
+    },
+    "https://sa.linkedin.com/jobs/view/ot-cybersecurity-engineer-great-opportunity-for-saudi-nationals-at-siemens-4477593589": {
+      "title": "OT Cybersecurity Engineer - Great Opportunity for Saudi Nationals",
+      "company": "Siemens",
+      "source": "linkedin",
+      "first_seen": "2026-12-22"
+    },
+    "https://www.gulftalent.com/uae/jobs/agency-operations-manager-667945": {
+      "title": "Agency Operations Manager",
+      "company": "Space Oddity",
+      "source": "gulftalent_uae",
+      "first_seen": "2026-12-22"
     }
   },
   "applied": {
@@ -26017,6 +26077,13 @@
       "to": "info@wood.com",
       "title": "PMC Senior HSE Engineer",
       "company": "Wood"
+    },
+    "https://www.linkedin.com/jobs/view/blockchain-developer-at-certavale-verification-llc-4504437009::email": {
+      "date": "2026-12-22 22:44",
+      "via": "email",
+      "to": "dave.evanson@sedo.com",
+      "title": "Blockchain Developer",
+      "company": "CertaVale Verification LLC"
     }
   },
   "sent": {
@@ -27104,6 +27171,11 @@
       "kind": "email",
       "to": "info@wood.com",
       "date": "2026-12-21 14:57"
+    },
+    "https://www.linkedin.com/jobs/view/blockchain-developer-at-certavale-verification-llc-4504437009": {
+      "kind": "email",
+      "to": "dave.evanson@sedo.com",
+      "date": "2026-12-22 22:44"
     }
   },
   "replies": []
