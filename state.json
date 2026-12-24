@@ -24965,6 +24965,60 @@
       "company": "Focus Consulting LLC",
       "source": "jobicy",
       "first_seen": "2026-12-24"
+    },
+    "https://sa.linkedin.com/jobs/view/hse-engineer-at-confidentiel-4504208457": {
+      "title": "HSE Engineer",
+      "company": "Confidentiel",
+      "source": "linkedin",
+      "first_seen": "2026-12-24"
+    },
+    "https://iq.linkedin.com/jobs/view/environmental-and-social-e-s-engineer-onsite-at-kbr-inc-4503850056": {
+      "title": "Environmental and Social (E&S) Engineer-(Onsite)",
+      "company": "KBR, Inc.",
+      "source": "linkedin",
+      "first_seen": "2026-12-24"
+    },
+    "https://weworkremotely.com/remote-jobs/travoom-principal-blockchain-cryptocurrency-exchange-architect-rust-solana?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "Travoom: Principal Blockchain & Cryptocurrency Exchange Architect (Rust / Solana)",
+      "company": "Travoom",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-24"
+    },
+    "https://jobicy.com/jobs/171200-senior-cloud-security-engineer-2": {
+      "title": "Senior Cloud Security Engineer",
+      "company": "BetterHelp",
+      "source": "jobicy",
+      "first_seen": "2026-12-24"
+    },
+    "https://jobicy.com/jobs/171190-head-of-security-engineering-3": {
+      "title": "Head of Security Engineering",
+      "company": "BetterHelp",
+      "source": "jobicy",
+      "first_seen": "2026-12-24"
+    },
+    "https://jobicy.com/jobs/171212-account-executive-private-equity-2": {
+      "title": "Account Executive, Private Equity",
+      "company": "Juniper Square",
+      "source": "jobicy",
+      "first_seen": "2026-12-24"
+    },
+    "https://jobicy.com/jobs/171202-senior-devops-engineering-manager": {
+      "title": "Senior DevOps Engineering Manager",
+      "company": "BetterHelp",
+      "source": "jobicy",
+      "first_seen": "2026-12-24"
+    },
+    "https://jobicy.com/jobs/171234-firefox-enterprise-partnership-lead-france-2": {
+      "title": "Firefox Enterprise Partnership Lead (France)",
+      "company": "Mozilla",
+      "source": "jobicy",
+      "first_seen": "2026-12-24"
+    },
+    "https://weworkremotely.com/remote-jobs/nvidia-senior-production-engineer-object-store-dgx-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "NVIDIA: Senior Production Engineer, Object Store - DGX Cloud",
+      "company": "NVIDIA",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-24"
     }
   },
   "applied": {
@@ -26675,6 +26729,13 @@
       "to": "import@twilio.com",
       "title": "Twilio: Senior Engineer, Security Automation",
       "company": "Twilio"
+    },
+    "https://iq.linkedin.com/jobs/view/industrial-hygiene-specialist-at-wood-4505965813::email": {
+      "date": "2026-12-24 21:55",
+      "via": "email",
+      "to": "info@wood.com",
+      "title": "Industrial Hygiene Specialist",
+      "company": "Wood"
     }
   },
   "sent": {
@@ -27782,6 +27843,11 @@
       "kind": "email",
       "to": "import@twilio.com",
       "date": "2026-12-24 17:02"
+    },
+    "https://iq.linkedin.com/jobs/view/industrial-hygiene-specialist-at-wood-4505965813": {
+      "kind": "email",
+      "to": "info@wood.com",
+      "date": "2026-12-24 21:55"
     }
   },
   "replies": []
