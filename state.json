@@ -24863,6 +24863,108 @@
       "company": "Kaseya",
       "source": "jobicy",
       "first_seen": "2026-12-24"
+    },
+    "https://iq.linkedin.com/jobs/view/facilities-manager-dnata-erbil-at-dnata-4503813141": {
+      "title": "Facilities Manager, dnata Erbil",
+      "company": "dnata",
+      "source": "linkedin",
+      "first_seen": "2026-12-24"
+    },
+    "https://jobicy.com/jobs/171154-principal-engineer-enterprise-scalability": {
+      "title": "Principal Engineer, Enterprise Scalability",
+      "company": "Klaviyo",
+      "source": "jobicy",
+      "first_seen": "2026-12-24"
+    },
+    "https://jobicy.com/jobs/171144-principal-agentic-engineer-ai-ecosystem-2": {
+      "title": "Principal Agentic Engineer, AI Ecosystem",
+      "company": "Life360",
+      "source": "jobicy",
+      "first_seen": "2026-12-24"
+    },
+    "https://weworkremotely.com/remote-jobs/trm-labs-software-engineer-marketing-ai-automation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "TRM Labs: Software Engineer, Marketing AI & Automation",
+      "company": "TRM Labs",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-24"
+    },
+    "https://jobicy.com/jobs/171158-senior-sales-engineer-financial-services-2": {
+      "title": "Senior Sales Engineer, Financial Services",
+      "company": "ExtraHop",
+      "source": "jobicy",
+      "first_seen": "2026-12-24"
+    },
+    "https://jobicy.com/jobs/171166-partner-marketing-manager-4": {
+      "title": "Partner Marketing Manager",
+      "company": "Sumo Logic",
+      "source": "jobicy",
+      "first_seen": "2026-12-24"
+    },
+    "https://jobicy.com/jobs/171076-enterprise-account-manager-3": {
+      "title": "Enterprise Account Manager",
+      "company": "Procurement Sciences",
+      "source": "jobicy",
+      "first_seen": "2026-12-24"
+    },
+    "https://weworkremotely.com/remote-jobs/crowdstrike-network-development-engineer-it-cloud-infrastructure-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "CrowdStrike: Network Development Engineer, IT Cloud & Infrastructure (Remote)",
+      "company": "CrowdStrike",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-24"
+    },
+    "https://weworkremotely.com/remote-jobs/crowdstrike-devops-engineer-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "CrowdStrike: DevOps Engineer (Remote)",
+      "company": "CrowdStrike",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-24"
+    },
+    "https://jobicy.com/jobs/171145-cybersecurity-sales-engineer": {
+      "title": "Cybersecurity Sales Engineer",
+      "company": "Cyware",
+      "source": "jobicy",
+      "first_seen": "2026-12-24"
+    },
+    "https://weworkremotely.com/remote-jobs/crowdstrike-incident-response-senior-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "CrowdStrike: Incident Response Senior Consultant",
+      "company": "CrowdStrike",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-24"
+    },
+    "https://weworkremotely.com/remote-jobs/beyondtrust-cyber-defense-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "BeyondTrust: Cyber Defense Engineer",
+      "company": "BeyondTrust",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-24"
+    },
+    "https://jobicy.com/jobs/171177-senior-manager-operations-technology": {
+      "title": "Senior Manager, Operations Technology",
+      "company": "Aypa Power",
+      "source": "jobicy",
+      "first_seen": "2026-12-24"
+    },
+    "https://jobicy.com/jobs/171153-administrative-support-agent": {
+      "title": "Administrative & Support Agent",
+      "company": "Gopuff",
+      "source": "jobicy",
+      "first_seen": "2026-12-24"
+    },
+    "https://jobicy.com/jobs/171129-account-executive-commercial-accounts-2": {
+      "title": "Account Executive, Commercial Accounts",
+      "company": "Veeam Software",
+      "source": "jobicy",
+      "first_seen": "2026-12-24"
+    },
+    "https://jobicy.com/jobs/171093-staff-software-engineer-24": {
+      "title": "Staff Software Engineer",
+      "company": "Focus Consulting LLC",
+      "source": "jobicy",
+      "first_seen": "2026-12-24"
+    },
+    "https://jobicy.com/jobs/171087-senior-software-engineer-42": {
+      "title": "Senior Software Engineer",
+      "company": "Focus Consulting LLC",
+      "source": "jobicy",
+      "first_seen": "2026-12-24"
     }
   },
   "applied": {
@@ -26566,6 +26668,13 @@
       "to": "candidateaccommodations@fastly.com",
       "title": "Senior Security Architect (FedRAMP)",
       "company": "Fastly"
+    },
+    "https://weworkremotely.com/remote-jobs/twilio-senior-engineer-security-automation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs::email": {
+      "date": "2026-12-24 17:02",
+      "via": "email",
+      "to": "import@twilio.com",
+      "title": "Twilio: Senior Engineer, Security Automation",
+      "company": "Twilio"
     }
   },
   "sent": {
@@ -27668,6 +27777,11 @@
       "kind": "email",
       "to": "candidateaccommodations@fastly.com",
       "date": "2026-12-24 02:55"
+    },
+    "https://weworkremotely.com/remote-jobs/twilio-senior-engineer-security-automation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "kind": "email",
+      "to": "import@twilio.com",
+      "date": "2026-12-24 17:02"
     }
   },
   "replies": []
