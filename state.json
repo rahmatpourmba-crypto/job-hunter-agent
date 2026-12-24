@@ -24731,6 +24731,72 @@
       "company": "Fieldguide",
       "source": "jobicy",
       "first_seen": "2026-12-23"
+    },
+    "https://jobicy.com/jobs/170981-senior-security-architect-fedramp": {
+      "title": "Senior Security Architect (FedRAMP)",
+      "company": "Fastly",
+      "source": "jobicy",
+      "first_seen": "2026-12-24"
+    },
+    "https://jobicy.com/jobs/170950-sr-ai-engineer": {
+      "title": "Sr. AI Engineer",
+      "company": "6sense",
+      "source": "jobicy",
+      "first_seen": "2026-12-24"
+    },
+    "https://jobicy.com/jobs/170949-engineering-manager-infrastructure-device-trust": {
+      "title": "Engineering Manager, Infrastructure (Device Trust)",
+      "company": "1Password",
+      "source": "jobicy",
+      "first_seen": "2026-12-24"
+    },
+    "https://jobicy.com/jobs/170945-senior-manager-technical-talent-acquisition": {
+      "title": "Senior Manager, Technical Talent Acquisition",
+      "company": "1Password",
+      "source": "jobicy",
+      "first_seen": "2026-12-24"
+    },
+    "https://jobicy.com/jobs/170952-senior-developer-trust-platforms": {
+      "title": "Senior Developer, Trust Platforms",
+      "company": "1Password",
+      "source": "jobicy",
+      "first_seen": "2026-12-24"
+    },
+    "https://jobicy.com/jobs/170954-support-specialist": {
+      "title": "Support Specialist",
+      "company": "Vesta Innovations Inc.",
+      "source": "jobicy",
+      "first_seen": "2026-12-24"
+    },
+    "https://jobicy.com/jobs/170963-data-engineering-intern-2": {
+      "title": "Data Engineering Intern",
+      "company": "ANGI",
+      "source": "jobicy",
+      "first_seen": "2026-12-24"
+    },
+    "https://jobicy.com/jobs/170946-senior-director-product-management-data": {
+      "title": "Senior Director, Product Management - Data",
+      "company": "6sense",
+      "source": "jobicy",
+      "first_seen": "2026-12-24"
+    },
+    "https://jobicy.com/jobs/170953-staff-product-manager-agentic-activation": {
+      "title": "Staff Product Manager - Agentic Activation",
+      "company": "6sense",
+      "source": "jobicy",
+      "first_seen": "2026-12-24"
+    },
+    "https://jobicy.com/jobs/170934-senior-integrated-campaign-manager-corporate": {
+      "title": "Senior Integrated Campaign Manager, Corporate",
+      "company": "Panopto",
+      "source": "jobicy",
+      "first_seen": "2026-12-24"
+    },
+    "https://jobicy.com/jobs/170965-emr-platform-owner": {
+      "title": "EMR Platform Owner",
+      "company": "Metro Vein Centers",
+      "source": "jobicy",
+      "first_seen": "2026-12-24"
     }
   },
   "applied": {
@@ -26427,6 +26493,13 @@
       "to": "commercial@gulftainer.com",
       "title": "Environment, Health and Safety Manager",
       "company": "Gulftainer"
+    },
+    "https://jobicy.com/jobs/170981-senior-security-architect-fedramp::email": {
+      "date": "2026-12-24 02:55",
+      "via": "email",
+      "to": "candidateaccommodations@fastly.com",
+      "title": "Senior Security Architect (FedRAMP)",
+      "company": "Fastly"
     }
   },
   "sent": {
@@ -27524,6 +27597,11 @@
       "kind": "email",
       "to": "commercial@gulftainer.com",
       "date": "2026-12-23 17:44"
+    },
+    "https://jobicy.com/jobs/170981-senior-security-architect-fedramp": {
+      "kind": "email",
+      "to": "candidateaccommodations@fastly.com",
+      "date": "2026-12-24 02:55"
     }
   },
   "replies": []
