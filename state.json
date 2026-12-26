@@ -25349,6 +25349,114 @@
       "company": "GitLab",
       "source": "jobicy",
       "first_seen": "2026-12-26"
+    },
+    "https://jobicy.com/jobs/171665-manager-technical-account-teams-europe-2": {
+      "title": "Manager, Technical Account Teams (Europe)",
+      "company": "Socket",
+      "source": "jobicy",
+      "first_seen": "2026-12-26"
+    },
+    "https://jobicy.com/jobs/171725-senior-manager-pricing-2": {
+      "title": "Senior Manager, Pricing",
+      "company": "Tines",
+      "source": "jobicy",
+      "first_seen": "2026-12-26"
+    },
+    "https://jobicy.com/jobs/171717-staff-native-apps-engineer": {
+      "title": "Staff Native Apps Engineer",
+      "company": "FloSports, Inc.",
+      "source": "jobicy",
+      "first_seen": "2026-12-26"
+    },
+    "https://jobicy.com/jobs/171747-integrations-engineer": {
+      "title": "Integrations Engineer",
+      "company": "Eve",
+      "source": "jobicy",
+      "first_seen": "2026-12-26"
+    },
+    "https://jobicy.com/jobs/171686-senior-user-acquisition-analyst-ifit-app": {
+      "title": "Senior User Acquisition Analyst, iFIT App",
+      "company": "iFIT",
+      "source": "jobicy",
+      "first_seen": "2026-12-26"
+    },
+    "https://jobicy.com/jobs/171741-account-executive-smb-new-logo": {
+      "title": "Account Executive | SMB | New Logo",
+      "company": "Jamf",
+      "source": "jobicy",
+      "first_seen": "2026-12-26"
+    },
+    "https://jobicy.com/jobs/171746-certificate-authority-program-steward-2": {
+      "title": "Certificate Authority Program Steward",
+      "company": "Mozilla",
+      "source": "jobicy",
+      "first_seen": "2026-12-26"
+    },
+    "https://jobicy.com/jobs/171666-technical-product-manager-8": {
+      "title": "Technical Product Manager",
+      "company": "BJAK",
+      "source": "jobicy",
+      "first_seen": "2026-12-26"
+    },
+    "https://jobicy.com/jobs/171751-workforce-modernization-architect": {
+      "title": "Workforce Modernization Architect",
+      "company": "Career Team",
+      "source": "jobicy",
+      "first_seen": "2026-12-26"
+    },
+    "https://jobicy.com/jobs/171723-senior-project-manager-4": {
+      "title": "Senior Project Manager",
+      "company": "Career Team",
+      "source": "jobicy",
+      "first_seen": "2026-12-26"
+    },
+    "https://jobicy.com/jobs/171716-general-manager-ai-test-evaluation-products": {
+      "title": "General Manager, AI Test & Evaluation Products",
+      "company": "CoVar",
+      "source": "jobicy",
+      "first_seen": "2026-12-26"
+    },
+    "https://jobicy.com/jobs/171695-sr-data-platform-engineer-2": {
+      "title": "Sr Data Platform Engineer",
+      "company": "Dataiku",
+      "source": "jobicy",
+      "first_seen": "2026-12-26"
+    },
+    "https://jobicy.com/jobs/171670-lead-engineer-philippines": {
+      "title": "Lead Engineer (Philippines)",
+      "company": "BJAK",
+      "source": "jobicy",
+      "first_seen": "2026-12-26"
+    },
+    "https://jobicy.com/jobs/171668-principal-software-engineer-4": {
+      "title": "Principal Software Engineer",
+      "company": "BJAK",
+      "source": "jobicy",
+      "first_seen": "2026-12-26"
+    },
+    "https://jobicy.com/jobs/171749-contract-senior-software-engineer-firefox-2": {
+      "title": "Contract Senior Software Engineer, Firefox",
+      "company": "Mozilla",
+      "source": "jobicy",
+      "first_seen": "2026-12-26"
+    },
+    "https://jobicy.com/jobs/171739-quality-manager": {
+      "title": "Quality Manager",
+      "company": "Welo Global",
+      "source": "jobicy",
+      "first_seen": "2026-12-26"
+    },
+    "https://jobicy.com/jobs/171730-strategic-sourcing-lead": {
+      "title": "Strategic Sourcing Lead",
+      "company": "Halter",
+      "source": "jobicy",
+      "first_seen": "2026-12-26"
+    },
+    "https://jobicy.com/jobs/171708-sr-professional-services-engagement-manager": {
+      "title": "Sr Professional Services Engagement Manager",
+      "company": "Ping Identity",
+      "source": "jobicy",
+      "first_seen": "2026-12-26"
     }
   },
   "applied": {
@@ -27066,6 +27174,13 @@
       "to": "info@wood.com",
       "title": "Industrial Hygiene Specialist",
       "company": "Wood"
+    },
+    "https://weworkremotely.com/remote-jobs/veracode-ai-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs::email": {
+      "date": "2026-12-26 08:30",
+      "via": "email",
+      "to": "careers@veracode.com",
+      "title": "Veracode: AI Security Engineer",
+      "company": "Veracode"
     }
   },
   "sent": {
@@ -28178,6 +28293,11 @@
       "kind": "email",
       "to": "info@wood.com",
       "date": "2026-12-24 21:55"
+    },
+    "https://weworkremotely.com/remote-jobs/veracode-ai-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "kind": "email",
+      "to": "careers@veracode.com",
+      "date": "2026-12-26 08:30"
     }
   },
   "replies": []
