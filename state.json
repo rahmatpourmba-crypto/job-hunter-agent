@@ -25619,6 +25619,48 @@
       "company": "VaporVM",
       "source": "linkedin",
       "first_seen": "2026-12-26"
+    },
+    "https://ae.linkedin.com/jobs/view/specialist-hse-engineer-at-kbr-inc-4503889365": {
+      "title": "Specialist HSE Engineer",
+      "company": "KBR, Inc.",
+      "source": "linkedin",
+      "first_seen": "2026-12-26"
+    },
+    "https://jobicy.com/jobs/171840-insight-channel-sales-engineer": {
+      "title": "Insight Channel Sales Engineer",
+      "company": "Commvault",
+      "source": "jobicy",
+      "first_seen": "2026-12-26"
+    },
+    "https://jobicy.com/jobs/171825-staff-qe-mobile-2": {
+      "title": "Staff QE, Mobile",
+      "company": "AlphaSense",
+      "source": "jobicy",
+      "first_seen": "2026-12-26"
+    },
+    "https://jobicy.com/jobs/171862-technical-support-engineer-apac-3": {
+      "title": "Technical Support Engineer, APAC",
+      "company": "Jamf",
+      "source": "jobicy",
+      "first_seen": "2026-12-26"
+    },
+    "https://jobicy.com/jobs/171859-presales-engineer-german-speaker": {
+      "title": "Presales Engineer (German speaker)",
+      "company": "Twilio",
+      "source": "jobicy",
+      "first_seen": "2026-12-26"
+    },
+    "https://jobicy.com/jobs/171857-presales-architect-3": {
+      "title": "Presales Architect",
+      "company": "Twilio",
+      "source": "jobicy",
+      "first_seen": "2026-12-26"
+    },
+    "https://jobicy.com/jobs/171845-analytics-engineer-7": {
+      "title": "Analytics Engineer",
+      "company": "Solace",
+      "source": "jobicy",
+      "first_seen": "2026-12-26"
     }
   },
   "applied": {
