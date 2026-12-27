@@ -25973,6 +25973,78 @@
       "company": "Core42",
       "source": "linkedin",
       "first_seen": "2026-12-27"
+    },
+    "https://sa.linkedin.com/jobs/view/environmental-health-safety-engineer-at-saint-gobain-gcc-4504744222": {
+      "title": "Environmental Health Safety Engineer",
+      "company": "Saint-Gobain GCC",
+      "source": "linkedin",
+      "first_seen": "2026-12-27"
+    },
+    "https://jobicy.com/jobs/172135-member-of-technical-staff-security-eng": {
+      "title": "Member of Technical Staff - Security Eng.",
+      "company": "Prime Intellect",
+      "source": "jobicy",
+      "first_seen": "2026-12-27"
+    },
+    "https://jobicy.com/jobs/172151-national-real-estate-practice-leader-2": {
+      "title": "National Real Estate Practice Leader",
+      "company": "IMA Financial Group",
+      "source": "jobicy",
+      "first_seen": "2026-12-27"
+    },
+    "https://jobicy.com/jobs/172156-personal-lines-account-manager-2": {
+      "title": "Personal Lines Account Manager",
+      "company": "IMA Financial Group",
+      "source": "jobicy",
+      "first_seen": "2026-12-27"
+    },
+    "https://jobicy.com/jobs/172109-security-engineer-offensive-security-3": {
+      "title": "Security Engineer, Offensive Security",
+      "company": "Dropbox",
+      "source": "jobicy",
+      "first_seen": "2026-12-27"
+    },
+    "https://jobicy.com/jobs/172163-staff-software-engineer-revenue-intelligence-2": {
+      "title": "Staff Software Engineer - Revenue Intelligence",
+      "company": "Cloudbeds",
+      "source": "jobicy",
+      "first_seen": "2026-12-27"
+    },
+    "https://jobicy.com/jobs/172162-accounting-specialist-thailand": {
+      "title": "Accounting Specialist - Thailand",
+      "company": "Cloudbeds",
+      "source": "jobicy",
+      "first_seen": "2026-12-27"
+    },
+    "https://jobicy.com/jobs/172131-sr-site-reliability-engineer-2": {
+      "title": "Sr. Site Reliability Engineer",
+      "company": "Serve Robotics",
+      "source": "jobicy",
+      "first_seen": "2026-12-27"
+    },
+    "https://jobicy.com/jobs/172130-lead-engineer-us": {
+      "title": "Lead Engineer (US)",
+      "company": "BJAK",
+      "source": "jobicy",
+      "first_seen": "2026-12-27"
+    },
+    "https://jobicy.com/jobs/172123-senior-solutions-architect-singapore-2": {
+      "title": "Senior Solutions Architect (Singapore)",
+      "company": "GitLab",
+      "source": "jobicy",
+      "first_seen": "2026-12-27"
+    },
+    "https://jobicy.com/jobs/172122-senior-solutions-architect-6": {
+      "title": "Senior Solutions Architect",
+      "company": "GitLab",
+      "source": "jobicy",
+      "first_seen": "2026-12-27"
+    },
+    "https://jobicy.com/jobs/172118-lead-customer-advocacy-manager-apj-2": {
+      "title": "Lead Customer Advocacy Manager, APJ",
+      "company": "GitLab",
+      "source": "jobicy",
+      "first_seen": "2026-12-27"
     }
   },
   "applied": {
@@ -27697,6 +27769,13 @@
       "to": "careers@veracode.com",
       "title": "Veracode: AI Security Engineer",
       "company": "Veracode"
+    },
+    "https://sa.linkedin.com/jobs/view/environmental-health-safety-engineer-at-saint-gobain-gcc-4504744222::email": {
+      "date": "2026-12-27 16:49",
+      "via": "email",
+      "to": "1800callgcc@gcc.com",
+      "title": "Environmental Health Safety Engineer",
+      "company": "Saint-Gobain GCC"
     }
   },
   "sent": {
@@ -28814,6 +28893,11 @@
       "kind": "email",
       "to": "careers@veracode.com",
       "date": "2026-12-26 08:30"
+    },
+    "https://sa.linkedin.com/jobs/view/environmental-health-safety-engineer-at-saint-gobain-gcc-4504744222": {
+      "kind": "email",
+      "to": "1800callgcc@gcc.com",
+      "date": "2026-12-27 16:49"
     }
   },
   "replies": []
