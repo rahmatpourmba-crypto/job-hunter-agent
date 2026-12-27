@@ -1,37 +1,41 @@
 [
   {
     "source": "linkedin",
-    "title": "Senior Officer – Digital Asset, Blockchain & Application Web3 Security Assurance",
-    "company": "TAT IT Technolgies",
-    "location": "Dubai, Dubai, United Arab Emirates",
-    "url": "https://ae.linkedin.com/jobs/view/senior-officer-%E2%80%93-digital-asset-blockchain-application-web3-security-assurance-at-tat-it-technolgies-4502330696",
-    "description": "urgent requirement for Senior Officer – Digital Asset, Blockchain & Application Web3 Security Assurance is required for our banking clients in Dubai Experience on Web2 AppSec, API, Cloud & Penetration: DevSecOps (SAST/DAST/SCA), IAM/PAM, cloud security, and penetration testing/vulnerability management (Burp Suite, OWASP) is MUST Experience on Web3, Blockchain & Smart Contract Security Smart contract/dApp/blockchain security reviews, on-chain flaws (reentrancy, oracle/bridge, MEV), Solidity/EVM (Rust), Foundry/Hardhat, Slither/Mythril/Tenderly is MUST Experience on Custody, Wallet & Key Management Security: Security reviews of MPC/multi-sig/hardware wallets, HSMs, key lifecycles, custody platforms, and node/RPC endpoints is MUST Experience on Security assessments, threat modeling, Web3 incident response, blockchain data privacy is MUST We are seeking a Senior Officer – Digital Assets, Application & Web3 Security Assurance to strengthen security, risk assurance, and privacy across our blockchain, digital-asset, Web3, and application environments. Operating within the Information Security & Data Privacy function, this role protects the stack from web, mobile, API, and cloud layers through to wallets, keys, smart contracts, and on-chain integrations, while supporting broader application security reviews. Role Focus: This is a security assessment, penetration testing, risk, and assurance role—not a software developer or pure systems architect role. Candidates with hands-on security assessment experience at blockchain security or auditing firms are strongly preferred. Web3 & Digital Asset Security Governance and Risk Perform threat modeling and security architecture reviews across web, mobile, API, cloud, and Web3-connected front-end applications. Embed DevSecOps controls—including SAST, SCA, DAST, secrets scanning, and supply-chain checks—into build pipelines. Coordinate and validate web, API, and mobile penetration tests aligned with OWASP Top 10, OWASP API Security Top 10, and OWASP MASVS. Review IAM, PAM, MFA, and session/token controls across digital channels and admin consoles, manage vulnerability triage/SLAs, and support broader application security reviews. Technical Security Assurance (Web3 & Blockchain) Review security across blockchain applications, dApps, APIs, wallets, custody platforms, bridges, oracles, and cloud-hosted Web3 infrastructure. Conduct, coordinate, or review smart-contract security assessments, code reviews, penetration tests, and external audit findings, then validate remediation of smart-contract flaws, insecure wallet integrations, exposed secrets, access-control gaps, and transaction-signing risks. Establish secure practices for cryptographic key generation, storage, rotation, recovery, signing, multi-signature setups, and HSMs, and harden nodes, RPC endpoints, indexing services, CI/CD pipelines, repositories, and cloud infrastructure. Enforce smart-contract pre-deployment security gates, including independent audit sign-off, upgradeability/admin-key controls, timelocks, and emergency pause mechanisms. Security Monitoring, Incident Response & Privacy Monitor emerging Web3 threats (wallet compromise, phishing, malicious contracts, rug pulls, oracle manipulation, bridge exploits, transaction-simulation attacks, key theft) and support alerting on blockchain transactions, privileged wallet activity, abnormal fund movements, and suspicious contract interactions. Participate in incident response, tabletop exercises, containment, recovery, and post-incident reviews, and maintain playbooks for compromised keys, unauthorized transactions, contract exploits, and protocol incidents. Perform due diligence and assurance on custody providers, MPC/multi-sig wallet platforms, node/RPC providers, oracles, and smart-contract audit firms, and report security metrics to governance committees. Partner with Data Privacy to assess blockchain privacy risks (wallet identifiers, decentralized identity, immutable records, cross-border transfers, public-ledger transparency), enforce privacy-by-design and security-by-design, and maintain audit-ready documentation aligned with ISO 27001, NIST CSF/Privacy, OWASP, and SOC 2. Core Experience (Mandatory) 5+ years in information security, cybersecurity, IT risk, application security, or cloud security. 3+ years of hands-on experience in application, API, or cloud security. 2+ years of hands-on experience in blockchain, digital assets, smart contracts, dApps, wallet security, or Web3 infrastructure. Proven track record conducting or supporting security reviews, risk assessments, threat modeling, penetration testing, or security architecture assessments. Preferred Background (Strongly Preferred): Hands-on security assessment experience at blockchain security or auditing firms (as well as banking/BFSI/FinTech transitions into Web3/digital assets). Technical & Domain Skills (Mandatory) Strong command of IAM, cryptography, secure SDLC, vulnerability management, incident response, third-party risk, and blockchain fundamentals (keys, signing, consensus, wallets, token standards, smart contracts, decentralized protocols). Deep knowledge of smart-contract vulnerabilities (reentrancy, access-control flaws, integer/logic errors, oracle risks, front-running/MEV, bridge flaws) and custody/wallet/key tooling (custody platforms, multi-sig/hardware wallets, HSMs, KMS). Hands-on experience with Web3 tooling (Solidity/EVM, ideally Rust, Foundry/Hardhat, Slither, Echidna, Mythril, Tenderly) and Web2 tooling (Burp Suite, SAST/DAST, CSPM), plus blockchain data-privacy implications. Familiarity with ISO 27001, NIST CSF, NIST Privacy Framework, OWASP, SOC 2, and Secure SDLC. Skills: digital,security,blockchain",
-    "published": "2026-12-17",
-    "remote": false,
+    "title": "Blockchain Developer",
+    "company": "CertaVale Verification LLC",
+    "location": "Houston, TX",
+    "url": "https://www.linkedin.com/jobs/view/blockchain-developer-at-certavale-verification-llc-4504437009",
+    "description": "Company Description CertaVale Verification LLC specializes in building and maintaining blockchain projects, supported by an in-house Web3 team that manages smart contracts, protocol upkeep, and coin listing readiness. The company works across Ethereum, major Layer 2 networks, BNB Chain, and Solana, providing exposure to a broad ecosystem of decentralized technologies. CertaVale offers end-to-end support, from architecture reviews and security considerations to live mainnet operations. Team members collaborate closely with clients and internal stakeholders to deliver reliable, scalable, and compliant blockchain solutions that are ready for production environments. Role Description This is a remote Blockchain Developer role. The Blockchain Developer will design, implement, and maintain smart contracts and blockchain-based applications across multiple networks, ensuring secure and efficient on-chain logic. Daily responsibilities include collaborating with product and engineering teams, reviewing architecture, writing and testing back-end services that integrate with blockchain nodes, and monitoring protocol performance in testnet and mainnet environments. The role also involves investigating and resolving issues, optimizing gas usage and transaction flows, and staying current with emerging Web3 standards and best practices. Qualifications Candidates should possess strong Blockchain and Cryptocurrency skills, including experience with major chains such as Ethereum, L2s, BNB Chain, and Solana. Candidates should possess practical Back-End Web Development and Software Development skills, with proficiency in at least one modern programming language (e.g., JavaScript/TypeScript, Go, Rust, or Python). Candidates should possess solid Cryptography knowledge relevant to blockchain protocols, smart contract security, and secure transaction handling. Candidates should possess experience with smart contract development frameworks and tools (e.g., Solidity, Hardhat, Truffle, Anchor, or similar). Candidates should possess familiarity with APIs, REST/GraphQL services, and integrating back-end systems with blockchain infrastructure. Candidates should possess strong problem-solving skills, the ability to debug complex distributed systems, and attention to security best practices. Relevant bachelor’s degree in Computer Science, Engineering, or a related technical field, or equivalent practical experience. Experience working in remote, distributed teams and clear written and verbal communication skills are beneficial.",
+    "published": "2026-12-22",
+    "remote": true,
     "currency": null,
     "salary_min": null,
     "salary_max": null,
-    "score": 19,
+    "score": 13,
     "title_hits": [
-      "blockchain",
-      "web3",
-      "security"
+      "blockchain"
     ],
     "desc_hits": [
       "solidity",
       "smart contract",
-      "smart-contract",
+      "web3",
+      "ethereum",
       "crypto",
-      "token",
-      "audit",
+      "security",
       "hardhat",
-      "foundry"
+      "truffle"
     ],
-    "gulf_onsite": true,
+    "gulf_onsite": false,
     "salary_ok": false,
     "salary_str": "",
-    "emails": [],
-    "phones": []
+    "emails": [
+      "dave.evanson@sedo.com"
+    ],
+    "phones": [
+      "+18572091807"
+    ],
+    "emails_source": "verification.com",
+    "about": " ![Image 1](https://verification.com/assets/images/image02.png?v=ad8febfe) ## The ultra premium domain ## is for sale! **Please contact: Dave Evanson, Senior Broker at Sedo** * [dave.evanson@sedo.com](mailto:dave.evanson"
   },
   {
     "source": "jobicy",
@@ -348,6 +352,31 @@
     "phones": []
   },
   {
+    "source": "linkedin",
+    "title": "Senior Officer – Digital Asset, Blockchain & Application Web3 Security Assurance",
+    "company": "TAT IT Technolgies",
+    "location": "Dubai, Dubai, United Arab Emirates",
+    "url": "https://ae.linkedin.com/jobs/view/senior-officer-%E2%80%93-digital-asset-blockchain-application-web3-security-assurance-at-tat-it-technolgies-4502330696",
+    "description": "",
+    "published": "2026-12-17",
+    "remote": false,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 9,
+    "title_hits": [
+      "blockchain",
+      "web3",
+      "security"
+    ],
+    "desc_hits": [],
+    "gulf_onsite": true,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [],
+    "phones": []
+  },
+  {
     "source": "jobicy",
     "title": "Solutions Architect, Onchain Compliance - EMEA",
     "company": "TRM Labs",
@@ -616,31 +645,6 @@
     "url": "https://weworkremotely.com/remote-jobs/coinbase-security-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
     "description": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. Security Engineer, Cloud Security Coinbase’s Cloud Security team protects the cloud and compute platforms that power our applications. In this role, you’ll build security controls and help engineering teams design and operate secure systems. You’ll review cloud configurations and architecture, turn security requirements into automated policies, and build guardrails that make Coinbase’s platforms secure by default. Your work will support Coinbase’s mission to increase economic freedom in the world. What you’ll do Develop threat models for standard cloud and compute architectures to identify security risks. Apply Google Cloud (GCP) security best practices to recommend fixes and help prioritize new security controls. Review configuration changes and write automated policies that flag deviations from security requirements. Build guardrails that make cloud and compute platforms secure by default. Develop automation for threat detection, incident containment, and network access management. Partner with engineering teams to review proposed cloud and compute architecture changes and recommend practical security improvements. What we look for in you At least 2 years of cloud security experience, with deep hands-on expertise in Google Cloud. Ability to help align security controls across Google Cloud and Amazon Web Services (AWS). Ability to deploy cloud infrastructure with Terraform and build automation or guardrails in Go. Ability to make progress when requirements are unclear, prioritize work, and deliver results. Ability to use generative AI responsibly, with human review of outputs, and measure its impact on efficiency, cost, or quality. Nice to haves Experience writing Rego policies for Open Policy Agent (OPA) or using a similar policy-as-code tool. Experience with cloud security or asset inventory tools such as Wiz or Google Cloud Asset Inventory. A cloud security certification such as AWS Certified Security – Specialty or Google Cloud Professional Cloud Security Engineer. Before posting: Confirm the approved title and level, eligible hiring locations and work arrangement, and any required pay, bonus, equity, or benefits disclosures. Use the current Coinbase posting language for equal opportunity, accommodations, candidate privacy, and any applicable AI-in-hiring notice. The generative AI qualification above describes how someone would do the job; it does not replace a candidate-facing hiring disclosure. #P79345 Pay Transparency Notice: Base salary varies by location (see range below). Total compensation may also include equity and bonus eligibility, and benefits (medical, dental, vision, 401(k)). Annual base salary range (excluding equity and bonus): $152,405 — $179,300 USD Application Limit: Candidates may submit a maximum of 3 applications within a 6-month period. Equal Opportunity Employer: Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws. US Applicants: View Employee Rights , Know Your Rights , and E-Verify Notice of Participation. Accommodations: If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com. Need screen reading technology? Click here to download a free compatible screen reader and view the tutorial . Data Privacy & Arbitration: By submitting your application, you agree to our Candidate Privacy Notice . US applicants: By submitting your application, you agree to Arbitration of Disputes . To apply: https://weworkremotely.com/remote-jobs/coinbase-security-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
     "published": "Sat, 12 Dec 2026",
-    "remote": true,
-    "currency": null,
-    "salary_min": 152405,
-    "salary_max": 179300,
-    "score": 8,
-    "title_hits": [
-      "security"
-    ],
-    "desc_hits": [
-      "crypto"
-    ],
-    "gulf_onsite": false,
-    "salary_ok": true,
-    "salary_str": "$152,405-$179,300",
-    "emails": [],
-    "phones": []
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Coinbase: Security Engineer, Corporate Security",
-    "company": "Coinbase",
-    "location": "Remote",
-    "url": "https://weworkremotely.com/remote-jobs/coinbase-security-engineer-corporate-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "description": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. Coinbase Corporate Security (CorpSec) is seeking a Security Engineer to build and maintain security controls that protect corporate infrastructure, user devices, enterprise applications, and network communications. You'll partner closely with IT and engineering teams to identify risks and ship tailored solutions that keep users secure without introducing unnecessary friction, directly protecting Coinbase's most sensitive data and critical assets. What you'll do: Design, implement, and maintain security solutions to harden Coinbase's macOS, Chromebook, and mobile endpoints, focusing on secure configurations, compliance, threat detection, and user experience. Perform security reviews on enterprise systems and software that enable user productivity across the corporate environment. Collaborate with cross-functional partners to integrate endpoint and SaaS security into broader corporate engineering initiatives. Identify and close data exfiltration paths introduced by local AI agents and developer tooling (e.g., coding assistants, LLM harnesses) running on corporate endpoints. Provide technical guidance and code review support to engineers on the CorpSec team, raising the security bar across the organization. Required Skills and Experience: 3+ years of experience in security engineering, with at least 2 years securing macOS or similar user endpoints in an enterprise environment. Proven ability to write production code (services, integrations, automations) that supports corporate infrastructure security. Experience scoping, prioritizing, and shipping security projects end-to-end with minimal direction in fast-moving environments. Familiarity with device trust, zero trust network access, or endpoint communication security products (e.g., Cloudflare, Prisma Access, Zscaler). Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality. Position ID: P78687 #LI-Remote Pay Transparency Notice: Base salary varies by location (see range below). Total compensation may also include equity and bonus eligibility, and benefits (medical, dental, vision, 401(k)). Annual base salary range (excluding equity and bonus): $152,405 — $179,300 USD Application Limit: Candidates may submit a maximum of 3 applications within a 6-month period. Equal Opportunity Employer: Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws. US Applicants: View Employee Rights , Know Your Rights , and E-Verify Notice of Participation. Accommodations: If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com. Need screen reading technology? Click here to download a free compatible screen reader and view the tutorial . Data Privacy & Arbitration: By submitting your application, you agree to our Candidate Privacy Notice . US applicants: By submitting your application, you agree to Arbitration of Disputes . To apply: https://weworkremotely.com/remote-jobs/coinbase-security-engineer-corporate-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "published": "Tue, 08 Dec 2026",
     "remote": true,
     "currency": null,
     "salary_min": 152405,
