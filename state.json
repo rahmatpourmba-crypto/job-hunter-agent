@@ -26045,6 +26045,90 @@
       "company": "GitLab",
       "source": "jobicy",
       "first_seen": "2026-12-27"
+    },
+    "https://sa.linkedin.com/jobs/view/ehs-professional-omterra-dammam-ksa-at-omterra-4505536183": {
+      "title": "EHS Professional - Omterra, Dammam KSA",
+      "company": "Omterra",
+      "source": "linkedin",
+      "first_seen": "2026-12-27"
+    },
+    "https://jobicy.com/jobs/172189-autonomous-systems-security-engineer": {
+      "title": "Autonomous Systems Security Engineer",
+      "company": "Anthropic",
+      "source": "jobicy",
+      "first_seen": "2026-12-27"
+    },
+    "https://jobicy.com/jobs/172183-sr-manager-enterprise-data-platform-governance-2": {
+      "title": "Sr Manager, Enterprise Data Platform & Governance",
+      "company": "Kestra Medical Technologies, Inc.",
+      "source": "jobicy",
+      "first_seen": "2026-12-27"
+    },
+    "https://weworkremotely.com/remote-jobs/clickhouse-senior-cloud-platform-engineer-control-plane?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "ClickHouse: Senior Cloud Platform Engineer - Control Plane",
+      "company": "ClickHouse",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-27"
+    },
+    "https://jobicy.com/jobs/172215-head-of-sales-enablement": {
+      "title": "Head of Sales Enablement",
+      "company": "brightwheel",
+      "source": "jobicy",
+      "first_seen": "2026-12-27"
+    },
+    "https://jobicy.com/jobs/172180-business-development-manager-field-service": {
+      "title": "Business Development Manager, Field Service",
+      "company": "Geotab",
+      "source": "jobicy",
+      "first_seen": "2026-12-27"
+    },
+    "https://jobicy.com/jobs/172220-senior-product-designer-design-systems-2": {
+      "title": "Senior Product Designer, Design Systems",
+      "company": "Oscar",
+      "source": "jobicy",
+      "first_seen": "2026-12-27"
+    },
+    "https://jobicy.com/jobs/172231-technical-recruiter-engineering": {
+      "title": "Technical Recruiter - Engineering",
+      "company": "TRM Labs",
+      "source": "jobicy",
+      "first_seen": "2026-12-27"
+    },
+    "https://jobicy.com/jobs/172213-hris-technical-administrator": {
+      "title": "HRIS Technical Administrator",
+      "company": "CAI",
+      "source": "jobicy",
+      "first_seen": "2026-12-27"
+    },
+    "https://jobicy.com/jobs/172226-customer-success-architect-4": {
+      "title": "Customer Success Architect",
+      "company": "GitLab",
+      "source": "jobicy",
+      "first_seen": "2026-12-27"
+    },
+    "https://jobicy.com/jobs/172234-senior-manager-of-cx-enablement": {
+      "title": "Senior Manager of CX Enablement",
+      "company": "Imprint",
+      "source": "jobicy",
+      "first_seen": "2026-12-27"
+    },
+    "https://jobicy.com/jobs/172214-founding-engineer-3": {
+      "title": "Founding Engineer",
+      "company": "3Y Health",
+      "source": "jobicy",
+      "first_seen": "2026-12-27"
+    },
+    "https://jobicy.com/jobs/172207-full-stack-engineer-16": {
+      "title": "Full Stack Engineer",
+      "company": "3Y Health",
+      "source": "jobicy",
+      "first_seen": "2026-12-27"
+    },
+    "https://jobicy.com/jobs/172195-senior-azure-platform-devops-engineer-2": {
+      "title": "Senior Azure Platform / DevOps Engineer",
+      "company": "Makai Labs",
+      "source": "jobicy",
+      "first_seen": "2026-12-27"
     }
   },
   "applied": {
