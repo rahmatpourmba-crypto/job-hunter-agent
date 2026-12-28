@@ -26267,6 +26267,192 @@
       "company": "mTransform",
       "source": "linkedin",
       "first_seen": "2026-12-28"
+    },
+    "https://sa.linkedin.com/jobs/view/health-safety-environment-officer-at-sameer-al-marzouki-engineering-consultants-4506809177": {
+      "title": "Health Safety Environment Officer",
+      "company": "Sameer Al-Marzouki Engineering Consultants",
+      "source": "linkedin",
+      "first_seen": "2026-12-28"
+    },
+    "https://ae.linkedin.com/jobs/view/senior-engineer-hse-at-adnoc-drilling-4501964234": {
+      "title": "Senior Engineer, HSE",
+      "company": "ADNOC Drilling",
+      "source": "linkedin",
+      "first_seen": "2026-12-28"
+    },
+    "https://sa.linkedin.com/jobs/view/health-safety-engineer-at-2p-perfect-presentation-4504792257": {
+      "title": "Health Safety Engineer",
+      "company": "2P Perfect Presentation",
+      "source": "linkedin",
+      "first_seen": "2026-12-28"
+    },
+    "https://jobicy.com/jobs/172456-sr-security-engineer-penetration-testing-2": {
+      "title": "Sr. Security Engineer (Penetration Testing)",
+      "company": "CertiK",
+      "source": "jobicy",
+      "first_seen": "2026-12-28"
+    },
+    "https://jobicy.com/jobs/172471-staff-platform-security-engineer-security-2": {
+      "title": "Staff Platform Security Engineer (Security)",
+      "company": "Phantom",
+      "source": "jobicy",
+      "first_seen": "2026-12-28"
+    },
+    "https://jobicy.com/jobs/172414-background-investigator-3": {
+      "title": "Background Investigator",
+      "company": "CertiK",
+      "source": "jobicy",
+      "first_seen": "2026-12-28"
+    },
+    "https://jobicy.com/jobs/172495-principal-engineer-cloud-security": {
+      "title": "Principal Engineer, Cloud Security",
+      "company": "Twilio",
+      "source": "jobicy",
+      "first_seen": "2026-12-28"
+    },
+    "https://jobicy.com/jobs/172396-sr-application-security-engineer-3": {
+      "title": "Sr. Application Security Engineer",
+      "company": "Prosper",
+      "source": "jobicy",
+      "first_seen": "2026-12-28"
+    },
+    "https://jobicy.com/jobs/172477-mission-integration-engineer-platform": {
+      "title": "Mission Integration Engineer, Platform",
+      "company": "webAI",
+      "source": "jobicy",
+      "first_seen": "2026-12-28"
+    },
+    "https://jobicy.com/jobs/172492-machine-learning-engineer-l3": {
+      "title": "Machine Learning Engineer L3",
+      "company": "Twilio",
+      "source": "jobicy",
+      "first_seen": "2026-12-28"
+    },
+    "https://jobicy.com/jobs/172485-creative-operations-manager-2": {
+      "title": "Creative Operations Manager",
+      "company": "Phantom",
+      "source": "jobicy",
+      "first_seen": "2026-12-28"
+    },
+    "https://jobicy.com/jobs/172481-brand-designer-3": {
+      "title": "Brand Designer",
+      "company": "Phantom",
+      "source": "jobicy",
+      "first_seen": "2026-12-28"
+    },
+    "https://jobicy.com/jobs/172496-principal-manager-procurement-enablement-contingent-workforce": {
+      "title": "Principal Manager, Procurement Enablement & Contingent Workforce",
+      "company": "Twilio",
+      "source": "jobicy",
+      "first_seen": "2026-12-28"
+    },
+    "https://jobicy.com/jobs/172508-manager-identity-and-access-management": {
+      "title": "Manager, Identity and Access Management",
+      "company": "Rush Street Interactive",
+      "source": "jobicy",
+      "first_seen": "2026-12-28"
+    },
+    "https://jobicy.com/jobs/172490-machine-learning-engineer-l2": {
+      "title": "Machine Learning Engineer L2",
+      "company": "Twilio",
+      "source": "jobicy",
+      "first_seen": "2026-12-28"
+    },
+    "https://jobicy.com/jobs/172463-director-professional-services-technical-architects": {
+      "title": "Director, Professional Services Technical Architects",
+      "company": "GitLab",
+      "source": "jobicy",
+      "first_seen": "2026-12-28"
+    },
+    "https://jobicy.com/jobs/172521-senior-ai-product-engineer-2": {
+      "title": "Senior AI Product Engineer",
+      "company": "webAI",
+      "source": "jobicy",
+      "first_seen": "2026-12-28"
+    },
+    "https://jobicy.com/jobs/172517-forward-deployed-software-engineer": {
+      "title": "Forward Deployed Software Engineer",
+      "company": "webAI",
+      "source": "jobicy",
+      "first_seen": "2026-12-28"
+    },
+    "https://jobicy.com/jobs/172512-embedded-systems-engineer": {
+      "title": "Embedded Systems Engineer",
+      "company": "webAI",
+      "source": "jobicy",
+      "first_seen": "2026-12-28"
+    },
+    "https://jobicy.com/jobs/172493-manager-software-engineering-3": {
+      "title": "Manager, Software Engineering",
+      "company": "Twilio",
+      "source": "jobicy",
+      "first_seen": "2026-12-28"
+    },
+    "https://jobicy.com/jobs/172497-principal-product-learning-development": {
+      "title": "Principal, Product Learning & Development",
+      "company": "Twilio",
+      "source": "jobicy",
+      "first_seen": "2026-12-28"
+    },
+    "https://jobicy.com/jobs/172455-director-ecosystem-operations": {
+      "title": "Director, Ecosystem Operations",
+      "company": "GitLab",
+      "source": "jobicy",
+      "first_seen": "2026-12-28"
+    },
+    "https://jobicy.com/jobs/165142-principal-product-manager-revenue-cycle-management": {
+      "title": "Principal Product Manager, Revenue Cycle Management",
+      "company": "PointClickCare",
+      "source": "jobicy",
+      "first_seen": "2026-12-28"
+    },
+    "https://jobicy.com/jobs/172389-data-scientist-credit-risk-analytics-sr-level-open-2": {
+      "title": "Data Scientist, Credit Risk Analytics (Sr. level open)",
+      "company": "Prosper",
+      "source": "jobicy",
+      "first_seen": "2026-12-28"
+    },
+    "https://jobicy.com/jobs/172509-senior-solution-architect-united-states": {
+      "title": "Senior Solution Architect - United States",
+      "company": "JumpCloud",
+      "source": "jobicy",
+      "first_seen": "2026-12-28"
+    },
+    "https://jobicy.com/jobs/172503-partner-sales-manager-united-states": {
+      "title": "Partner Sales Manager - United States",
+      "company": "JumpCloud",
+      "source": "jobicy",
+      "first_seen": "2026-12-28"
+    },
+    "https://jobicy.com/jobs/172470-customer-platform-architect-singapore": {
+      "title": "Customer Platform Architect - Singapore",
+      "company": "Filigran",
+      "source": "jobicy",
+      "first_seen": "2026-12-28"
+    },
+    "https://weworkremotely.com/remote-jobs/system-one-software-qa-test-automation-engineer-2-positions-100-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "System One: Software QA / Test Automation Engineer - 2 positions - 100% remote",
+      "company": "System One",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-28"
+    },
+    "https://jobicy.com/jobs/172444-staff-technical-program-manager-3": {
+      "title": "Staff Technical Program Manager",
+      "company": "AlphaSense",
+      "source": "jobicy",
+      "first_seen": "2026-12-28"
+    },
+    "https://jobicy.com/jobs/172513-senior-technical-program-manager-data-center-infrastructure-delivery-2": {
+      "title": "Senior Technical Program Manager - Data Center Infrastructure Delivery",
+      "company": "Lambda",
+      "source": "jobicy",
+      "first_seen": "2026-12-28"
+    },
+    "https://jobicy.com/jobs/172472-senior-technical-product-marketing-manager-2": {
+      "title": "Senior Technical Product Marketing Manager",
+      "company": "webAI",
+      "source": "jobicy",
+      "first_seen": "2026-12-28"
     }
   },
   "applied": {
