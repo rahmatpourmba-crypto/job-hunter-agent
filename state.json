@@ -26609,6 +26609,96 @@
       "company": "Orcrist Technologies",
       "source": "jobicy",
       "first_seen": "2026-12-29"
+    },
+    "https://jobicy.com/jobs/172918-director-of-security-engineering": {
+      "title": "Director of Security Engineering",
+      "company": "Everlywell",
+      "source": "jobicy",
+      "first_seen": "2026-12-29"
+    },
+    "https://jobicy.com/jobs/172930-senior-software-engineer-backend-analytics-engineering-eu": {
+      "title": "Senior Software Engineer, Backend (Analytics Engineering EU)",
+      "company": "Affirm",
+      "source": "jobicy",
+      "first_seen": "2026-12-29"
+    },
+    "https://jobicy.com/jobs/172914-staff-product-designer-family-experience": {
+      "title": "Staff Product Designer, Family Experience",
+      "company": "A Place For Mom",
+      "source": "jobicy",
+      "first_seen": "2026-12-29"
+    },
+    "https://jobicy.com/jobs/165151-senior-product-manager-agentic-platform": {
+      "title": "Senior Product Manager – Agentic Platform",
+      "company": "PointClickCare",
+      "source": "jobicy",
+      "first_seen": "2026-12-29"
+    },
+    "https://jobicy.com/jobs/172940-senior-software-engineer-backend-international-payments": {
+      "title": "Senior Software Engineer, Backend (International Payments)",
+      "company": "Affirm",
+      "source": "jobicy",
+      "first_seen": "2026-12-29"
+    },
+    "https://jobicy.com/jobs/168877-electrical-assessor-ii": {
+      "title": "Electrical Assessor II",
+      "company": "CannonDesign",
+      "source": "jobicy",
+      "first_seen": "2026-12-29"
+    },
+    "https://jobicy.com/jobs/172993-technical-account-manager": {
+      "title": "Technical Account Manager",
+      "company": "HackerOne",
+      "source": "jobicy",
+      "first_seen": "2026-12-29"
+    },
+    "https://jobicy.com/jobs/172968-senior-data-engineer": {
+      "title": "Senior Data Engineer",
+      "company": "WOO X",
+      "source": "jobicy",
+      "first_seen": "2026-12-29"
+    },
+    "https://jobicy.com/jobs/169234-senior-platform-engineer-100-remote-within-turkiye": {
+      "title": "Senior Platform Engineer (100% Remote within Türkiye)",
+      "company": "Docplanner",
+      "source": "jobicy",
+      "first_seen": "2026-12-29"
+    },
+    "https://jobicy.com/jobs/172999-data-engineer-ai-analytics-remote-contractor-2": {
+      "title": "Data Engineer, AI & Analytics (Remote - Contractor)",
+      "company": "Masabi",
+      "source": "jobicy",
+      "first_seen": "2026-12-29"
+    },
+    "https://jobicy.com/jobs/172997-ai-engineer-remote-contractor-2": {
+      "title": "AI Engineer (Remote - Contractor)",
+      "company": "Masabi",
+      "source": "jobicy",
+      "first_seen": "2026-12-29"
+    },
+    "https://jobicy.com/jobs/172975-data-scientist-enterprise-analytics": {
+      "title": "Data Scientist, Enterprise Analytics",
+      "company": "GitLab",
+      "source": "jobicy",
+      "first_seen": "2026-12-29"
+    },
+    "https://jobicy.com/jobs/172964-enterprise-account-executive-cee-2": {
+      "title": "Enterprise Account Executive, CEE",
+      "company": "Horizon3.ai",
+      "source": "jobicy",
+      "first_seen": "2026-12-29"
+    },
+    "https://jobicy.com/jobs/173017-ka-and-business-development-leader-2": {
+      "title": "KA and Business Development Leader",
+      "company": "Ajax Systems",
+      "source": "jobicy",
+      "first_seen": "2026-12-29"
+    },
+    "https://jobicy.com/jobs/173013-country-manager-france-2": {
+      "title": "Country Manager - France",
+      "company": "Ajax Systems",
+      "source": "jobicy",
+      "first_seen": "2026-12-29"
     }
   },
   "applied": {
@@ -28340,6 +28430,13 @@
       "to": "1800callgcc@gcc.com",
       "title": "Environmental Health Safety Engineer",
       "company": "Saint-Gobain GCC"
+    },
+    "https://jobicy.com/jobs/172918-director-of-security-engineering::contact_form": {
+      "date": "2026-12-29 10:25",
+      "via": "contact_form",
+      "to": "https://www.everlywell.com",
+      "title": "Director of Security Engineering",
+      "company": "Everlywell"
     }
   },
   "sent": {
@@ -29462,6 +29559,11 @@
       "kind": "email",
       "to": "1800callgcc@gcc.com",
       "date": "2026-12-27 16:49"
+    },
+    "https://jobicy.com/jobs/172918-director-of-security-engineering": {
+      "kind": "contact_form",
+      "to": "everlywell.com",
+      "date": "2026-12-29 10:25"
     }
   },
   "replies": []
