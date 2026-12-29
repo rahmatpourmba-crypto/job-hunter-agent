@@ -26699,6 +26699,114 @@
       "company": "Ajax Systems",
       "source": "jobicy",
       "first_seen": "2026-12-29"
+    },
+    "https://sa.linkedin.com/jobs/view/health-safety-environment-coordinator-at-stratum-reservoir-4507056548": {
+      "title": "Health Safety Environment Coordinator",
+      "company": "Stratum Reservoir",
+      "source": "linkedin",
+      "first_seen": "2026-12-29"
+    },
+    "https://jobicy.com/jobs/173048-threat-intelligence-analyst-crypto-transnational-crime-organizations-2": {
+      "title": "Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)",
+      "company": "TRM Labs",
+      "source": "jobicy",
+      "first_seen": "2026-12-29"
+    },
+    "https://jobicy.com/jobs/173110-operations-associate": {
+      "title": "Operations Associate",
+      "company": "CoinGecko",
+      "source": "jobicy",
+      "first_seen": "2026-12-29"
+    },
+    "https://jobicy.com/jobs/173111-security-engineering-manager-2": {
+      "title": "Security Engineering Manager",
+      "company": "SkySlope",
+      "source": "jobicy",
+      "first_seen": "2026-12-29"
+    },
+    "https://jobicy.com/jobs/173117-senior-security-engineer": {
+      "title": "Senior Security Engineer",
+      "company": "SkySlope",
+      "source": "jobicy",
+      "first_seen": "2026-12-29"
+    },
+    "https://jobicy.com/jobs/168356-sr-product-manager-senior-living": {
+      "title": "Sr. Product Manager -Senior Living",
+      "company": "PointClickCare",
+      "source": "jobicy",
+      "first_seen": "2026-12-29"
+    },
+    "https://jobicy.com/jobs/173118-regional-sales-manager-u-s-government-intelligence-community": {
+      "title": "Regional Sales Manager - U.S. Government Intelligence Community",
+      "company": "Echodyne",
+      "source": "jobicy",
+      "first_seen": "2026-12-29"
+    },
+    "https://jobicy.com/jobs/173140-senior-platform-security-engineer-100-remote-within-poland": {
+      "title": "Senior Platform Security Engineer (100% Remote within Poland)",
+      "company": "Docplanner",
+      "source": "jobicy",
+      "first_seen": "2026-12-29"
+    },
+    "https://jobicy.com/jobs/169283-staff-platform-security-engineer-100-remote-within-spain": {
+      "title": "Staff Platform Security Engineer (100% Remote within Spain)",
+      "company": "Docplanner",
+      "source": "jobicy",
+      "first_seen": "2026-12-29"
+    },
+    "https://jobicy.com/jobs/173068-senior-back-end-engineer-net-azure-creative-media-social-mexico-2": {
+      "title": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (Mexico)",
+      "company": "Truelogic",
+      "source": "jobicy",
+      "first_seen": "2026-12-29"
+    },
+    "https://jobicy.com/jobs/173066-senior-back-end-engineer-net-azure-creative-media-social-brazil-2": {
+      "title": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (Brazil)",
+      "company": "Truelogic",
+      "source": "jobicy",
+      "first_seen": "2026-12-29"
+    },
+    "https://jobicy.com/jobs/173146-strategic-account-executive-auth0": {
+      "title": "Strategic Account Executive Auth0",
+      "company": "Okta",
+      "source": "jobicy",
+      "first_seen": "2026-12-29"
+    },
+    "https://jobicy.com/jobs/173135-professional-services-integrations-consultant": {
+      "title": "Professional Services Integrations Consultant",
+      "company": "Cloudbeds",
+      "source": "jobicy",
+      "first_seen": "2026-12-29"
+    },
+    "https://jobicy.com/jobs/173094-partner-solutions-architect": {
+      "title": "Partner Solutions Architect",
+      "company": "Nebius",
+      "source": "jobicy",
+      "first_seen": "2026-12-29"
+    },
+    "https://jobicy.com/jobs/173080-senior-director-solutions-engineering-4": {
+      "title": "Senior Director, Solutions Engineering",
+      "company": "Kong Inc.",
+      "source": "jobicy",
+      "first_seen": "2026-12-29"
+    },
+    "https://jobicy.com/jobs/173075-director-of-success-architects-2": {
+      "title": "Director of Success Architects",
+      "company": "GitLab",
+      "source": "jobicy",
+      "first_seen": "2026-12-29"
+    },
+    "https://jobicy.com/jobs/173113-public-sector-marketing-manager": {
+      "title": "Public Sector Marketing Manager",
+      "company": "Sonatype",
+      "source": "jobicy",
+      "first_seen": "2026-12-29"
+    },
+    "https://jobicy.com/jobs/173101-strategic-account-executive-3-central-emea-2": {
+      "title": "Strategic Account Executive 3 (Central EMEA)",
+      "company": "Twilio",
+      "source": "jobicy",
+      "first_seen": "2026-12-29"
     }
   },
   "applied": {
@@ -28437,6 +28545,13 @@
       "to": "https://www.everlywell.com",
       "title": "Director of Security Engineering",
       "company": "Everlywell"
+    },
+    "https://jobicy.com/jobs/173048-threat-intelligence-analyst-crypto-transnational-crime-organizations-2::email": {
+      "date": "2026-12-29 18:13",
+      "via": "email",
+      "to": "privacy@trmlabs.com",
+      "title": "Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)",
+      "company": "TRM Labs"
     }
   },
   "sent": {
@@ -29564,6 +29679,11 @@
       "kind": "contact_form",
       "to": "everlywell.com",
       "date": "2026-12-29 10:25"
+    },
+    "https://jobicy.com/jobs/173048-threat-intelligence-analyst-crypto-transnational-crime-organizations-2": {
+      "kind": "email",
+      "to": "privacy@trmlabs.com",
+      "date": "2026-12-29 18:13"
     }
   },
   "replies": []
