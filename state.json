@@ -27125,6 +27125,126 @@
       "company": "OpenAI",
       "source": "jobicy",
       "first_seen": "2026-12-30"
+    },
+    "https://iq.linkedin.com/jobs/view/health-safety-and-environment-hse-officer-at-al-alamyah-pharma-4505368839": {
+      "title": "Health, Safety, and Environment (HSE) Officer",
+      "company": "Al-Alamyah Pharma",
+      "source": "linkedin",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173449-senior-security-operations-engineer-2": {
+      "title": "Senior Security Operations Engineer",
+      "company": "BetterUp",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173484-senior-staff-ai-security-engineer-ai-platform-ai-native": {
+      "title": "Senior Staff AI Security Engineer, AI Platform (AI Native)",
+      "company": "Life360",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173475-director-channel-operations": {
+      "title": "Director, Channel Operations",
+      "company": "1Password",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173481-senior-manager-ai-transformation-hr-operations": {
+      "title": "Senior Manager, AI Transformation (HR & Operations)",
+      "company": "1Password",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://weworkremotely.com/remote-jobs/crowdstrike-forward-deployed-sales-engineer-corporate-ai-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "CrowdStrike: Forward Deployed Sales Engineer, Corporate - AI (Remote)",
+      "company": "CrowdStrike",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173443-staff-platform-engineer-eu-2": {
+      "title": "Staff Platform Engineer - EU",
+      "company": "Ashby",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173482-sr-software-engineer-ii-ai-experience-remote-eligible": {
+      "title": "Sr. Software Engineer II, AI Experience (Remote Eligible)",
+      "company": "Smartsheet",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173476-sr-software-engineer-i-agent-engineering-remote-eligible": {
+      "title": "Sr. Software Engineer I, Agent Engineering (Remote Eligible)",
+      "company": "Smartsheet",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173441-senior-software-engineer-product-engineering-uk-2": {
+      "title": "Senior Software Engineer, Product Engineering - UK",
+      "company": "Ashby",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173439-staff-software-engineer-product-engineering-uk-2": {
+      "title": "Staff Software Engineer, Product Engineering - UK",
+      "company": "Ashby",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173437-staff-software-engineer-product-engineering-eu-3": {
+      "title": "Staff Software Engineer, Product Engineering - EU",
+      "company": "Ashby",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173435-senior-software-engineer-product-engineering-eu-3": {
+      "title": "Senior Software Engineer, Product Engineering - EU",
+      "company": "Ashby",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173471-senior-infrastructure-cloud-security-engineer-2": {
+      "title": "Senior Infrastructure (Cloud) Security Engineer",
+      "company": "Nebius",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173503-channel-account-manager-global": {
+      "title": "Channel Account Manager, Global",
+      "company": "Manifest Cyber",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173479-director-of-product-marketing": {
+      "title": "Director of Product Marketing",
+      "company": "Proof",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://weworkremotely.com/remote-jobs/crowdstrike-manager-forward-deployed-engineering-enterprise-remote-col?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "CrowdStrike: Manager, Forward Deployed Engineering, Enterprise (Remote, COL)",
+      "company": "CrowdStrike",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173470-strategic-account-executive-german-speaking": {
+      "title": "Strategic Account Executive (German Speaking)",
+      "company": "Twilio",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173442-senior-account-executive-3": {
+      "title": "Senior Account Executive",
+      "company": "GitLab",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173438-regional-director-public-sector-uk-i-2": {
+      "title": "Regional Director - Public Sector, UK/I",
+      "company": "GitLab",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
     }
   },
   "applied": {
@@ -28891,6 +29011,13 @@
       "to": "partners@appomni.com",
       "title": "Senior Architect, Platform Security",
       "company": "AppOmni"
+    },
+    "https://jobicy.com/jobs/173449-senior-security-operations-engineer-2::email": {
+      "date": "2026-12-30 19:53",
+      "via": "email",
+      "to": "support@betterup.co",
+      "title": "Senior Security Operations Engineer",
+      "company": "BetterUp"
     }
   },
   "sent": {
@@ -30038,6 +30165,11 @@
       "kind": "email",
       "to": "partners@appomni.com",
       "date": "2026-12-30 12:32"
+    },
+    "https://jobicy.com/jobs/173449-senior-security-operations-engineer-2": {
+      "kind": "email",
+      "to": "support@betterup.co",
+      "date": "2026-12-30 19:53"
     }
   },
   "replies": []
