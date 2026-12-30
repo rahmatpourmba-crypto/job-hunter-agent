@@ -27023,6 +27023,108 @@
       "company": "Playson",
       "source": "jobicy",
       "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173367-web3-licensing-and-regulatory-compliance-specialist": {
+      "title": "Web3 Licensing and Regulatory Compliance Specialist",
+      "company": "CertiK",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173357-senior-architect-platform-security-2": {
+      "title": "Senior Architect, Platform Security",
+      "company": "AppOmni",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173334-special-investigations-specialist": {
+      "title": "Special Investigations Specialist",
+      "company": "Binance",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173390-principal-manager-ml-solutions-architecture-token-factory-2": {
+      "title": "Principal Manager, ML Solutions Architecture - Token Factory",
+      "company": "Nebius",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173389-product-lead-ai-underwriter-p-c": {
+      "title": "Product Lead, AI Underwriter (P&C)",
+      "company": "Sixfold",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173386-software-engineer-ii-ai-experience-remote-eligible": {
+      "title": "Software Engineer II, AI Experience (Remote Eligible)",
+      "company": "Smartsheet",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173422-underwriter": {
+      "title": "Underwriter",
+      "company": "Resilience",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173343-business-intelligence-data-architect": {
+      "title": "Business Intelligence Data Architect",
+      "company": "Contentstack",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173328-security-engineer-agent-security-2": {
+      "title": "Security Engineer, Agent Security",
+      "company": "OpenAI",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://weworkremotely.com/remote-jobs/keeper-security-community-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Keeper Security: Community Manager",
+      "company": "Keeper Security",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173402-senior-application-security-engineer-2": {
+      "title": "Senior Application Security Engineer",
+      "company": "Nebius",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173332-security-engineer-infrastructure-security-3": {
+      "title": "Security Engineer, Infrastructure Security",
+      "company": "OpenAI",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://weworkremotely.com/remote-jobs/proxify-ab-senior-devops-engineer-azure-11?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Proxify AB: Senior DevOps Engineer (Azure)",
+      "company": "Proxify AB",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173359-account-manager-utah": {
+      "title": "Account Manager - Utah",
+      "company": "ParetoHealth",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173358-summer-internship-billing-financial-systems": {
+      "title": "Summer Internship - Billing Financial Systems",
+      "company": "Cologix, Inc.",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173351-account-manager-new-england-ma-nh-vt-me": {
+      "title": "Account Manager - New England (MA, NH, VT, ME)",
+      "company": "ParetoHealth",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173324-chatgpt-performance-engineer-2": {
+      "title": "ChatGPT Performance Engineer",
+      "company": "OpenAI",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
     }
   },
   "applied": {
@@ -28775,6 +28877,20 @@
       "to": "info@bros.com",
       "title": "Health Safety Environment Officer",
       "company": "Dussmann-Ajlan & Bros"
+    },
+    "https://sa.linkedin.com/jobs/view/hse-engineer-at-aecom-4506253799::email": {
+      "date": "2026-12-30 12:32",
+      "via": "email",
+      "to": "AECOMInvestorRelations@aecom.com",
+      "title": "HSE Engineer",
+      "company": "AECOM"
+    },
+    "https://jobicy.com/jobs/173357-senior-architect-platform-security-2::email": {
+      "date": "2026-12-30 12:32",
+      "via": "email",
+      "to": "partners@appomni.com",
+      "title": "Senior Architect, Platform Security",
+      "company": "AppOmni"
     }
   },
   "sent": {
@@ -29912,6 +30028,16 @@
       "kind": "email",
       "to": "info@bros.com",
       "date": "2026-12-30 04:46"
+    },
+    "https://sa.linkedin.com/jobs/view/hse-engineer-at-aecom-4506253799": {
+      "kind": "email",
+      "to": "AECOMInvestorRelations@aecom.com",
+      "date": "2026-12-30 12:32"
+    },
+    "https://jobicy.com/jobs/173357-senior-architect-platform-security-2": {
+      "kind": "email",
+      "to": "partners@appomni.com",
+      "date": "2026-12-30 12:32"
     }
   },
   "replies": []
