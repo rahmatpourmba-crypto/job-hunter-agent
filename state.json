@@ -26897,6 +26897,132 @@
       "company": "Recruitable",
       "source": "linkedin",
       "first_seen": "2026-12-29"
+    },
+    "https://ae.linkedin.com/jobs/view/hse-engineer-at-bilfinger-middle-east-4496134069": {
+      "title": "HSE Engineer",
+      "company": "Bilfinger Middle East",
+      "source": "linkedin",
+      "first_seen": "2026-12-30"
+    },
+    "https://weworkremotely.com/remote-jobs/robinhood-senior-security-engineer-insider-trust?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "Robinhood: Senior Security Engineer, Insider Trust",
+      "company": "Robinhood",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173304-senior-manager-infrastructure-security": {
+      "title": "Senior Manager, Infrastructure Security",
+      "company": "1Password",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173300-security-engineer-grc": {
+      "title": "Security Engineer, GRC",
+      "company": "1Password",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173279-principal-engineer-security": {
+      "title": "Principal Engineer, Security",
+      "company": "Reddit",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173274-staff-software-engineer-ai-native-systems": {
+      "title": "Staff Software Engineer, AI-Native Systems",
+      "company": "Wheel",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173285-senior-backend-engineer-compliance-engineering": {
+      "title": "Senior Backend Engineer, Compliance Engineering",
+      "company": "Reddit",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173284-senior-android-software-engineer-consumer-engineering": {
+      "title": "Senior Android Software Engineer, Consumer Engineering",
+      "company": "Reddit",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173301-principal-product-manager-2": {
+      "title": "Principal Product Manager",
+      "company": "brightwheel",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173305-director-of-demand-generation-2": {
+      "title": "Director of Demand Generation",
+      "company": "brightwheel",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173308-staff-developer-authentication-enablement": {
+      "title": "Staff Developer, Authentication Enablement",
+      "company": "1Password",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173302-senior-structural-fea-engineer": {
+      "title": "Senior Structural FEA Engineer",
+      "company": "Kairos Power",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173256-senior-product-manager-i-finance-procurement-systems-remote-eligible": {
+      "title": "Senior Product Manager I – Finance & Procurement Systems (Remote Eligible)",
+      "company": "Smartsheet",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173306-software-engineer-modeling-and-simulation": {
+      "title": "Software Engineer, Modeling and Simulation",
+      "company": "Kairos Power",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173278-payroll-specialist-4": {
+      "title": "Payroll Specialist",
+      "company": "Quince",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173291-binance-accelerator-program-marketing-south-east-asia-2": {
+      "title": "Binance Accelerator Program - Marketing (South East Asia)",
+      "company": "Binance",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173298-head-of-tax-information-reporting-2": {
+      "title": "Head of Tax Information Reporting",
+      "company": "OKX",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173294-binance-accelerator-program-monitorship-2": {
+      "title": "Binance Accelerator Program- Monitorship",
+      "company": "Binance",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://weworkremotely.com/remote-jobs/beyondtrust-vp-solutions-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "BeyondTrust: VP, Solutions Engineering",
+      "company": "BeyondTrust",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173272-senior-technical-documentation-specialist-data-center-operations-2": {
+      "title": "Senior Technical Documentation Specialist – Data Center Operations",
+      "company": "Cologix, Inc.",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
+    },
+    "https://jobicy.com/jobs/173290-service-desk-system-administrator-2": {
+      "title": "Service Desk/System Administrator",
+      "company": "Playson",
+      "source": "jobicy",
+      "first_seen": "2026-12-30"
     }
   },
   "applied": {
@@ -28642,6 +28768,13 @@
       "to": "privacy@trmlabs.com",
       "title": "Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)",
       "company": "TRM Labs"
+    },
+    "https://sa.linkedin.com/jobs/view/health-safety-environment-officer-at-dussmann-ajlan-bros-4502828503::email": {
+      "date": "2026-12-30 04:46",
+      "via": "email",
+      "to": "info@bros.com",
+      "title": "Health Safety Environment Officer",
+      "company": "Dussmann-Ajlan & Bros"
     }
   },
   "sent": {
@@ -29774,6 +29907,11 @@
       "kind": "email",
       "to": "privacy@trmlabs.com",
       "date": "2026-12-29 18:13"
+    },
+    "https://sa.linkedin.com/jobs/view/health-safety-environment-officer-at-dussmann-ajlan-bros-4502828503": {
+      "kind": "email",
+      "to": "info@bros.com",
+      "date": "2026-12-30 04:46"
     }
   },
   "replies": []
