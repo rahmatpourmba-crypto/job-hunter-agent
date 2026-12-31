@@ -32,6 +32,44 @@
     "phones": []
   },
   {
+    "source": "linkedin",
+    "title": "Blockchain Developer",
+    "company": "CertaVale Verification LLC",
+    "location": "Houston, TX",
+    "url": "https://www.linkedin.com/jobs/view/blockchain-developer-at-certavale-verification-llc-4504437009",
+    "description": "Company Description CertaVale Verification LLC specializes in building and maintaining blockchain projects, supported by an in-house Web3 team that manages smart contracts, protocol upkeep, and coin listing readiness. The company works across Ethereum, major Layer 2 networks, BNB Chain, and Solana, providing exposure to a broad ecosystem of decentralized technologies. CertaVale offers end-to-end support, from architecture reviews and security considerations to live mainnet operations. Team members collaborate closely with clients and internal stakeholders to deliver reliable, scalable, and compliant blockchain solutions that are ready for production environments. Role Description This is a remote Blockchain Developer role. The Blockchain Developer will design, implement, and maintain smart contracts and blockchain-based applications across multiple networks, ensuring secure and efficient on-chain logic. Daily responsibilities include collaborating with product and engineering teams, reviewing architecture, writing and testing back-end services that integrate with blockchain nodes, and monitoring protocol performance in testnet and mainnet environments. The role also involves investigating and resolving issues, optimizing gas usage and transaction flows, and staying current with emerging Web3 standards and best practices. Qualifications Candidates should possess strong Blockchain and Cryptocurrency skills, including experience with major chains such as Ethereum, L2s, BNB Chain, and Solana. Candidates should possess practical Back-End Web Development and Software Development skills, with proficiency in at least one modern programming language (e.g., JavaScript/TypeScript, Go, Rust, or Python). Candidates should possess solid Cryptography knowledge relevant to blockchain protocols, smart contract security, and secure transaction handling. Candidates should possess experience with smart contract development frameworks and tools (e.g., Solidity, Hardhat, Truffle, Anchor, or similar). Candidates should possess familiarity with APIs, REST/GraphQL services, and integrating back-end systems with blockchain infrastructure. Candidates should possess strong problem-solving skills, the ability to debug complex distributed systems, and attention to security best practices. Relevant bachelor’s degree in Computer Science, Engineering, or a related technical field, or equivalent practical experience. Experience working in remote, distributed teams and clear written and verbal communication skills are beneficial.",
+    "published": "2026-12-22",
+    "remote": true,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 13,
+    "title_hits": [
+      "blockchain"
+    ],
+    "desc_hits": [
+      "solidity",
+      "smart contract",
+      "web3",
+      "ethereum",
+      "crypto",
+      "security",
+      "hardhat",
+      "truffle"
+    ],
+    "gulf_onsite": false,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [
+      "dave.evanson@sedo.com"
+    ],
+    "phones": [
+      "+18572091807"
+    ],
+    "emails_source": "verification.com",
+    "about": " ![Image 1](https://verification.com/assets/images/image02.png?v=ad8febfe) ## The ultra premium domain ## is for sale! **Please contact: Dave Evanson, Senior Broker at Sedo** * [dave.evanson@sedo.com](mailto:dave.evanson"
+  },
+  {
     "source": "jobicy",
     "title": "Web3 Licensing and Regulatory Compliance Specialist",
     "company": "CertiK",
@@ -123,34 +161,6 @@
   },
   {
     "source": "jobicy",
-    "title": "Staff Product Security Engineer (Security)",
-    "company": "Phantom",
-    "location": "Canada,  UK,  USA",
-    "url": "https://jobicy.com/jobs/171985-staff-product-security-engineer-security-2",
-    "description": "Phantom is on a mission to connect the world to the freedom of open markets. Tens of millions of people all over the world use Phantom to access global markets that never close, including perpetuals, prediction markets, tokenized assets, stablecoins and memes. Phantom users are able to discover the markets that matter and the cultural moments that shape them, building conviction through real-time data and the verified performance of top traders. With self-custody and access to open networks at its core, Phantom lets them control their financial moves in the same app they use to safely store or spend money worldwide. Phantom has reached #1 in Google Play's finance category and consistently ranks in the top 50 apps across all categories. Check out our Forbes Fintech 50 and CNBC and Statista's World's Top Fintech Companies 2026 ! We are around 180 people, fully remote, backed by a $150M Series C investment from a16z, Sequoia Capital and Paradigm. Role Description Security is core to Phantom’s product and the trust millions of users place in us. We’re building an AI-native security team that aggressively uses AI to expand the speed, depth, and reach of our work—from code review and threat modeling to vulnerability discovery and security automation. We’re looking for strong security engineers with high agency who can identify the risks that matter, build practical solutions, and take ownership from initial discovery through verified remediation. This is a hands-on, high-impact role spanning architecture, source code, testing, and production systems across Phantom’s mobile, web, and backend products. You’ll work directly with engineering and product teams, lead complex security initiatives, and build capabilities that scale across the company. At the Staff level, you’ll set technical direction and raise the bar for how Phantom designs, builds, and ships secure products. This role is fully remote and open to candidates based in the US, UK and Canada. Responsibilities Product Security Ownership: Partner with engineering teams to identify and address security risks across Phantom’s mobile applications, web products, APIs, and backend services. Architecture and Threat Modeling: Lead security reviews for new products and major architectural changes, with particular attention to authorization boundaries, sensitive data, transaction integrity, key material, and third-party integrations. Secure Product Development: Embed practical security controls into the software development lifecycle, from design and implementation through testing, release, and production operation. Code Review and Security Testing: Perform AI assisted security code reviews and targeted testing of high-risk features. Build repeatable approaches that help find vulnerabilities before they reach production. Security Tooling: Develop and improve tooling that gives engineers fast, actionable security feedback without creating unnecessary friction. Use automation and AI-assisted workflows where they materially improve coverage or speed. Software Supply Chain Security: Harden CI/CD, build, and release systems against supply chain threats, including dependency risk, secrets exposure, build provenance, artifact integrity, and compromised developer or automation workflows. Vulnerability Management: Triage findings from internal testing, researchers, bug bounty submissions, and third-party assessments. Work with owners to determine real-world impact and drive issues through verified remediation. Incident Response: Support the investigation of product security incidents and suspicious activity. Turn lessons from incidents into durable improvements to product architecture, detection, and engineering standards. Technical Leadership: Establish product security patterns and expectations across engineering. At the Staff level, lead ambiguous, cross-functional initiatives and influence architecture beyond any single product team. Qualifications 8+ years of experience in product security, application security, security engineering, or software engineering, including experience operating at a senior or staff level. Strong understanding of web, mobile, API, and distributed-system security, including authentication, authorization, session management, cryptography, and common vulnerability classes. Hands-on experience building or applying AI-assisted security tooling to test applications and APIs, combining automated analysis with source-code review and manual validation. Demonstrated ability to review production code in one or more languages such as TypeScript, JavaScript, Rust, Python and Go. Experience securing software supply chains and CI/CD systems, including dependencies, build infrastructure, secrets, artifacts, signing, and release integrity. Experience threat modeling complex products and translating security risks into concrete engineering requirements. Strong judgment when evaluating exploitability, business impact, and appropriate remediation. Track record of partnering effectively with engineering and product teams while maintaining a high security bar. Clear written and verbal communication, including the ability to explain technical risk to both engineers and non-security stakeholders. Nice To Haves Experience securing consumer financial products, wallets, payments, or other systems where client integrity and transaction safety are critical. Familiarity with blockchain systems, smart-contract interactions, transaction simulation, signing workflows, or self-custodial wallet architecture. Experience securing browser extensions or native mobile applications. Experience building and integrating application-security tooling, static or dynamic analysis, security test infrastructure, or policy-as-code controls. Familiarity with AWS, Kubernetes, CI/CD systems, and cloud-native service architectures. Experience working with bug bounty programs or coordinating external security assessments. Why Work With Us Phantom's journey to becoming a global trading app began with making crypto easier to use. Today, we’re building on that foundation to help people discover the markets that matter, make informed financial moves, and safely store or spend their money worldwide. Joining Phantom means helping shape that next chapter: building products that bring the freedom of open markets to more people. Build for global impact: Create products used by tens of millions of people, making innovative financial markets more accessible to users around the world. Make complexity feel simple: Solve meaningful challenges across design, engineering, and user experience to make discovering markets and managing money seamless. Put users in control: Help build a future where people have greater freedom over their assets and financial decisions, with security and self-custody at the foundation. Benefits ( only available to full-time employees) Competitive salary and equity Comprehensive insurance (medical/dental/vision): base plan 100% covered Flexible hours and a long-standing, supportive remote environment Unlimited vacation: Take time when you need it (and we really mean it!) 401(k) retirement plan Wellness stipend Weekly meal stipend Learning & Development stipend Remote / WFH set-up stipend We strongly encourage candidates of all backgrounds to apply. We believe that our work is stronger with a variety of perspectives, and we’re eager to further diversify our company. If you have a background that you feel would make an impact at Phantom, please consider applying. We’re committed to building an inclusive, supportive place for you to do the best work of your career. By submitting your resume and application materials, you acknowledge and agree that Phantom Technologies, Inc. (\"Phantom\") collects and processes your personal information (including application materials, interview records, and related data) to evaluate your candidacy. Phantom may use AI-powered tools and third-party service providers for transcription, note-taking, scheduling, and other administrative tasks. Phantom does not sell your information and your materials will be handled securely and in accordance with applicable data protection laws. Phantom is on a mission to connect the world to the freedom of open markets. Tens of millions of people all over the world use Phantom to access global markets that never close, including perpetuals, prediction markets, tokenized assets, stablecoins and memes. Phantom users are able to discover the markets that matter and the cultural…",
-    "published": "2026-12-26",
-    "remote": true,
-    "currency": "usd",
-    "salary_min": 150000,
-    "salary_max": 150000,
-    "score": 11,
-    "title_hits": [
-      "security"
-    ],
-    "desc_hits": [
-      "smart-contract",
-      "blockchain",
-      "crypto",
-      "token"
-    ],
-    "gulf_onsite": false,
-    "salary_ok": true,
-    "salary_str": "$150,000-$150,000",
-    "emails": [],
-    "phones": []
-  },
-  {
-    "source": "jobicy",
     "title": "Background Investigator",
     "company": "CertiK",
     "location": "Europe",
@@ -208,34 +218,6 @@
     "phones": []
   },
   {
-    "source": "jobicy",
-    "title": "Senior Security Operations Engineer",
-    "company": "BetterUp",
-    "location": "USA",
-    "url": "https://jobicy.com/jobs/173449-senior-security-operations-engineer-2",
-    "description": "Let’s face it, a company whose mission is human transformation better have some fresh thinking about the employer/employee relationship. We do. We can’t cram it all in here, but you’ll start noticing it from the first interview. Even our candidate experience is different. And when you get an offer from us (and accept it), you get way more than a paycheck. You get a personal BetterUp Coach, a development plan, a trained and coached manager, the most amazing team you’ve ever met (yes, each with their own personal BetterUp Coach), and most importantly, work that matters. This makes for a remarkably focused and fulfilling work experience. Frankly, it’s not for everyone. But for people with fire in their belly, it’s a game-changing, career-defining, soul-lifting move. Join us and we promise you the most intense and fulfilling years of your career, doing life-changing work in a fun, inventive, soulful culture. If that sounds exciting—and the job description below feels like a fit—we really should start talking. While we are are open to this role working remotely from the US, if you are open to a hybrid set up from one of our hub locations, that would be great as well: Austin, TX; New York City, NY; San Francisco, CA; and the Washington, DC metro area. We're looking for a Senior Security Operations Engineer to run day-to-day security operations at BetterUp. You'll own detection and response alongside our managed detection partner, drive vulnerability and cloud posture findings through to remediation, and work with Engineering and IT to reduce risk across our cloud, corporate, and AI environments. You'll triage and investigate alerts, lead incident response, and turn what each incident teaches us into better detections and automation. You'll also help secure how BetterUp builds with and uses AI. What you’ll do: Manage vulnerability and cloud posture end to end, from scanning and risk-based prioritization to tracked remediation with engineering owners Run day-to-day detection and response: triage alerts from our various tooling and managed services and escalate or close with clear documentation Collaborate with cross-functional teams to identify, mitigate, and resolve security vulnerabilities and risks, ensuring timely and effective remediation Automate repetitive security operations work, such as alert enrichment, ticketing, and reporting, with AI and workflow tools Act on threat intelligence and external attack surface findings, such as impersonating domains and exposed credentials, through takedowns or fixes Secure AI use across BetterUp: manage LLM API keys and secrets, monitor usage for misuse, and review AI integrations and vendors with Engineering and GRC Implement controls and provide evidence for SOC 2, ISO 27001, and ISO 42001 audits Take part in the security on-call rotation If you have some or all of the following, please apply: 4+ years of experience in security operations, incident response, and/or vulnerability management, with a focus on AWS, Azure and cloud security Hands-on experience using AI, building workflows and agents to enhance incidence response and vulnerability management in an agile environment Working knowledge of AI and LLM security risks, such as prompt injection, data leakage, and API key exposure Experience with cloud security posture, EDR, and vulnerability scanning tools Hands-on experience with AWS security services & cloud-native security tools Experience writing and tuning detections in a SIEM, and working with an MDR provider Familiarity with threat intelligence platforms and methodologies to stay ahead of emerging threats and vulnerabilities Strong communication skills to effectively work with cross-functional teams and communicate security risks to non-technical stakeholders AI at BetterUp Our team thrives at the intersection of human expertise and AI capability. As an AI-forward company, adaptation and continuous learning are part of our daily work. We're looking for teammates who are excited to evolve alongside technology – people who experiment boldly, share their discoveries openly, and help define best practices for AI-augmented work. These professionals thoughtfully integrate AI into their work to deliver exceptional results while maintaining the human judgment and creativity that drives real innovation. During our interview process, you’ll have opportunities to showcase how you harness AI to learn, iterate, and amplify your impact. Benefits: At BetterUp, we are committed to living out our mission every day and that starts with providing benefits that allow our employees to care for themselves, support their families, and give back to their community. Access to BetterUp coaching; one for you and one for a friend or family member A competitive compensation plan with opportunity for advancement Medical, dental, and vision insurance Flexible paid time off Per year: All federal/statutory holidays observed 4 BetterUp Inner Workdays ( https://www.betterup.co/inner-work ) 5 Volunteer Days to give back Company wide Summer & Winter breaks Year-round charitable contribution of your choice on behalf of BetterUp 401(k) self contribution We are dedicated to building diverse teams that fuel an authentic workplace and sense of belonging for each and every employee. We know applying for a job can be intimidating, please don’t hesitate to reach out — we encourage everyone interested in joining us to apply. BetterUp Inc. provides equal employment opportunities (EEO) to all employees and applicants for employment without regard to race, color, religion, sex, national origin, disability, genetics, gender, sexual orientation, age, marital status, veteran status. In addition to federal law requirements, BetterUp Inc. complies with applicable state and local laws governing nondiscrimination in employment in every location in which the company has facilities. This policy applies to all terms and conditions of employment, including recruiting, hiring, placement, promotion, termination, layoff, recall, transfer, leaves of absence, compensation, and training. At BetterUp, we compensate our employees fairly for their work. Base salary is determined by job-related experience, education/training, residence location, as well as market indicators. The range below is representative of base salary only and does not include equity, sales bonus plans (when applicable) and benefits. This range may be modified in the future. The base salary range for this role is as follows: $168,000-190,000 : New York City and San Francisco $151,000- 190,000 : All other locations Protecting your privacy and treating your personal information with care is very important to us, and central to the entire BetterUp family. By submitting your application, you acknowledge that your personal information will be processed in accordance with our Applicant Privacy Notice . If you have any questions about the privacy of your personal information or your rights with regards to your personal information, please reach out to support@betterup.co Let’s face it, a company whose mission is human transformation better have some fresh thinking about the employer/employee relationship. We do. We can’t cram it all in here, but you’ll start noticing it from the first interview. Even our candidate experience is different. And when you get an offer from us (and accept it), you…",
-    "published": "2026-12-30",
-    "remote": true,
-    "currency": "USD",
-    "salary_min": 151000,
-    "salary_max": 190000,
-    "score": 9,
-    "title_hits": [
-      "security"
-    ],
-    "desc_hits": [
-      "defi",
-      "audit"
-    ],
-    "gulf_onsite": false,
-    "salary_ok": true,
-    "salary_str": "$151,000-$190,000",
-    "emails": [
-      "support@betterup.co"
-    ],
-    "phones": []
-  },
-  {
     "source": "weworkremotely",
     "title": "Zoom: Staff Product Security Engineer",
     "company": "Zoom",
@@ -259,7 +241,11 @@
     "salary_ok": true,
     "salary_str": "$146,700-$339,300",
     "emails": [],
-    "phones": []
+    "phones": [
+      "+18883031012",
+      "+18887999666"
+    ],
+    "about": "Now, everything is integrated into one clean platform, from CRM connections to video transitions."
   },
   {
     "source": "weworkremotely",
@@ -647,6 +633,32 @@
     "gulf_onsite": false,
     "salary_ok": true,
     "salary_str": "$152,405-$179,300",
+    "emails": [],
+    "phones": []
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Ping Identity: Staff Site Reliability Engineer",
+    "company": "Ping Identity",
+    "location": "Remote",
+    "url": "https://weworkremotely.com/remote-jobs/ping-identity-staff-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "description": "Headquarters: USA - Remote About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They come to cultivate it. Our intelligent, cloud identity platform lets people shop, work, bank, and interact wherever and however they want. Without friction. Without fear. While protecting digital identities is at the core of our technology, protecting individual identities is at the core of our culture. We champion every identity. One of our core values, Respect Individuality, reminds us to celebrate differences so you are empowered to bring your authentic self to work. We're headquartered in Denver, Colorado and we have offices and employees around the globe. We serve the largest, most demanding enterprises worldwide, including more than half of the Fortune 100. At Ping Identity, we're changing the way people and businesses think about cybersecurity, digital experiences, and identity and access management. As a Staff Site Reliability Engineer at Ping, you will be involved in every facet of our cloud-based services. You will establish solutions for building, deploying, and maintaining the infrastructure of one of the largest identity platforms in the world. In this role, you will focus on building and supporting FedRAMP-authorized cloud environments. You will ensure our platform maintains a robust security posture compliant with NIST SP 800-53 Rev. 5 control frameworks and FedRAMP 20x baselines to meet the rigorous security, availability, and compliance requirements of our US Federal customers. You Will Lead complex, multi-phase reliability and platform initiatives across AIC teams, from problem definition and technical design through implementation, rollout, and adoption Manage, harden, and operate high-availability cloud infrastructure aligned with NIST SP 800-53 Rev. 5 controls and FedRAMP 20x standards Shape how our mission-critical enterprise software solutions are developed and deployed using optimized and automated CI/CD pipelines that ensure high-quality products Implement and automate continuous monitoring (ConMon) workflows, including vulnerability scanning, log aggregation, and real-time security analytics to meet monthly federal reporting requirements Help design, build, and support cloud infrastructure and security technologies that offer resiliency, observability, and optimized cost Enforce strict Access Control (AC) and Identification/Authentication (IA) protocols, including Multi-Factor Authentication (MFA) and the principle of least privilege across all cloud boundaries Communicate proactively and effectively with different kinds of audiences across the company Collaborate with Third Party Assessment Organizations (3PAOs) and internal compliance teams to provide evidence for audits and resolve Plan of Action and Milestones (POA&M) items Develop and test Contingency Plans and Disaster Recovery (DR) protocols to ensure system availability meets federal high-impact thresholds Participate in an on-call rotation for maintenance of the cloud solutions You Have Experience in scalable, distributed systems architecture, including designing changes across component boundaries and planning safe production rollouts Direct experience building or operating in a FedRAMP (Moderate or High) authorized environment, giving you a strong understanding of NIST 800-53 Rev. 5 / FedRAMP 20x security controls and the Risk Management Framework (RMF) Experience with Google Cloud Platform (GCP), including Google Kubernetes Engine (GKE) Experience with production-grade programming in Go / Golang , including experience designing and building reusable platform capabilities in Go Experience with Docker for containerization and Kubernetes for orchestration, including hands-on experience building and operating Kubernetes platforms Experience defining and implementing automated service deployments, including provisions for networking, security, reliability, management, reporting, and configuration management Experience using Git in a team environment (pull requests, branching, push, and pulls) CS degree or equivalent experience Ability to meet the personnel screening, security training, and access authorization requirements for the FedRAMP environment, including any applicable U.S.-person, citizenship, and work-location requirements. You Will Have an Advantage If You have an in-depth understanding of networking (routing, naming, security, and failure modes) You have an in-depth understanding of Identity and Access Management (IAM) You possess security certifications such as CISSP, CCSP, or CKA (Certified Kubernetes Administrator) You have experience with Infrastructure as Code (Terraform/Ansible), specifically for hardening cloud environments You have practical experience or familiarity with FIPS 140-3 cryptographic module validation requirements and Post-Quantum Cryptography (PQC) standards (FIPS 203, 204, 205) You have hands-on experience implementing automated compliance-as-code and security policy enforcement Salary Range: $145,000–$195,000 In accordance with Colorado’s Equal Pay for Equal Work Act (SB 19-085) the approximate compensation range for this role in Colorado is listed above. Final compensation for this role will be determined by various factors, such as knowledge, skills, and abilities. Life at Ping: We believe in and facilitate a flexible, collaborative work environment. We’re growing quickly, but remain true to the innovative, can-do startup values that got us here. Most importantly, we keep hiring talented, smart, fun, and genuinely nice people because that’s who we want to succeed with every day. Here are just a few of the things that make Ping special: A company culture that empowers you to do your best work. Employee Resource Groups that create a sense of belonging for everyone. Regular company and team bonding events. Competitive benefits and perks. Global volunteering and community initiatives Our Benefits: Generous PTO & Holiday Schedule Parental Leave Progressive Healthcare Options Retirement Programs Opportunity for Education Reimbursement Commuter Offset (Specific locations) Ping is the collective sum of all our individual experiences, backgrounds and influences and we pride ourselves in growing and learning together. We are committed to building an inclusive and diverse environment where everyone’s individuality is respected and everyone has an Identity. In recruiting for new colleagues, we welcome the unique contributions you can bring and encourage you to be your best self. We are an Equal Opportunity/Affirmative Action employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex including sexual orientation and gender identity, national origin, disability, protected Veteran Status, or any other characteristic protected by applicable federal, state, or local law. To apply: https://weworkremotely.com/remote-jobs/ping-identity-staff-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "published": "Tue, 22 Dec 2026",
+    "remote": true,
+    "currency": null,
+    "salary_min": 145000,
+    "salary_max": 195000,
+    "score": 8,
+    "title_hits": [],
+    "desc_hits": [
+      "defi",
+      "crypto",
+      "audit",
+      "security"
+    ],
+    "gulf_onsite": false,
+    "salary_ok": true,
+    "salary_str": "$145,000-$195,000",
     "emails": [],
     "phones": []
   }
