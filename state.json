@@ -27413,6 +27413,114 @@
       "company": "GitLab",
       "source": "jobicy",
       "first_seen": "2026-12-31"
+    },
+    "https://weworkremotely.com/remote-jobs/trm-labs-senior-software-engineer-data-governance-us?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "title": "TRM Labs: Senior Software Engineer, Data Governance (US)",
+      "company": "TRM Labs",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-31"
+    },
+    "https://jobicy.com/jobs/173828-security-engineer-threat-intelligence": {
+      "title": "Security Engineer, Threat Intelligence",
+      "company": "1Password",
+      "source": "jobicy",
+      "first_seen": "2026-12-31"
+    },
+    "https://jobicy.com/jobs/173794-security-engineer-pre-sales-dfw-area-2": {
+      "title": "Security Engineer (Pre-Sales) DFW Area",
+      "company": "Tenable",
+      "source": "jobicy",
+      "first_seen": "2026-12-31"
+    },
+    "https://jobicy.com/jobs/173780-vp-global-total-rewards-and-analytics": {
+      "title": "VP Global Total Rewards and Analytics",
+      "company": "KnowBe4, Inc.",
+      "source": "jobicy",
+      "first_seen": "2026-12-31"
+    },
+    "https://jobicy.com/jobs/173773-staff-site-reliability-engineer-3": {
+      "title": "Staff Site Reliability Engineer",
+      "company": "KnowBe4, Inc.",
+      "source": "jobicy",
+      "first_seen": "2026-12-31"
+    },
+    "https://jobicy.com/jobs/173793-product-manager-hexa-ai": {
+      "title": "Product Manager - Hexa AI",
+      "company": "Tenable",
+      "source": "jobicy",
+      "first_seen": "2026-12-31"
+    },
+    "https://jobicy.com/jobs/173760-strategic-alliances-partnership-manager-united-states": {
+      "title": "Strategic Alliances Partnership Manager - United States",
+      "company": "JumpCloud",
+      "source": "jobicy",
+      "first_seen": "2026-12-31"
+    },
+    "https://jobicy.com/jobs/173831-senior-developer-enterprise-tenants-and-policies": {
+      "title": "Senior Developer, Enterprise Tenants and Policies",
+      "company": "1Password",
+      "source": "jobicy",
+      "first_seen": "2026-12-31"
+    },
+    "https://jobicy.com/jobs/173823-senior-manager-gtm-strategy-planning-15-month-contract": {
+      "title": "Senior Manager, GTM Strategy & Planning (15-Month Contract)",
+      "company": "1Password",
+      "source": "jobicy",
+      "first_seen": "2026-12-31"
+    },
+    "https://jobicy.com/jobs/173714-staff-design-engineer-uk-2": {
+      "title": "Staff Design Engineer - UK",
+      "company": "Ashby",
+      "source": "jobicy",
+      "first_seen": "2026-12-31"
+    },
+    "https://jobicy.com/jobs/173764-snr-talent-management-program-manager": {
+      "title": "Snr. Talent Management Program Manager",
+      "company": "KnowBe4, Inc.",
+      "source": "jobicy",
+      "first_seen": "2026-12-31"
+    },
+    "https://jobicy.com/jobs/173711-staff-design-engineer-eu-2": {
+      "title": "Staff Design Engineer - EU",
+      "company": "Ashby",
+      "source": "jobicy",
+      "first_seen": "2026-12-31"
+    },
+    "https://jobicy.com/jobs/173833-senior-integration-specialist": {
+      "title": "Senior Integration Specialist",
+      "company": "CareDx, Inc.",
+      "source": "jobicy",
+      "first_seen": "2026-12-31"
+    },
+    "https://jobicy.com/jobs/173774-web-integrations-support-engineer-2": {
+      "title": "Web Integrations Support Engineer",
+      "company": "Smartling",
+      "source": "jobicy",
+      "first_seen": "2026-12-31"
+    },
+    "https://weworkremotely.com/remote-jobs/nvidia-senior-infrastructure-engineer-kubernetes-platform-eda?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+      "title": "NVIDIA: Senior Infrastructure Engineer, Kubernetes Platform – EDA",
+      "company": "NVIDIA",
+      "source": "weworkremotely",
+      "first_seen": "2026-12-31"
+    },
+    "https://jobicy.com/jobs/173807-staff-software-engineer-ai-post-training-inference-full-stack-model-efficiency-xtm-one": {
+      "title": "Staff Software Engineer, AI – Post-Training, Inference & Full-Stack (Model Efficiency, XTM One)",
+      "company": "Filigran",
+      "source": "jobicy",
+      "first_seen": "2026-12-31"
+    },
+    "https://jobicy.com/jobs/173796-enterprise-account-executive-saas-sales-great-lakes": {
+      "title": "Enterprise Account Executive, SaaS Sales -- Great Lakes",
+      "company": "DeleteMe",
+      "source": "jobicy",
+      "first_seen": "2026-12-31"
+    },
+    "https://sa.linkedin.com/jobs/view/site-reliability-engineer-at-pyramid-consulting-inc-4500699140": {
+      "title": "Site Reliability Engineer",
+      "company": "Pyramid Consulting, Inc",
+      "source": "linkedin",
+      "first_seen": "2026-12-31"
     }
   },
   "applied": {
@@ -29186,6 +29294,13 @@
       "to": "support@betterup.co",
       "title": "Senior Security Operations Engineer",
       "company": "BetterUp"
+    },
+    "https://weworkremotely.com/remote-jobs/trm-labs-senior-software-engineer-data-governance-us?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs::email": {
+      "date": "2026-12-31 15:58",
+      "via": "email",
+      "to": "privacy@trmlabs.com",
+      "title": "TRM Labs: Senior Software Engineer, Data Governance (US)",
+      "company": "TRM Labs"
     }
   },
   "sent": {
@@ -30338,6 +30453,11 @@
       "kind": "email",
       "to": "support@betterup.co",
       "date": "2026-12-30 19:53"
+    },
+    "https://weworkremotely.com/remote-jobs/trm-labs-senior-software-engineer-data-governance-us?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "kind": "email",
+      "to": "privacy@trmlabs.com",
+      "date": "2026-12-31 15:58"
     }
   },
   "replies": []
