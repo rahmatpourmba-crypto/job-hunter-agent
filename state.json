@@ -27599,6 +27599,150 @@
       "company": "DeleteMe",
       "source": "jobicy",
       "first_seen": "2027-01-01"
+    },
+    "https://ae.linkedin.com/jobs/view/hse-safety-officer-at-bilfinger-middle-east-4496130318": {
+      "title": "HSE Safety Officer",
+      "company": "Bilfinger Middle East",
+      "source": "linkedin",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174075-account-director-public-sector-dhs": {
+      "title": "Account Director, Public Sector (DHS)",
+      "company": "TRM Labs",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174068-senior-data-scientist-full-stack-2": {
+      "title": "Senior Data Scientist, Full Stack",
+      "company": "TRM Labs",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174141-associate-general-counsel-ai-governance": {
+      "title": "Associate General Counsel, AI Governance",
+      "company": "Datavant",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174073-staff-agent-engineer-us-remote-2": {
+      "title": "Staff Agent Engineer - US Remote",
+      "company": "TRM Labs",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174100-account-executive-emea": {
+      "title": "Account Executive, EMEA",
+      "company": "Socket",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174076-head-of-recruiting-product-engineering": {
+      "title": "Head of Recruiting, Product & Engineering",
+      "company": "TRM Labs",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174074-senior-software-engineer-full-stack-product-engineering": {
+      "title": "Senior Software Engineer, Full Stack | Product Engineering",
+      "company": "TRM Labs",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174153-sales-channel-regional-partners-south-central": {
+      "title": "Sales, Channel - Regional Partners (South Central)",
+      "company": "Meter",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174149-sales-channel-regional-partners-southwest": {
+      "title": "Sales, Channel - Regional Partners (Southwest)",
+      "company": "Meter",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174146-principal-data-architect-2": {
+      "title": "Principal Data Architect",
+      "company": "ParetoHealth",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174138-lead-engineer-wealth-management-app-2": {
+      "title": "Lead Engineer - Wealth Management App",
+      "company": "BJAK",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174137-lead-engineer-stock-trading-app-2": {
+      "title": "Lead Engineer - Stock Trading App",
+      "company": "BJAK",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174136-lead-engineer-wealth-management-apps-2": {
+      "title": "Lead Engineer - Wealth Management Apps",
+      "company": "BJAK",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174135-engineering-manager-2": {
+      "title": "Engineering Manager",
+      "company": "BJAK",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174134-engineering-manager-ai-payments-app-2": {
+      "title": "Engineering Manager - AI Payments App",
+      "company": "BJAK",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174133-engineering-manager-travel-fx-app-2": {
+      "title": "Engineering Manager - Travel FX App",
+      "company": "BJAK",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174132-strategic-account-executive-defence-nordics-baltics-2": {
+      "title": "Strategic Account Executive, Defence - Nordics & Baltics",
+      "company": "Axon",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174131-lead-engineer-ai-native-email-app-2": {
+      "title": "Lead Engineer - AI-Native Email App",
+      "company": "BJAK",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174130-engineering-manager-wealth-management-app-2": {
+      "title": "Engineering Manager - Wealth Management App",
+      "company": "BJAK",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174110-engineering-manager-stock-trading-app-2": {
+      "title": "Engineering Manager - Stock Trading App",
+      "company": "BJAK",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174109-engineering-manager-ai-native-email-app-2": {
+      "title": "Engineering Manager - AI-Native Email App",
+      "company": "BJAK",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174088-metadata-data-governance-analyst": {
+      "title": "Metadata/Data Governance Analyst",
+      "company": "MKS2 Technologies",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174150-product-marketing-manager-2": {
+      "title": "Product Marketing Manager",
+      "company": "ParetoHealth",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
     }
   },
   "applied": {
