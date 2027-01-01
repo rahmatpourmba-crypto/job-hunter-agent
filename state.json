@@ -27851,6 +27851,60 @@
       "company": "Confidential",
       "source": "linkedin",
       "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174385-program-manager-2": {
+      "title": "Program Manager",
+      "company": "Fieldguide",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174352-staff-design-engineer-americas-2": {
+      "title": "Staff Design Engineer - Americas",
+      "company": "Ashby",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174346-engineering-manager-americas-2": {
+      "title": "Engineering Manager - Americas",
+      "company": "Ashby",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174338-engineering-manager-canada-2": {
+      "title": "Engineering Manager - Canada",
+      "company": "Ashby",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174344-senior-cloud-engineer": {
+      "title": "Senior Cloud Engineer",
+      "company": "GridUnity",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174350-senior-power-system-engineer-ai-grid-studies": {
+      "title": "Senior Power System Engineer – AI Grid Studies",
+      "company": "GridUnity",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174336-project-manager": {
+      "title": "Project Manager",
+      "company": "GridUnity",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://ae.linkedin.com/jobs/view/associate-vice-president-digital-assets-cybersecurity-at-talentmate-4507904185": {
+      "title": "Associate Vice President, Digital Assets Cybersecurity",
+      "company": "TALENTMATE",
+      "source": "linkedin",
+      "first_seen": "2027-01-01"
+    },
+    "https://ae.linkedin.com/jobs/view/associate-vice-president-digital-assets-cybersecurity-at-rakbank-4507594288": {
+      "title": "Associate Vice President - Digital Assets Cybersecurity",
+      "company": "Rakbank",
+      "source": "linkedin",
+      "first_seen": "2027-01-01"
     }
   },
   "applied": {
