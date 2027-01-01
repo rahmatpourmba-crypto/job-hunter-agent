@@ -1,43 +1,5 @@
 [
   {
-    "source": "linkedin",
-    "title": "Blockchain Developer",
-    "company": "CertaVale Verification LLC",
-    "location": "Houston, TX",
-    "url": "https://www.linkedin.com/jobs/view/blockchain-developer-at-certavale-verification-llc-4504437009",
-    "description": "Company Description CertaVale Verification LLC specializes in building and maintaining blockchain projects, supported by an in-house Web3 team that manages smart contracts, protocol upkeep, and coin listing readiness. The company works across Ethereum, major Layer 2 networks, BNB Chain, and Solana, providing exposure to a broad ecosystem of decentralized technologies. CertaVale offers end-to-end support, from architecture reviews and security considerations to live mainnet operations. Team members collaborate closely with clients and internal stakeholders to deliver reliable, scalable, and compliant blockchain solutions that are ready for production environments. Role Description This is a remote Blockchain Developer role. The Blockchain Developer will design, implement, and maintain smart contracts and blockchain-based applications across multiple networks, ensuring secure and efficient on-chain logic. Daily responsibilities include collaborating with product and engineering teams, reviewing architecture, writing and testing back-end services that integrate with blockchain nodes, and monitoring protocol performance in testnet and mainnet environments. The role also involves investigating and resolving issues, optimizing gas usage and transaction flows, and staying current with emerging Web3 standards and best practices. Qualifications Candidates should possess strong Blockchain and Cryptocurrency skills, including experience with major chains such as Ethereum, L2s, BNB Chain, and Solana. Candidates should possess practical Back-End Web Development and Software Development skills, with proficiency in at least one modern programming language (e.g., JavaScript/TypeScript, Go, Rust, or Python). Candidates should possess solid Cryptography knowledge relevant to blockchain protocols, smart contract security, and secure transaction handling. Candidates should possess experience with smart contract development frameworks and tools (e.g., Solidity, Hardhat, Truffle, Anchor, or similar). Candidates should possess familiarity with APIs, REST/GraphQL services, and integrating back-end systems with blockchain infrastructure. Candidates should possess strong problem-solving skills, the ability to debug complex distributed systems, and attention to security best practices. Relevant bachelor’s degree in Computer Science, Engineering, or a related technical field, or equivalent practical experience. Experience working in remote, distributed teams and clear written and verbal communication skills are beneficial.",
-    "published": "2026-12-22",
-    "remote": true,
-    "currency": null,
-    "salary_min": null,
-    "salary_max": null,
-    "score": 13,
-    "title_hits": [
-      "blockchain"
-    ],
-    "desc_hits": [
-      "solidity",
-      "smart contract",
-      "web3",
-      "ethereum",
-      "crypto",
-      "security",
-      "hardhat",
-      "truffle"
-    ],
-    "gulf_onsite": false,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [
-      "dave.evanson@sedo.com"
-    ],
-    "phones": [
-      "+18572091807"
-    ],
-    "emails_source": "verification.com",
-    "about": " ![Image 1](https://verification.com/assets/images/image02.png?v=ad8febfe) ## The ultra premium domain ## is for sale! **Please contact: Dave Evanson, Senior Broker at Sedo** * [dave.evanson@sedo.com](mailto:dave.evanson"
-  },
-  {
     "source": "jobicy",
     "title": "Web3 Licensing and Regulatory Compliance Specialist",
     "company": "CertiK",
@@ -386,31 +348,6 @@
     "phones": []
   },
   {
-    "source": "linkedin",
-    "title": "Senior Officer – Digital Asset, Blockchain & Application Web3 Security Assurance",
-    "company": "TAT IT Technolgies",
-    "location": "Dubai, Dubai, United Arab Emirates",
-    "url": "https://ae.linkedin.com/jobs/view/senior-officer-%E2%80%93-digital-asset-blockchain-application-web3-security-assurance-at-tat-it-technolgies-4502330696",
-    "description": "",
-    "published": "2026-12-17",
-    "remote": false,
-    "currency": null,
-    "salary_min": null,
-    "salary_max": null,
-    "score": 9,
-    "title_hits": [
-      "blockchain",
-      "web3",
-      "security"
-    ],
-    "desc_hits": [],
-    "gulf_onsite": true,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [],
-    "phones": []
-  },
-  {
     "source": "jobicy",
     "title": "Principal Manager, ML Solutions Architecture - Token Factory",
     "company": "Nebius",
@@ -668,6 +605,58 @@
     "gulf_onsite": false,
     "salary_ok": true,
     "salary_str": "$145,000-$195,000",
+    "emails": [],
+    "phones": []
+  },
+  {
+    "source": "weworkremotely",
+    "title": "MANTECH: Principal Cyber Security Engineer",
+    "company": "MANTECH",
+    "location": "Remote",
+    "url": "https://weworkremotely.com/remote-jobs/mantech-principal-cyber-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters: Chantilly, Virginia, United States URL: https://www.MANTECH.com Description & Requirements Unlock the secrets of intelligence with MANTECH! Join a dynamic team at the forefront of national security, providing advanced solutions to government intelligence agencies. Since 1968, we’ve been solving the toughest challenges with groundbreaking tech. Explore thrilling projects in Digital Transformation, Cybersecurity, IT, Data Analytics and Software Development. Elevate your career and make a difference. Your adventure begins now—unleash your potential with MANTECH! MANTECH seeks a motivated, career and customer-oriented Principal Cyber Security Engineer to join our team in Chantilly, VA . The Principal Cyber Security Engineer will leverage their strong technical background and knowledge to support enterprise cybersecurity operations, engineering, and system administration across mission-critical networks. Responsibilities include but are not limited to: Coordinating Technical Exchange Meetings, teleconferences, and team meetings while tracking action items and program tasks as assigned Ensuring compliance with enterprise service requirements, including Concept of Operations (CONOPS), Account Management, and System Security Plans (SSPs) Performing engineering support and system administration for specialized cybersecurity applications and systems, including installation, configuration, maintenance, patching, and backup/restore operations Creating, editing, and managing scan policies, audit files, scan jobs, reports, dashboards, and custom content for specialized cybersecurity systems such as Tenable Nessus tools, web-based content, and ServiceNow integrations Supporting Assessment and Authorization (A&A) activities related to cybersecurity technologies as applicable Identifying potential conflicts with the implementation of cybersecurity tools within the enterprise and developing actionable recommendations to remediate conflicts Minimum Qualifications: Bachelor's Degree or 4+ years of additional relevant experience in lieu of a degree 7+ years of cybersecurity experience Hands-on experience with the Tenable product suite and enterprise vulnerability scanning Strong knowledge of Windows and Linux systems administration, general operating system security practices, TCP/IP networking, and network security concepts Working knowledge of ServiceNow workflows and integrations Demonstrated ability to organize, plan, and multitask with strong attention to detail Current DoD 8570/8140 IAT Level II certification, or the ability to obtain certification within 3 months of hire Preferred Qualifications: Knowledge of and proficiency in utilizing Amazon Web Services (AWS) cloud technologies Familiarity with federal cybersecurity guidance, including NIST SP 800-37 (Risk Management Framework) and NIST SP 800-137 (Information Security Continuous Monitoring) Ability to thrive in a fast-paced environment and manage multiple priorities simultaneously to meet scheduled goals Strong interpersonal skills with the ability to effectively brief and interact with various levels of senior management Proven problem-solving and decision-making abilities to evaluate data, prioritize issues, and formulate optimal solutions Clearance Requirements: Must possess an active TS/SCI clearance with a Polygraph. Physical Requirements: Must be able to remain in a stationary position 50% of the time. Needs to occasionally move about inside the office to access file cabinets, office machinery, or collaborate with colleagues. Frequently communicates with co-workers, management, and customers via email, phone, and virtual platforms, which may involve delivering presentations and exchanging accurate information. The projected compensation range for this position is $141,500.00-$236,000.00. There are differentiating factors that can impact a final salary/hourly rate, including, but not limited to, Contract Wage Determination, relevant work experience, skills and competencies that align to the specified role, geographic location (For Remote Opportunities), education and certifications as well as Federal Government Contract Labor categories. In addition, MANTECH invests in its employees beyond just compensation. MANTECH’s benefits offerings include, dependent upon position, Health Insurance, Life Insurance, Paid Time Off, Holiday Pay, short-term and long-term Disability, Retirement and Savings, Learning and Development opportunities, wellness programs as well as other optional benefit elections. MANTECH considers all qualified applicants for employment without regard to disability or veteran status or any other status protected under any federal, state, or local law or regulation. If you need a reasonable accommodation to apply for a position with MANTECH, please email us at careers@mantech.com and provide your name and contact information. General information Requisition # R72395 Locations USA-VA-Chantilly Posting Date 12/03/2026 Security Clearance Required TS/SCI w/ Poly Remote Type Fully Remote Time Type Full time To apply: https://weworkremotely.com/remote-jobs/mantech-principal-cyber-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "published": "Fri, 04 Dec 2026",
+    "remote": true,
+    "currency": null,
+    "salary_min": 141500,
+    "salary_max": 236000,
+    "score": 8,
+    "title_hits": [
+      "security"
+    ],
+    "desc_hits": [
+      "audit"
+    ],
+    "gulf_onsite": false,
+    "salary_ok": true,
+    "salary_str": "$141,500-$236,000",
+    "emails": [
+      "careers@mantech.com"
+    ],
+    "phones": []
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Grafana Labs: AI Staff Application Security Engineer | Ireland | Remote",
+    "company": "Grafana Labs",
+    "location": "Remote",
+    "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-ireland-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "description": "Headquarters: Republic of Ireland (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever it lives, and move at the speed of their ambitions. Customers, including Anthropic, Bloomberg, NVIDIA, Microsoft, and Salesforce, rely on Grafana Labs. We are a 100% remote company with team members across 40+ countries, backed by leading investors including Lightspeed Venture Partners, Sequoia Capital, GIC, Coatue, J.P. Morgan, CapitalG, and Lead Edge Capital. Learn more at grafana.com and follow us on LinkedIn and X . We’re scaling fast and staying true to what makes us different: an open-source legacy, a global collaborative culture, and a passion for meaningful work. Our team thrives in an innovation-driven environment where transparency, autonomy, and trust fuel everything we do. You may not meet every requirement, and that’s okay. If this role excites you, we’d love you to raise your hand for what could be a truly career-defining opportunity. This is a remote opportunity and we would be interested in applications from Germany, UK, Ireland, Sweden and Spain. The opportunity: We are seeking a hands-on AI Security Engineer to join our team and partner directly with our AI Software Engineering squad. In this role, you will embed with engineering teams to shift security left into the design and initial architecture cycles of our AI products and platform capabilities. Uniquely you will play an active role in developing and advancing our emerging AI products, directly contributing code and features to help bring innovative capabilities from concept to production. This is not a reactive role, you will work hand in hand with developers, writing code, ensuring we are building secure code, and threat modeling LLM/agentic architectures. You must possess excellent technical judgment, understanding how to balance product velocity with robust security controls, knowing when to compromise to enable innovation, and when to hold firm on critical safety boundaries. What you’ll be doing: Shift-Left Security & Architecture: Partner with AI engineers from inception to deployment. Lead threat modeling, architecture reviews, and design reviews for AI products, agentic workflows, and tool integrations (e.g., Model Context Protocol / MCP servers). Hands-On Software Development: Contribute directly to emerging application codebases, developing reusable security primitives, automated guardrails, prompt injection defenses, agent sandboxes, and security observability tooling. Pragmatic Risk & trade off Management: Exercise sound risk judgment. Distinguish between theoretical findings and actionable business risks, making pragmatic trade offs to keep engineering velocity high without compromising core security postures. AI & LLM Threat Mitigation: Identify, assess, and mitigate risks specific to modern AI systems, including prompt injections (direct/indirect), unconstrained agentic actions, data leakage, supply chain risks, and insecure output handling. Security by Enablement: Build paved roads, automated guardrails, and developer-friendly tools so that the secure path is always the easiest path for software engineers to follow. Security Incident & Vulnerability Response: Assist in evaluating AI-related security findings, leading remediations, and developing automated regression testing to prevent security regressions. What makes you a great fit: Hands-On Software Engineering Skills: Strong programming background (e.g., Go, Python, TypeScript) with a track record of shipping software in production cloud-native environments (Kubernetes, AWS/GCP). AI & Application Security Expertise: Deep understanding of application security fundamentals, OWASP Top 10 for LLMs, threat modeling methodologies, and security controls for generative AI and autonomous agents. Balanced Technical Judgment: Demonstrated capability to make pragmatic security trade offs. You understand product context, respect team autonomy, and know when to adapt vs. when to enforce non-negotiable safety standards. Collaborative & Enablement Mindset: Experience working embedded alongside autonomous product engineering teams. You prefer guardrails and automation over manual approvals and roadblocks. Communication & Influence: Excellent written and verbal communication skills. Ability to articulate complex security trade offs clearly to both engineering peers and business stakeholders. Bonus points for: Experience with open source software (OSS) security, observability infrastructure, or agent evaluation/simulation tools. Familiarity with enterprise AI governance frameworks (NIST AI RMF, OWASP LLM Top 10) and LLM sandboxing technologies. Prior experience in red teaming or penetration testing LLM/AI applications. Compensation & Rewards: In Ireland, the compensation range for this role is EUR 137,000 - EUR 172,000 . Actual compensation may vary based on level, experience, and skillset as assessed throughout the interview process. All of our roles include Restricted Stock Units (RSUs), giving every team member ownership in Grafana Labs' success. We believe in shared outcomes—RSUs help us stay aligned and invested as we scale globally. *Compensation ranges are country specific. If you are applying for this role from a different location than listed above, your recruiter will discuss your specific market’s defined pay range & benefits at the beginning of the process. Why You’ll Thrive at Grafana Labs: 100% Remote, Global Culture - As a remote-only company, we bring together talent from around the world, united by a culture of collaboration and shared purpose. Scaling Organization – Tackle meaningful work in a high-growth, ever-evolving environment. Transparent Communication – Expect open decision-making and regular company-wide updates. Innovation-Driven – Autonomy and support to ship great work and try new things. Open Source Roots – Built on community-driven values that shape how we work. Empowered Teams – High trust, low ego culture that values outcomes over optics. Career Growth Pathways – Defined opportunities to grow and develop your career. Approachable Leadership – Transparent execs who are involved, visible, and human. Passionate People – Join a team of smart, supportive folks who care deeply about what they do. In-Person onboarding - We want you to thrive from day 1 with your fellow new ‘Grafanistas’ to learn all about what we do and how we do it. Balance is Key - We operate a global annual leave policy of 30 days per annum. 3 days of your annual leave entitlement are reserved for Grafana Shutdown Days to allow the team to really disconnect. *We will comply with local legislation where applicable. Equal Opportunity Employer: Grafana Labs is an equal opportunities employer. We welcome applications from everyone regardless of race, colour, nationality, origin, caste, sex, gender reassignment identity or expression, sexual orientation, age, religion or belief, disability, veteran status, genetic information, pregnancy, maternity, marital, family or carer status, or any other characteristic which is protected by local law. We believe that equality and diversity build a strong organisation, and we work hard to ensure that is the foundation of our organisation as we grow. Grafana Labs may utilize AI tools in its recruitment process to assist in matching information provided in CVs to job postings. The recruitment team will continue to review inbound CVs manually to identify alignment with current openings. #LI-Remote For information about how your personal data is used once you’ve applied to a job, check out our privacy policy . To apply: https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-ireland-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "published": "Wed, 09 Dec 2026",
+    "remote": true,
+    "currency": null,
+    "salary_min": 137000,
+    "salary_max": 172000,
+    "score": 8,
+    "title_hits": [
+      "security"
+    ],
+    "desc_hits": [
+      "defi"
+    ],
+    "gulf_onsite": false,
+    "salary_ok": true,
+    "salary_str": "$137,000-$172,000",
     "emails": [],
     "phones": []
   }

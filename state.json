@@ -27743,6 +27743,114 @@
       "company": "ParetoHealth",
       "source": "jobicy",
       "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174229-principal-cloud-engineer-gcp": {
+      "title": "Principal Cloud Engineer, GCP",
+      "company": "Brain Co.",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174242-principal-engineer-ai-agents-harnesses-and-applied-ai": {
+      "title": "Principal Engineer, AI Agents, Harnesses and Applied AI",
+      "company": "Rush Street Interactive",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174222-mobile-engineer-3": {
+      "title": "Mobile Engineer",
+      "company": "Fin",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174231-senior-security-engineer-incident-response": {
+      "title": "Senior Security Engineer, Incident Response",
+      "company": "HackerOne",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174181-enterprise-account-executive-10": {
+      "title": "Enterprise Account Executive",
+      "company": "Standard Template Labs",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174209-chief-of-staff-to-cto": {
+      "title": "Chief of Staff to CTO",
+      "company": "Dropbox",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174174-head-of-procurement": {
+      "title": "Head of Procurement",
+      "company": "LaunchDarkly",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174212-regional-sales-manager-midwest": {
+      "title": "Regional Sales Manager - Midwest",
+      "company": "BigID",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174213-executive-communications-lead": {
+      "title": "Executive Communications Lead",
+      "company": "Mozilla",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174189-senior-software-engineer-internally-deployed-products-2": {
+      "title": "Senior Software Engineer, Internally Deployed Products",
+      "company": "ClickUp",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174250-vp-strategic-alliances-usa": {
+      "title": "VP, Strategic Alliances - USA",
+      "company": "EDB",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174219-business-development-lead-2": {
+      "title": "Business Development Lead",
+      "company": "Fin",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174185-lead-engineer-south-korea-2": {
+      "title": "Lead Engineer (South Korea)",
+      "company": "BJAK",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174270-summer-internship-partner-event-marketing": {
+      "title": "Summer Internship: Partner Event Marketing",
+      "company": "Cologix, Inc.",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174264-summer-internship-marketing": {
+      "title": "Summer Internship - Marketing",
+      "company": "Cologix, Inc.",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174255-summer-internship-business-development": {
+      "title": "Summer Internship - Business Development",
+      "company": "Cologix, Inc.",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174235-senior-channel-account-manager": {
+      "title": "Senior Channel Account Manager",
+      "company": "HackerOne",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://sa.linkedin.com/jobs/view/vice-president-risk-cybersecurity-saudi-national-at-confidential-4504724871": {
+      "title": "Vice President - Risk & Cybersecurity - Saudi National",
+      "company": "Confidential",
+      "source": "linkedin",
+      "first_seen": "2027-01-01"
     }
   },
   "applied": {
@@ -29530,6 +29638,13 @@
       "to": "info@mtransform.com",
       "title": "Blockchain Lead",
       "company": "mTransform"
+    },
+    "https://ae.linkedin.com/jobs/view/quality-environment-health-safety-manager-at-gulftainer-4503810426::email": {
+      "date": "2027-01-01 18:04",
+      "via": "email",
+      "to": "commercial@gulftainer.com",
+      "title": "Quality Environment Health Safety Manager",
+      "company": "Gulftainer"
     }
   },
   "sent": {
@@ -30692,6 +30807,11 @@
       "kind": "email",
       "to": "info@mtransform.com",
       "date": "2027-01-01 02:25"
+    },
+    "https://ae.linkedin.com/jobs/view/quality-environment-health-safety-manager-at-gulftainer-4503810426": {
+      "kind": "email",
+      "to": "commercial@gulftainer.com",
+      "date": "2027-01-01 18:04"
     }
   },
   "replies": []
