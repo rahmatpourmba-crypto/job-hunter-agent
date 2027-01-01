@@ -27575,6 +27575,30 @@
       "company": "Appfire",
       "source": "jobicy",
       "first_seen": "2026-12-31"
+    },
+    "https://ae.linkedin.com/jobs/view/associate-staff-physician-occupational-health-for-cleveland-clinic-abu-dhabi-at-cleveland-clinic-4506541898": {
+      "title": "Associate Staff Physician, Occupational Health for Cleveland Clinic Abu Dhabi",
+      "company": "Cleveland Clinic",
+      "source": "linkedin",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174045-solution-architect-2": {
+      "title": "Solution Architect",
+      "company": "Domino Data Lab",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174051-product-manager-5": {
+      "title": "Product Manager",
+      "company": "AlertMedia",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174048-revenue-operations-engineer": {
+      "title": "Revenue Operations Engineer",
+      "company": "DeleteMe",
+      "source": "jobicy",
+      "first_seen": "2027-01-01"
     }
   },
   "applied": {
@@ -29355,6 +29379,13 @@
       "to": "privacy@trmlabs.com",
       "title": "TRM Labs: Senior Software Engineer, Data Governance (US)",
       "company": "TRM Labs"
+    },
+    "https://ae.linkedin.com/jobs/view/blockchain-lead-at-mtransform-4504788146::email": {
+      "date": "2027-01-01 02:25",
+      "via": "email",
+      "to": "info@mtransform.com",
+      "title": "Blockchain Lead",
+      "company": "mTransform"
     }
   },
   "sent": {
@@ -30512,6 +30543,11 @@
       "kind": "email",
       "to": "privacy@trmlabs.com",
       "date": "2026-12-31 15:58"
+    },
+    "https://ae.linkedin.com/jobs/view/blockchain-lead-at-mtransform-4504788146": {
+      "kind": "email",
+      "to": "info@mtransform.com",
+      "date": "2027-01-01 02:25"
     }
   },
   "replies": []
