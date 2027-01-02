@@ -28079,6 +28079,96 @@
       "company": "Zscaler",
       "source": "jobicy",
       "first_seen": "2027-01-02"
+    },
+    "https://jobicy.com/jobs/174633-account-director-national-security": {
+      "title": "Account Director, National Security",
+      "company": "TRM Labs",
+      "source": "jobicy",
+      "first_seen": "2027-01-02"
+    },
+    "https://jobicy.com/jobs/174656-staff-cloud-security-engineer": {
+      "title": "Staff Cloud Security Engineer",
+      "company": "Unite Us",
+      "source": "jobicy",
+      "first_seen": "2027-01-02"
+    },
+    "https://jobicy.com/jobs/174636-lead-instructor": {
+      "title": "Lead Instructor",
+      "company": "TRM Labs",
+      "source": "jobicy",
+      "first_seen": "2027-01-02"
+    },
+    "https://jobicy.com/jobs/174635-senior-staff-threat-intelligence-engagement-lead-critical-infrastructure": {
+      "title": "Senior / Staff Threat Intelligence Engagement Lead (Critical Infrastructure)",
+      "company": "TRM Labs",
+      "source": "jobicy",
+      "first_seen": "2027-01-02"
+    },
+    "https://jobicy.com/jobs/174626-customer-success-manager-public-sector-law-enforcement": {
+      "title": "Customer Success Manager, Public Sector (Law Enforcement)",
+      "company": "TRM Labs",
+      "source": "jobicy",
+      "first_seen": "2027-01-02"
+    },
+    "https://jobicy.com/jobs/174662-director-commercial-accounts": {
+      "title": "Director, Commercial Accounts",
+      "company": "Veeam Software",
+      "source": "jobicy",
+      "first_seen": "2027-01-02"
+    },
+    "https://jobicy.com/jobs/174634-senior-software-engineer-ai-engineer": {
+      "title": "Senior Software Engineer, AI Engineer",
+      "company": "TRM Labs",
+      "source": "jobicy",
+      "first_seen": "2027-01-02"
+    },
+    "https://jobicy.com/jobs/174663-head-of-risk-2": {
+      "title": "Head of Risk",
+      "company": "Payoneer",
+      "source": "jobicy",
+      "first_seen": "2027-01-02"
+    },
+    "https://jobicy.com/jobs/174668-director-revenue-intelligence-sales-ai-strategy-operations": {
+      "title": "Director, Revenue Intelligence (Sales AI Strategy & Operations)",
+      "company": "Veeam Software",
+      "source": "jobicy",
+      "first_seen": "2027-01-02"
+    },
+    "https://jobicy.com/jobs/174631-backend-engineer-agent-tools": {
+      "title": "Backend Engineer, Agent Tools",
+      "company": "TRM Labs",
+      "source": "jobicy",
+      "first_seen": "2027-01-02"
+    },
+    "https://jobicy.com/jobs/174646-data-analyst": {
+      "title": "Data Analyst",
+      "company": "Veeam Software",
+      "source": "jobicy",
+      "first_seen": "2027-01-02"
+    },
+    "https://jobicy.com/jobs/174628-risk-controls-manager-3": {
+      "title": "Risk Controls Manager",
+      "company": "Branch",
+      "source": "jobicy",
+      "first_seen": "2027-01-02"
+    },
+    "https://jobicy.com/jobs/174674-senior-principal-local-llm-generative-ai-platform-engineer": {
+      "title": "Senior/Principal Local LLM & Generative AI Platform Engineer",
+      "company": "Parallel Wireless",
+      "source": "jobicy",
+      "first_seen": "2027-01-02"
+    },
+    "https://jobicy.com/jobs/174671-senior-program-manager-us-defense-and-federal-group": {
+      "title": "Senior Program Manager - US Defense and Federal Group",
+      "company": "Parallel Wireless",
+      "source": "jobicy",
+      "first_seen": "2027-01-02"
+    },
+    "https://jobicy.com/jobs/174630-senior-vice-president-of-product-management-2": {
+      "title": "Senior Vice President of Product Management",
+      "company": "Cyware",
+      "source": "jobicy",
+      "first_seen": "2027-01-02"
     }
   },
   "applied": {
@@ -29880,6 +29970,13 @@
       "to": "securityreporting@get-carrot.com",
       "title": "Sr. Security Operations Manager",
       "company": "Carrot"
+    },
+    "https://jobicy.com/jobs/174633-account-director-national-security::email": {
+      "date": "2027-01-02 17:52",
+      "via": "email",
+      "to": "privacy@trmlabs.com",
+      "title": "Account Director, National Security",
+      "company": "TRM Labs"
     }
   },
   "sent": {
@@ -31052,6 +31149,11 @@
       "kind": "email",
       "to": "securityreporting@get-carrot.com",
       "date": "2027-01-02 04:51"
+    },
+    "https://jobicy.com/jobs/174633-account-director-national-security": {
+      "kind": "email",
+      "to": "privacy@trmlabs.com",
+      "date": "2027-01-02 17:52"
     }
   },
   "replies": []
