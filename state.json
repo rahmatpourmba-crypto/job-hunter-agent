@@ -27905,6 +27905,60 @@
       "company": "Rakbank",
       "source": "linkedin",
       "first_seen": "2027-01-01"
+    },
+    "https://jobicy.com/jobs/174452-sr-security-operations-manager-2": {
+      "title": "Sr. Security Operations Manager",
+      "company": "Carrot",
+      "source": "jobicy",
+      "first_seen": "2027-01-02"
+    },
+    "https://jobicy.com/jobs/174467-senior-account-executive-majors": {
+      "title": "Senior Account Executive, Majors",
+      "company": "Temporal Technologies",
+      "source": "jobicy",
+      "first_seen": "2027-01-02"
+    },
+    "https://jobicy.com/jobs/174448-product-design-lead-2": {
+      "title": "Product Design Lead",
+      "company": "Carrot",
+      "source": "jobicy",
+      "first_seen": "2027-01-02"
+    },
+    "https://jobicy.com/jobs/174422-sr-product-manager-revenue-cycle-management": {
+      "title": "Sr. Product Manager - Revenue Cycle Management",
+      "company": "PointClickCare",
+      "source": "jobicy",
+      "first_seen": "2027-01-02"
+    },
+    "https://jobicy.com/jobs/174455-solutions-engineer-cyber-security": {
+      "title": "Solutions Engineer, Cyber Security",
+      "company": "DeleteMe",
+      "source": "jobicy",
+      "first_seen": "2027-01-02"
+    },
+    "https://jobicy.com/jobs/174460-senior-software-engineer-reliability": {
+      "title": "Senior Software Engineer, Reliability",
+      "company": "Temporal Technologies",
+      "source": "jobicy",
+      "first_seen": "2027-01-02"
+    },
+    "https://jobicy.com/jobs/174425-svp-product-management-data-products-strategy": {
+      "title": "SVP, Product Management – Data Products & Strategy",
+      "company": "PointClickCare",
+      "source": "jobicy",
+      "first_seen": "2027-01-02"
+    },
+    "https://jobicy.com/jobs/174412-sr-devops-engineer-2": {
+      "title": "Sr. DevOps Engineer",
+      "company": "Cyware",
+      "source": "jobicy",
+      "first_seen": "2027-01-02"
+    },
+    "https://jobicy.com/jobs/174427-nurse-educator-quality-assurance-specialist-contractor": {
+      "title": "Nurse Educator & Quality Assurance Specialist (Contractor)",
+      "company": "Everlywell",
+      "source": "jobicy",
+      "first_seen": "2027-01-02"
     }
   },
   "applied": {
@@ -29699,6 +29753,13 @@
       "to": "commercial@gulftainer.com",
       "title": "Quality Environment Health Safety Manager",
       "company": "Gulftainer"
+    },
+    "https://jobicy.com/jobs/174452-sr-security-operations-manager-2::email": {
+      "date": "2027-01-02 04:51",
+      "via": "email",
+      "to": "securityreporting@get-carrot.com",
+      "title": "Sr. Security Operations Manager",
+      "company": "Carrot"
     }
   },
   "sent": {
@@ -30866,6 +30927,11 @@
       "kind": "email",
       "to": "commercial@gulftainer.com",
       "date": "2027-01-01 18:04"
+    },
+    "https://jobicy.com/jobs/174452-sr-security-operations-manager-2": {
+      "kind": "email",
+      "to": "securityreporting@get-carrot.com",
+      "date": "2027-01-02 04:51"
     }
   },
   "replies": []

@@ -1,5 +1,43 @@
 [
   {
+    "source": "linkedin",
+    "title": "Blockchain Developer",
+    "company": "CertaVale Verification LLC",
+    "location": "Houston, TX",
+    "url": "https://www.linkedin.com/jobs/view/blockchain-developer-at-certavale-verification-llc-4504437009",
+    "description": "Company Description CertaVale Verification LLC specializes in building and maintaining blockchain projects, supported by an in-house Web3 team that manages smart contracts, protocol upkeep, and coin listing readiness. The company works across Ethereum, major Layer 2 networks, BNB Chain, and Solana, providing exposure to a broad ecosystem of decentralized technologies. CertaVale offers end-to-end support, from architecture reviews and security considerations to live mainnet operations. Team members collaborate closely with clients and internal stakeholders to deliver reliable, scalable, and compliant blockchain solutions that are ready for production environments. Role Description This is a remote Blockchain Developer role. The Blockchain Developer will design, implement, and maintain smart contracts and blockchain-based applications across multiple networks, ensuring secure and efficient on-chain logic. Daily responsibilities include collaborating with product and engineering teams, reviewing architecture, writing and testing back-end services that integrate with blockchain nodes, and monitoring protocol performance in testnet and mainnet environments. The role also involves investigating and resolving issues, optimizing gas usage and transaction flows, and staying current with emerging Web3 standards and best practices. Qualifications Candidates should possess strong Blockchain and Cryptocurrency skills, including experience with major chains such as Ethereum, L2s, BNB Chain, and Solana. Candidates should possess practical Back-End Web Development and Software Development skills, with proficiency in at least one modern programming language (e.g., JavaScript/TypeScript, Go, Rust, or Python). Candidates should possess solid Cryptography knowledge relevant to blockchain protocols, smart contract security, and secure transaction handling. Candidates should possess experience with smart contract development frameworks and tools (e.g., Solidity, Hardhat, Truffle, Anchor, or similar). Candidates should possess familiarity with APIs, REST/GraphQL services, and integrating back-end systems with blockchain infrastructure. Candidates should possess strong problem-solving skills, the ability to debug complex distributed systems, and attention to security best practices. Relevant bachelor’s degree in Computer Science, Engineering, or a related technical field, or equivalent practical experience. Experience working in remote, distributed teams and clear written and verbal communication skills are beneficial.",
+    "published": "2026-12-22",
+    "remote": true,
+    "currency": null,
+    "salary_min": null,
+    "salary_max": null,
+    "score": 13,
+    "title_hits": [
+      "blockchain"
+    ],
+    "desc_hits": [
+      "solidity",
+      "smart contract",
+      "web3",
+      "ethereum",
+      "crypto",
+      "security",
+      "hardhat",
+      "truffle"
+    ],
+    "gulf_onsite": false,
+    "salary_ok": false,
+    "salary_str": "",
+    "emails": [
+      "dave.evanson@sedo.com"
+    ],
+    "phones": [
+      "+18572091807"
+    ],
+    "emails_source": "verification.com",
+    "about": " ![Image 1](https://verification.com/assets/images/image02.png?v=ad8febfe) ## The ultra premium domain ## is for sale! **Please contact: Dave Evanson, Senior Broker at Sedo** * [dave.evanson@sedo.com](mailto:dave.evanson"
+  },
+  {
     "source": "jobicy",
     "title": "Web3 Licensing and Regulatory Compliance Specialist",
     "company": "CertiK",
@@ -120,6 +158,34 @@
     ],
     "phones": [],
     "about": "Serious inquiries only [**cory@clickology.com**](mailto:cory@clickology.com)"
+  },
+  {
+    "source": "jobicy",
+    "title": "Sr. Security Operations Manager",
+    "company": "Carrot",
+    "location": "Anywhere",
+    "url": "https://jobicy.com/jobs/174452-sr-security-operations-manager-2",
+    "description": "About Carrot : Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health systems trust Carrot to support millions of members across 195 countries – from pre-pregnancy through menopause and major life moments in between. Carrot's comprehensive clinical program delivers industry-leading cost savings for plan sponsors and award-winning experiences and improved outcomes for millions of people worldwide. Carrot is widely regarded as a defining force in healthcare innovation as a recipient of several top-tier awards, including Fast Company's 'Most Innovative Companies' and CNBC's '100 Barrier Breaking Startups'. The company is regularly cited by leading global outlets — including The Economist, Bloomberg, The Wall Street Journal, NPR, ABC News, and Harvard Business Review — as a leading voice on digital health, the future of work, and family health. Learn more at get-carrot.com . The Opportunity 🚀 Carrot is looking for a senior, hands-on security leader to run our security operations and help set the direction for how we adopt AI safely in this space. In this player-coach role, you will own how we detect, investigate, and respond to threats, and you will secure the corporate and AI tools our employees rely on every day. You will build where it has the most impact: detection logic, automation, and AI agents that allow a small team to operate at scale. AI runs through this role. Our teams work across collaboration platforms, enterprise search, workflow automation, AI assistants, and custom agents connected to internal systems, and each one changes how sensitive data moves. You will make sure we adopt these tools quickly and safely, and you will use AI to automate as much of the security pipeline as possible. Much of this job happens between teams. You will partner with IT, Legal, Privacy, and Engineering, and you will get partner teams to meet security commitments through influence rather than authority. As part of the Information Security team, you will also contribute to privacy, vendor risk, compliance, and customer assurance in a healthcare environment. What You’ll Own 💼 In this role, you will: Own the security incident lifecycle, from intake and triage through containment, communication, and post-incident review. Act as incident commander, run tabletop exercises, and coordinate with Legal and Privacy on breach notification. Manage our managed security provider: hold them to SLAs, own escalation and handoffs, and tune what they alert on so alerts turn into action. Revisit what stays outsourced as our automation matures. Own our detection and investigation program in our SIEM. Build detections and AI-assisted investigations that scale without pulling in Engineering, and automate the incident pipeline end to end, including case notes, executive summaries, daily reporting, and retrospectives. Own the security configuration of our corporate stack (identity, endpoint, productivity suite, and secure access), with IT handling day-to-day administration. Own email security (SPF, DKIM, and DMARC), threat and brand intelligence, phishing simulations, and security awareness training. Secure the collaboration AI tools and agents our employees use. Set repeatable standards for credential and secrets management, least-privilege data access, human approval for consequential actions, and audit logging, and maintain an inventory of approved AI tools so the sanctioned path is the easiest one. Track vulnerabilities and threats relevant to Carrot, including attacks on AI systems, and coordinate the response. Set remediation SLAs, report on how well they are met, and manage the annual third-party penetration test through to closure. Support the broader Information Security team on application and product security, third-party vendor risk (with added scrutiny of AI vendors), AI governance, compliance and audit readiness, customer security assessments, privacy partnership with Legal and our Data Protection Officer, and policy and continuity planning. What Success Looks Like 📈 In your first 12 months, you will have: Within your first 90 days, taken ownership of incident response and the managed security provider relationship, reviewed detection coverage in our SIEM, built a first inventory of AI tools and agents in use, and identified the biggest gaps in our operational and AI security. Matured incident response with documented runbooks and regular tabletop exercises, with clear communication paths to Legal, Privacy, and executive leadership. Expanded detection coverage and improved alert quality, with measurable gains in time to detect and time to respond. Automated the major steps of the incident pipeline with AI and agents, including investigation, case notes, executive summaries, and daily reporting. Established repeatable standards for AI tool and agent security (credentials, data access, human approval, and audit logging) that partner teams follow. Set vulnerability remediation SLAs, reported on how well they are met, and driven annual penetration test findings to closure. About You ✨ You likely have: 7+ years in security operations, including SIEM-based detection and investigation in a cloud SaaS environment. Experience leading security incidents as incident commander, including executive communication and coordination with Legal. Hands-on experience securing corporate identity, endpoint, and email systems, such as Okta, Google Workspace, and CrowdStrike. Experience managing an MSSP or MDR provider to SLAs. AI fluency: a track record of building security automation with AI or agents, and daily use of AI tools in your own work. The ability to influence partner teams without authority and explain technical risk in business terms. Nice to Have ⭐ While not required, we would be especially excited if you bring: Experience in healthcare or another regulated environment handling PHI or payment data, including HIPAA/HITECH compliance. Experience securing AI agents and integrations, including familiarity with the OWASP Top 10 for LLM Applications or MITRE ATLAS. Experience with threat or brand intelligence platforms. Familiarity with compliance frameworks (SOC 2, HITRUST, ISO 27001, PCI DSS) and AI risk frameworks (NIST AI RMF, ISO 42001). Certifications such as CISSP, CISM, GIAC, or OSCP. None are required. Why This Role Matters 🧡 Carrot protects some of the most personal information people share: their health, their families, and their path to parenthood. Employers, health plans, and health systems trust us with that responsibility, and that trust depends on a security program that is strong, responsive, and honest about risk. As AI becomes part of how every team works, this role will shape how Carrot adopts it safely. You will build the practices, automation, and partnerships that let us move quickly without putting member data at risk, and you will do it as a hands-on leader whose work is visible across the company. Interview Process 🤝 We believe in a thoughtful and transparent interview process designed to create alignment for both candidates and our team. For this role, candidates can expect: Recruiter Screen — 30 minutes Hiring Manager Interview — 30–45 minutes Technical Interview— 60 minutes Team Culture Chat— 30 minutes Throughout the process, we will share additional context about the team, business priorities, customer landscape, and what success looks like in this role. Why Candidates Join Carrot 🌍 Carrot offers the opportunity to do meaningful work in service of a deeply human mission. Highlights include: A mission-driven company focused on expanding access to fertility and family-forming care globally. A high-growth environment where leaders are empowered to shape strategy and drive impact. Competitive compensation, equity, and comprehensive benefits. Flexible Time Off and a culture that actively encourages employees to recharge. Comprehensive parental leave and family-forming benefits. A collaborative, inclusive, and values-driven culture. The opportunity to work alongside passionate, thoughtful teammates committed to improving healthcare outcomes worldwide. Compensation Carrot offers a holistic Total Rewards package designed to support you in all aspects of life, inside and outside of work. Our benefits include comprehensive health and wellness coverage, retirement savings plans, parental leave, family-forming assistance, and a competitive compensation package. This role is: Base + equity: Compensation for this role is structured as base salary plus equity, giving you ownership in Carrot’s long-term growth. This role does not include an annual bonus or variable compensation. Base Salary Range: $167,000-$187,000 Geo-Tier Adjustment: for highly experienced candidates within 50 miles of San Francisco, NYC, or Seattle. Actual compensation may vary from the posted base salary depending on your confirmed job-related skills and experience. Fraud and Security Notice: Please note that all communication regarding job opportunities at Carrot will come exclusively from an @get-carrot.com email address. If you receive messages from any other domain, please disregard them and report the incident to: securityreporting@get-carrot.com A Note on AI At Carrot, we believe AI can help us work smarter, move faster, and create more meaningful experiences for our members, customers, and each other. While not every role requires deep technical AI expertise, we value people who are curious, eager to learn, and excited to thoughtfully incorporate AI into their day-to-day work. For some roles, AI fluency is a core requirement—and we'll call that out clearly in the qualifications. For everyone else, we're looking for people who embrace new ways of working, use AI responsibly to improve quality and efficiency, and continue to learn as the technology evolves. Why Carrot? Carrot has received national and international recognition for its pioneering work, including Fast Company's Most Innovative Companies and World Changing Ideas, Inc. Power Partners, and Modern Healthcare’s Innovators. Carrot’s global workforce has been acknowledged with several accolades, including Fortune’s Best Workplaces in Healthcare, Great Place to Work, and Age-Friendly Employer certifications. Carrot is regularly featured in media reporting on issues related to the future of work, women in leadership, and healthcare innovation, including MSNBC, The Economist, Bloomberg, The Wall Street Journal, CNBC, National Public Radio, Harvard Business Review, and more. Learn more at carrotfertility.com. About Carrot: Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health systems trust Carrot to support millions of members across 195 countries – from…",
+    "published": "2027-01-02",
+    "remote": true,
+    "currency": "USD",
+    "salary_min": 167000,
+    "salary_max": 187000,
+    "score": 9,
+    "title_hits": [
+      "security"
+    ],
+    "desc_hits": [
+      "defi",
+      "audit"
+    ],
+    "gulf_onsite": false,
+    "salary_ok": true,
+    "salary_str": "$167,000-$187,000",
+    "emails": [
+      "securityreporting@get-carrot.com"
+    ],
+    "phones": []
   },
   {
     "source": "weworkremotely",
@@ -309,31 +375,6 @@
       "audit"
     ],
     "gulf_onsite": false,
-    "salary_ok": false,
-    "salary_str": "",
-    "emails": [],
-    "phones": []
-  },
-  {
-    "source": "linkedin",
-    "title": "Senior Officer – Digital Asset, Blockchain & Application Web3 Security Assurance",
-    "company": "TAT IT Technolgies",
-    "location": "Dubai, Dubai, United Arab Emirates",
-    "url": "https://ae.linkedin.com/jobs/view/senior-officer-%E2%80%93-digital-asset-blockchain-application-web3-security-assurance-at-tat-it-technolgies-4502330696",
-    "description": "",
-    "published": "2026-12-17",
-    "remote": false,
-    "currency": null,
-    "salary_min": null,
-    "salary_max": null,
-    "score": 9,
-    "title_hits": [
-      "blockchain",
-      "web3",
-      "security"
-    ],
-    "desc_hits": [],
-    "gulf_onsite": true,
     "salary_ok": false,
     "salary_str": "",
     "emails": [],
@@ -625,31 +666,6 @@
     "emails": [
       "careers@mantech.com"
     ],
-    "phones": []
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Grafana Labs: AI Staff Application Security Engineer | Ireland | Remote",
-    "company": "Grafana Labs",
-    "location": "Remote",
-    "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-ireland-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "description": "Headquarters: Republic of Ireland (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever it lives, and move at the speed of their ambitions. Customers, including Anthropic, Bloomberg, NVIDIA, Microsoft, and Salesforce, rely on Grafana Labs. We are a 100% remote company with team members across 40+ countries, backed by leading investors including Lightspeed Venture Partners, Sequoia Capital, GIC, Coatue, J.P. Morgan, CapitalG, and Lead Edge Capital. Learn more at grafana.com and follow us on LinkedIn and X . We’re scaling fast and staying true to what makes us different: an open-source legacy, a global collaborative culture, and a passion for meaningful work. Our team thrives in an innovation-driven environment where transparency, autonomy, and trust fuel everything we do. You may not meet every requirement, and that’s okay. If this role excites you, we’d love you to raise your hand for what could be a truly career-defining opportunity. This is a remote opportunity and we would be interested in applications from Germany, UK, Ireland, Sweden and Spain. The opportunity: We are seeking a hands-on AI Security Engineer to join our team and partner directly with our AI Software Engineering squad. In this role, you will embed with engineering teams to shift security left into the design and initial architecture cycles of our AI products and platform capabilities. Uniquely you will play an active role in developing and advancing our emerging AI products, directly contributing code and features to help bring innovative capabilities from concept to production. This is not a reactive role, you will work hand in hand with developers, writing code, ensuring we are building secure code, and threat modeling LLM/agentic architectures. You must possess excellent technical judgment, understanding how to balance product velocity with robust security controls, knowing when to compromise to enable innovation, and when to hold firm on critical safety boundaries. What you’ll be doing: Shift-Left Security & Architecture: Partner with AI engineers from inception to deployment. Lead threat modeling, architecture reviews, and design reviews for AI products, agentic workflows, and tool integrations (e.g., Model Context Protocol / MCP servers). Hands-On Software Development: Contribute directly to emerging application codebases, developing reusable security primitives, automated guardrails, prompt injection defenses, agent sandboxes, and security observability tooling. Pragmatic Risk & trade off Management: Exercise sound risk judgment. Distinguish between theoretical findings and actionable business risks, making pragmatic trade offs to keep engineering velocity high without compromising core security postures. AI & LLM Threat Mitigation: Identify, assess, and mitigate risks specific to modern AI systems, including prompt injections (direct/indirect), unconstrained agentic actions, data leakage, supply chain risks, and insecure output handling. Security by Enablement: Build paved roads, automated guardrails, and developer-friendly tools so that the secure path is always the easiest path for software engineers to follow. Security Incident & Vulnerability Response: Assist in evaluating AI-related security findings, leading remediations, and developing automated regression testing to prevent security regressions. What makes you a great fit: Hands-On Software Engineering Skills: Strong programming background (e.g., Go, Python, TypeScript) with a track record of shipping software in production cloud-native environments (Kubernetes, AWS/GCP). AI & Application Security Expertise: Deep understanding of application security fundamentals, OWASP Top 10 for LLMs, threat modeling methodologies, and security controls for generative AI and autonomous agents. Balanced Technical Judgment: Demonstrated capability to make pragmatic security trade offs. You understand product context, respect team autonomy, and know when to adapt vs. when to enforce non-negotiable safety standards. Collaborative & Enablement Mindset: Experience working embedded alongside autonomous product engineering teams. You prefer guardrails and automation over manual approvals and roadblocks. Communication & Influence: Excellent written and verbal communication skills. Ability to articulate complex security trade offs clearly to both engineering peers and business stakeholders. Bonus points for: Experience with open source software (OSS) security, observability infrastructure, or agent evaluation/simulation tools. Familiarity with enterprise AI governance frameworks (NIST AI RMF, OWASP LLM Top 10) and LLM sandboxing technologies. Prior experience in red teaming or penetration testing LLM/AI applications. Compensation & Rewards: In Ireland, the compensation range for this role is EUR 137,000 - EUR 172,000 . Actual compensation may vary based on level, experience, and skillset as assessed throughout the interview process. All of our roles include Restricted Stock Units (RSUs), giving every team member ownership in Grafana Labs' success. We believe in shared outcomes—RSUs help us stay aligned and invested as we scale globally. *Compensation ranges are country specific. If you are applying for this role from a different location than listed above, your recruiter will discuss your specific market’s defined pay range & benefits at the beginning of the process. Why You’ll Thrive at Grafana Labs: 100% Remote, Global Culture - As a remote-only company, we bring together talent from around the world, united by a culture of collaboration and shared purpose. Scaling Organization – Tackle meaningful work in a high-growth, ever-evolving environment. Transparent Communication – Expect open decision-making and regular company-wide updates. Innovation-Driven – Autonomy and support to ship great work and try new things. Open Source Roots – Built on community-driven values that shape how we work. Empowered Teams – High trust, low ego culture that values outcomes over optics. Career Growth Pathways – Defined opportunities to grow and develop your career. Approachable Leadership – Transparent execs who are involved, visible, and human. Passionate People – Join a team of smart, supportive folks who care deeply about what they do. In-Person onboarding - We want you to thrive from day 1 with your fellow new ‘Grafanistas’ to learn all about what we do and how we do it. Balance is Key - We operate a global annual leave policy of 30 days per annum. 3 days of your annual leave entitlement are reserved for Grafana Shutdown Days to allow the team to really disconnect. *We will comply with local legislation where applicable. Equal Opportunity Employer: Grafana Labs is an equal opportunities employer. We welcome applications from everyone regardless of race, colour, nationality, origin, caste, sex, gender reassignment identity or expression, sexual orientation, age, religion or belief, disability, veteran status, genetic information, pregnancy, maternity, marital, family or carer status, or any other characteristic which is protected by local law. We believe that equality and diversity build a strong organisation, and we work hard to ensure that is the foundation of our organisation as we grow. Grafana Labs may utilize AI tools in its recruitment process to assist in matching information provided in CVs to job postings. The recruitment team will continue to review inbound CVs manually to identify alignment with current openings. #LI-Remote For information about how your personal data is used once you’ve applied to a job, check out our privacy policy . To apply: https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-ireland-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "published": "Wed, 09 Dec 2026",
-    "remote": true,
-    "currency": null,
-    "salary_min": 137000,
-    "salary_max": 172000,
-    "score": 8,
-    "title_hits": [
-      "security"
-    ],
-    "desc_hits": [
-      "defi"
-    ],
-    "gulf_onsite": false,
-    "salary_ok": true,
-    "salary_str": "$137,000-$172,000",
-    "emails": [],
     "phones": []
   }
 ]
